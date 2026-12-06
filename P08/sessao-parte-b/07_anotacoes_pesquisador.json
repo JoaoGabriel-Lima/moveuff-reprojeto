@@ -1,0 +1,34 @@
+[
+  {
+    "id": "4ddc363a-8550-40bf-b80e-7edbbc7c54e6",
+    "session_id": "e0b859ef-ab60-48aa-81e5-4fb862ac0358",
+    "task_run_id": "9cad9d90-f8e6-4dab-9ded-461059c40ec3",
+    "kind": "observer_note",
+    "note": "Não percebeu qual estação está com problema, porque olhou a lista e não o card do canto superior direito",
+    "created_at": "2026-11-25T23:16:57.558896+00:00"
+  },
+  {
+    "id": "054031ea-361e-49c3-8960-0c0a20dd8463",
+    "session_id": "e0b859ef-ab60-48aa-81e5-4fb862ac0358",
+    "task_run_id": "9cad9d90-f8e6-4dab-9ded-461059c40ec3",
+    "kind": "observer_note",
+    "note": "A lista não destaca estações com problema",
+    "created_at": "2026-11-25T23:20:36.969969+00:00"
+  },
+  {
+    "id": "0b38c858-4dc8-454b-b4ae-94ec73b0a1d4",
+    "session_id": "e0b859ef-ab60-48aa-81e5-4fb862ac0358",
+    "task_run_id": "9cad9d90-f8e6-4dab-9ded-461059c40ec3",
+    "kind": "observer_note",
+    "note": "Percebeu somente quando clicou e por um acaso achou",
+    "created_at": "2026-11-25T23:21:01.199708+00:00"
+  },
+  {
+    "id": "16a25d3f-864b-40b4-bd14-daabe586776d",
+    "session_id": "e0b859ef-ab60-48aa-81e5-4fb862ac0358",
+    "task_run_id": null,
+    "kind": "observer_note",
+    "note": "Ponto importante: o notebook dela é empresarial e por isso não captura as informações",
+    "created_at": "2026-11-25T23:32:22.660887+00:00"
+  }
+]

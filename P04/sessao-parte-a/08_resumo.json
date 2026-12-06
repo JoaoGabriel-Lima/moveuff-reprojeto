@@ -1,0 +1,78 @@
+{
+  "exported_at": "2026-11-16T18:20:58.265Z",
+  "source": "Supabase (leitura somente)",
+  "participant_code": "P04",
+  "session_id": "8a8a8222-c649-4663-88a3-438171621c79",
+  "session_status": "ended",
+  "started_at": "2026-11-16T17:34:58.097+00:00",
+  "ended_at": "2026-11-16T17:45:39.71+00:00",
+  "scenario_version": "round-one-v1",
+  "app_build": "round-two-eval",
+  "totals": {
+    "task_runs": 2,
+    "interaction_events": 135,
+    "pointer_chunks": 123,
+    "pointer_samples": 3543,
+    "participant_presence_records": 1,
+    "researcher_annotations": 2
+  },
+  "events_by_kind": {
+    "action_attempted": 3,
+    "bike_opened": 2,
+    "map_marker_selected": 3,
+    "map_pan_completed": 9,
+    "map_zoom_changed": 15,
+    "route_left": 19,
+    "route_viewed": 19,
+    "semantic_click": 35,
+    "unclassified_click": 21,
+    "visibility_changed": 4,
+    "window_focus_changed": 5
+  },
+  "events_by_route": {
+    "/bicicleta/PWX2390": 18,
+    "/entrar": 5,
+    "/estacoes": 6,
+    "/estacoes/station-lock-1": 7,
+    "/estacoes/station-recharge-1": 3,
+    "/frota": 2,
+    "/gestao": 2,
+    "/mensagens": 2,
+    "/operacao": 88,
+    "/relatos": 2
+  },
+  "events_by_task": {
+    "sem_tarefa": 25,
+    "T1": 4,
+    "T2": 106
+  },
+  "pointer_samples_by_task": {
+    "sem_tarefa": 708,
+    "T1": 435,
+    "T2": 2400
+  },
+  "task_runs": [
+    {
+      "id": "66981469-7bf6-45fe-8245-12fdc4de804f",
+      "task_id": "T1",
+      "attempt": 1,
+      "status": "completed",
+      "started_at": "2026-11-16T17:37:32.081+00:00",
+      "paused_at": null,
+      "accumulated_pause_ms": 0,
+      "ended_at": "2026-11-16T17:38:57.081+00:00",
+      "cancel_reason": null
+    },
+    {
+      "id": "cfe27a09-8000-4969-8c2c-432054cbc148",
+      "task_id": "T2",
+      "attempt": 1,
+      "status": "completed",
+      "started_at": "2026-11-16T17:39:06.302+00:00",
+      "paused_at": null,
+      "accumulated_pause_ms": 0,
+      "ended_at": "2026-11-16T17:45:22.97+00:00",
+      "cancel_reason": null
+    }
+  ]
+}

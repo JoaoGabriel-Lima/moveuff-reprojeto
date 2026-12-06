@@ -1,0 +1,58 @@
+[
+  {
+    "id": "33f34e9c-fb20-4b1a-a318-7ffc0c874036",
+    "session_id": "6db95b34-1c36-4d2f-b335-18e0d85bca2a",
+    "task_run_id": null,
+    "kind": "observer_note",
+    "note": "Ele não viu o botão de avisar o usuário. O Botão existia",
+    "created_at": "2026-11-16T17:51:16.899931+00:00"
+  },
+  {
+    "id": "ee1e697b-9b00-439f-a48e-657588e3b2d2",
+    "session_id": "6db95b34-1c36-4d2f-b335-18e0d85bca2a",
+    "task_run_id": "e0d9184e-7612-4066-a68f-9182760699cb",
+    "kind": "observer_note",
+    "note": "Ele não percebe O botão de avisar novamente",
+    "created_at": "2026-11-16T17:52:48.709847+00:00"
+  },
+  {
+    "id": "0cfbe3a4-e953-481c-974d-6ae0eb64fa8f",
+    "session_id": "6db95b34-1c36-4d2f-b335-18e0d85bca2a",
+    "task_run_id": "e0d9184e-7612-4066-a68f-9182760699cb",
+    "kind": "observer_note",
+    "note": "Centralizou e ele não percebeu",
+    "created_at": "2026-11-16T17:53:52.542328+00:00"
+  },
+  {
+    "id": "0cf1fc96-f69d-4b5f-ab80-35ad18bd8fa1",
+    "session_id": "6db95b34-1c36-4d2f-b335-18e0d85bca2a",
+    "task_run_id": "e0d9184e-7612-4066-a68f-9182760699cb",
+    "kind": "help_offered",
+    "note": null,
+    "created_at": "2026-11-16T17:57:29.108358+00:00"
+  },
+  {
+    "id": "72ed1248-477f-4dc5-be42-613a4d386d93",
+    "session_id": "6db95b34-1c36-4d2f-b335-18e0d85bca2a",
+    "task_run_id": "e0d9184e-7612-4066-a68f-9182760699cb",
+    "kind": "observer_note",
+    "note": "Ajuda oferecida para encontrar o nome do usuário",
+    "created_at": "2026-11-16T17:57:46.868922+00:00"
+  },
+  {
+    "id": "84c841a7-64ec-4825-b54f-504f0f981660",
+    "session_id": "6db95b34-1c36-4d2f-b335-18e0d85bca2a",
+    "task_run_id": "e0d9184e-7612-4066-a68f-9182760699cb",
+    "kind": "observer_note",
+    "note": "O botão de voltar ter retornado para a estações e não gestão gerou confusão",
+    "created_at": "2026-11-16T18:00:58.022098+00:00"
+  },
+  {
+    "id": "1e751d39-b471-42df-9f3c-4c6d27f8765e",
+    "session_id": "6db95b34-1c36-4d2f-b335-18e0d85bca2a",
+    "task_run_id": "e0d9184e-7612-4066-a68f-9182760699cb",
+    "kind": "observer_note",
+    "note": "Demorou, mas entendeu o gráfico",
+    "created_at": "2026-11-16T18:02:58.27942+00:00"
+  }
+]

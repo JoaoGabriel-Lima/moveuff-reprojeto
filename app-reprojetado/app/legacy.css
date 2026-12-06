@@ -1,0 +1,46 @@
+.gm-style iframe + div {
+  border: none !important;
+}
+html {
+  overflow-y: auto;
+  display: flex;
+  width: 100dvw;
+  min-height: 100dvh;
+  max-width: 100%;
+}
+
+[data-overlay-container="true"] {
+  display: contents;
+}
+
+body {
+  max-width: 100%;
+  display: flex;
+  width: 100%;
+  min-height: 100%;
+}
+
+.study-google-map .gm-style .gm-style-iw-c {
+  background-color: #17181c !important;
+  border: 1px solid #343542;
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 35%);
+  padding: 0 !important;
+}
+
+.study-google-map .gm-style .gm-style-iw-d {
+  background-color: #17181c !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+}
+
+.study-google-map .gm-style .gm-style-iw-tc::after {
+  background-color: #17181c !important;
+}
+
+.progress-ring__circle {
+  transition: stroke-dashoffset 0.35s;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}

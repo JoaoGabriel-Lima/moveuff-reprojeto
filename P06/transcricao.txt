@@ -1,0 +1,213 @@
+Moderador: Olá, [P06]. Tudo bem?
+P06: Alô?
+Moderador: Olá, [P06]. Tudo bem? Eu... eu estava mutado, desculpa.
+P06: Não, não, tudo bem.
+Moderador: Ok.
+P06: Boa pergunta. A gente vai fazer um a um, depois [moderador], depois o [P08].
+Moderador: O ideal é um a um, mas caso seja uma questão... tem algum... algum empecilho em relação a tempo, eu consigo adiantar a sua e fazer bem rápido.
+P06: Ah, tá. Então vamos dar uma aceleradinha, porque hoje... hoje eu vou ter que sair cedo.
+Moderador: Tá ótimo. É...
+P06: Vamos lá.
+Moderador: Bem, hã, inicialmente, muito obrigado por voltar. É a segunda parte do meu TCC, né, sobre a interface, é... que vai apoiar, enfim, toda a parte de operação do MoviUF. E, desde a nossa última conversa, essa interface foi completamente refeita, e hoje eu quero ver como você usa a nova versão.
+Moderador: É... no geral, serve as mesmas regras, então eu não estou te avaliando, não tem uma resposta certa ou uma resposta errada, e você pode, a qualquer momento, é... deixar de responder ou encerrar a participação da entrevista, tá?
+P06: Tá bom.
+Moderador: É... inicialmente, pra começar, eu preciso que você... é... eu vou só perguntar algumas... algumas perguntas em relação à autorização, e aí você fala se você autoriza ou concorda, tá bom?
+P06: Tá bom.
+Moderador: É... a primeira: você concorda em participar desta segunda etapa?
+P06: Concordo.
+Moderador: Você autoriza a gravação do áudio?
+P06: Sim.
+Moderador: Você autoriza o compartilhamento e a gravação da tela?
+P06: Autorizo.
+Moderador: Você autoriza o registro técnico das interações e o questionário?
+P06: Sim.
+Moderador: Então podemos começar. É... bem, vai ser o mesmo processo da última vez, então a gente vai ter ali um operador fictício, que no caso seria você. Você trabalha na central de operações e você vai utilizar a interface.
+Moderador: É... pra... como você tem um tempo bem curto, é... a ideia é eu vou separar as duas etapas, mas vai ser de uma forma bem mais enxuta. Eu vou compartilhar o link da primeira etapa.
+Moderador: Eu não sei se você pode compartilhar a tela. Você consegue?
+Moderador: Quando eu te mandar.
+P06: Consigo, sim.
+Moderador: Ok. Então, eu vou te mandar o link. Você vai acessar esse link, vai colocar seu nome, vai compartilhar a tela, e...
+P06: Tá bom.
+Moderador: É... esse é um primeiro cenário. Então, o que você precisa fazer é, basicamente, falar em voz alta o que você tá pensando, fazer uma análise da situação da... da bicicleta. É o mesmo cenário do nosso último teste, então você vai.
+P06: Uhum.
+Moderador: Precisar entender o que... o que está acontecendo no sistema. E, no final, você precisa me falar, é... uma... uma hipótese da causa, do... de um possível problema, ou o que está acontecendo na interface como um todo.
+P06: Beleza.
+Moderador: Ok. Você pode colocar o.
+P06: Uhum.
+Moderador: Qualquer nome, o seu, o que você quiser.
+P06: Eu sou... eu sou ve... sou vibeco.
+Moderador: É. Ok.
+P06: Vou ver.
+Moderador: Ok. É... eu não vou poder te dar muitas dicas, então o que você precisa fazer é explorar a interface e me falar, nesse cenário, é... o que está acontecendo, e trazer ali uma hipótese de uma causa, tá bom?
+P06: Beleza, percebi.
+Moderador: Aí, uma informação importante é que.
+P06: Eu não poderia fazer isso, tá?
+Moderador: Oi?
+P06: Eu não poderia fazer isso que eu acabei de fazer.
+Moderador: Você conseguir travar uma bicicleta que não está apresentando nenhuma falha?
+P06: A bicicleta tem movimento, o cara pode cair.
+Moderador: Entendi. É...
+P06: Tem que ser só com velocidade zero, depois de um certo tempo.
+Moderador: Entendi. Mas, no caso, travar por si só não iria reduzir a velocidade da bicicleta? Ou, tecnicamente, o travar pra você.
+P06: É o seguinte, eu entendo que desligar a assistência você corta o motor, e travar você aciona um trava rodas.
+Moderador: Entendi.
+Moderador: Ok.
+P06: Alarme é beleza. Alarme é beleza. O alarme funcionou, então tanto faz, tanto faz.
+P06: Movimento. Ah, que legal.
+P06: Maneiro, maneiro, maneiro, maneiro. Isso aqui eu gostei.
+P06: Aquela sugestão lá que tinha passado, né, de botar uns comentários permanentes. Dados técnicos.
+P06: Gostei desse termo também.
+P06: Aí tem um pop... pera. Aí tem um pop-up, eu não preciso ficar vendo o que eu não quero.
+P06: Gostei, gostei, gostei. Deixa eu ver se desligo essa área de aqui.
+P06: Isso aqui é maneiro também. História de viagem.
+P06: Ah, isso aqui eu também gostei. Episódio.
+P06: Projeto. Ah, e agora você tem o playback, show.
+P06: Top, top, top. Excelente isso aqui.
+P06: Técnico. Registro de manutenção.
+P06: Contexto, contexto.
+Moderador: Nesse cenário, você consegue... é... me trazer, por exemplo, o... o estado geral do sistema? Por exemplo, é... tem... a gente tem uma bicicleta que tá ali num estado de alerta. Você consegue me falar, a partir da sua análise, o que você acha que aconteceu e qual foi uma possível causa do que aconteceu?
+P06: Vamos ver aqui. Última leitura em 15 minutos. Deixa eu ver.
+P06: Reconheceu o quê? Reconheceu... reconheceu o quê?
+P06: Só pra eu saber se é um vídeo?
+Moderador: É um... é, sim, na ideia de uma ocorrência.
+P06: Vou chamar... pera aí, mano.
+P06: Pegue os pacotes na telemetria.
+P06: Maneiro. Tem mais dicas aqui.
+P06: Maneiro.
+P06: Hum. A bicicleta tá tranquila.
+P06: Só essa aqui que tá ruim, né.
+P06: Pô, parece que a bateria tá baixa mesmo.
+Moderador: Sim. É...
+P06: Deixa eu...
+Moderador: Você acha que as informações que aparecem nessa tela, elas conseguem trazer pra você, de uma forma concisa, o entendimento necessário pra você poder avaliar uma situação a ponto de você, por exemplo, abrir um chamado para a equipe de campo, ou... ou algo do tipo? Você consegue... você sente que falta alguma coisa pra você tomar uma decisão?
+P06: Não, aqui tem bastante coisa. Tem bastante informação aqui. Eu gostei.
+P06: Tem as dicas também. É, isso aqui tá maneiro, tá maneiro.
+P06: Dá pra ver aqui que ela não tem nenhum... não tem nenhum histórico de problemas. Parece que a bateria é baixa mesmo.
+Moderador: Perfeito.
+P06: Outra bicicleta... outra bicicleta aqui tá com sinal bom também.
+P06: Gostei, gostei. Vamos ver a frota.
+Moderador: Eu posso agora... eu vou agora te mandar só um outro link com uma outra sessão, que... um outro cenário que nós temos, onde é um cenário mais completo, que seria um cenário com uma frota cheia, é... com outros... outras variantes de problema. E... e aí eu... eu quero que você analise também. E lá vai ter uma questão até que eu acho que é interessante pra você, que seria em relação aos próprios... aos próprios códigos de erro, né, as próprias informações de erro.
+Moderador: Eu te mandei, aí você pode fechar essa, ou, enfim, é... abrir outra numa nova guia. E...
+P06: Ah, tá no chat. Ah, tô vendo.
+Moderador: Uhum.
+Moderador: Perfeito. Aí a gente já tem um cenário muito mais cheio em relação a... enfim, às bicicletas, aos erros, e... e nelas, né, a gente tá usando dados fictícios, mas o objetivo é que você analise e veja como que é o cenário, é... geral, e que também, é... possa, hã, me informar se, pra você, numa visão técnica, essa... por exemplo, esses... esses erros, hã, dessas bicicletas, eles fazem sentido, se, é... pra você, as informações, elas, de alguma forma, é... novamente, elas te ajudam, se elas são suficientes pra
+Moderador: você investigar uma situação nesses casos.
+Moderador: E, no geral, se tem algum momento que você ficou em dúvida em relação a... a essa interface, no geral.
+P06: Um momentozinho aqui que eu vou ter que atender o telefone.
+P06: Ok, voltando.
+Moderador: Ok.
+P06: Bom, por aqui eu consegui ver aqui, ó, pressão de hidrogênio tá 6 bar, então eu consigo ver que ela não tá muito baixa não, tá, né? Tá um pouco acima da metade. Queda de pressão de hidrogênio.
+P06: Aí eu vou reconhecer e vou marcar como resolvido. Pra mim não foi um erro.
+P06: É, tem um código ali, né?
+Moderador: Você acha que a... a visualização do mapa, ele faz sentido, ele mostra muita informação? Ou, é... ainda mais nesse cenário da frota, né, você acha que você conseguiria navegar por esse mapa, é... considerando que você precisa identificar e priorizar as bicicletas que estão com problema de forma fácil?
+P06: É, eu consigo. Eu consigo ver exatamente, ó, tem um vermelhinho aqui, ó, que eu vou nela. Tem uma amarelinha ali, vou nela.
+Moderador: Uhum.
+P06: Consigo, consigo. Ó, tem outra vermelha ali, ó. Sem sinal.
+P06: Eu nem cliquei, ó, já soube que tá sem sinal, só de cara, só pelo índice. Esse timing aqui, provavelmente o cara tá há muito tempo com ela, né?
+P06: Isso mesmo. E essa bateria baixa aqui, ó, sem eu ter que ler, ó.
+Moderador: Então, você acha que esses ícones e essas informações, elas ajudam a você até antecipar o problema sem ler?
+P06: Tá? Isso. Isso, isso.
+P06: Ó, esse aqui eu acho que é pressão baixa, uma gotinha.
+Moderador: Sim.
+P06: É esse mesmo. É. Ó, ok, ok, ok.
+P06: Nos outros? Ó, e... a-acho que até o problema continua sendo renderizado, mesmo se eu der zoom out?
+Moderador: Sim.
+P06: Show, show.
+Moderador: E a parte de geração de energia? Você... o que você acha da... enfim, dessa... dessa parte de gestão? A gente tem ali um... uma série de formas de visualizar e de... e de entender como essa interface funciona, então eu queria que você desse uma olhada e me falasse se faz sentido.
+P06: Geração de energia... isso aqui é painel solar?
+Moderador: Sim. E tem também uma seção pra hidrogênio.
+P06: Como que é estabelecido se você esperasse? Se eu salvaria?
+Moderador: Bem, nesse caso, por estar simulado, é... não tem muito uma heurística definida, mas na aplicação final, o que eu imaginei seria mais ou menos o que se espera, é... de um dia de produção de cada... cada... enfim, cada estação de recarga teria ali um esperado por dia, de acordo com a quantidade de placas, e aí o esperado total do... do sistema seria a soma do esperado de todas as estações. Eu não sei se faz muito sentido. Quando eu fiz a concepção, foi o que eu pensei, até
+Moderador: pra que possa ter uma comparação de quando a bicicleta... quando a estação de recarga gera um valor muito menor do que deveria ser gerado durante o dia.
+P06: É, talvez. Talvez seja meio chute estabelecer um valor esperado, mas dá pra comparar com a média das demais, se elas não estiverem muito longe entre si.
+Moderador: É, sim. Mas aí, pra comparar com a média das demais, todas as estações de recarga deveriam ter a mesma quantidade de placas.
+P06: Ah, tá, entendi. Dá pra fazer.
+P06: Aí divide por... dá pra ver, mas divide pelo número de placas, normaliza de alguma forma.
+Moderador: Com certeza.
+Moderador: É. Não foi muito foco. Enfim, deixa isso pro futuro.
+Moderador: É. Deixa isso pro futuro.
+P06: Uhum. Deixa pro futuro.
+P06: Bastante. Deixa eu ver esse gráficozinho aqui.
+P06: Ah, tá, horário. Deixa eu ver.
+Moderador: É, tem bastante... várias variações nesse gráfico pra você poder visualizar tempos diferentes e, enfim.
+P06: Na verdade, isso aqui... isso aqui é potência, né, não é o gerado. Porque, tipo, 8 da manhã tem que começar em zero.
+Moderador: É, eu não sei. Nesse caso, meio que quando eu montei, eu meio que simulei tudo, então eu não tenho muita... muita noção se faria sentido ou não. É... nesse caso.
+P06: Não, não, isso aqui é um.
+Moderador: Todas as...
+P06: É, isso aqui.
+Moderador: As estações.
+P06: Não, isso aqui é um... é, isso aqui é um gerado. É porque isso aqui é um gráfico de potência, mas de energia acumulada teria que começar em zero e acumulando ao longo do dia.
+Moderador: É.
+P06: Até porque tu vê que a... a unidade aqui é kilowatt, e tu vê que a energia é de fato kilowatt-hora, é o acúmulo ali. O acúmulo disso.
+P06: Enfim, gerado.
+P06: Enfim, é um detalhe. Bom, bom, bom, trabalho.
+Moderador: Bom.
+P06: Bom, dá pra... ah, tem a data aqui também, né? Consigo botar o dia, o horário, por estação. Eu consigo botar o gráfico de uma estação também.
+P06: Ah, tá bom, tá bom. Gostei, gostei disso aqui.
+P06: Dá pra trabalhar bem com esse... com esse gráfico.
+Moderador: Muito bom.
+P06: Diferenças.
+P06: Mais alguma coisa?
+Moderador: Hã... do uso não. Agora vem só a parte das perguntas. É... no geral, eu queria só entender, assim, o que você percebeu de diferente em relação à versão que você viu da outra vez.
+Moderador: Não precisa lembrar de tudo, mas a ideia é entender, é... o que você acha que melhorou, o que... assim, do que você lembra, e o que, hã... é... você percebeu que dificultou a você entender uma situação ou facilitou.
+P06: Bom, eu tenho aqui... tinha sugerido aqui esses pop-ups aqui, ó. Ó, primeiro: "Observação histórica pra outros operadores". Foi algo que eu sugeri agora tem.
+P06: Show. "Dados técnicos", sei lá, "dados de telemetria", mas que eu posso também com o pop-up.
+P06: Interessante. Bom.
+P06: É... não sei se tinha essas ações antes, não lembro mais. Mas é algo que eu sugeriria ter, caso não tivesse.
+P06: Aí eu gostei das dicas também, "Causas possíveis" aí, ele já dá uma... uma moral pra quem estiver operando.
+Moderador: Uhum.
+P06: Aí tem o... também tem o... tem o registro de viagem. Deixa eu ver aqui. Deixa eu ver se eu consigo essa saída de cabeça.
+P06: O que é aqui?
+P06: Como que abre o registro de viagem agora?
+P06: Talvez o quê?
+P06: Ah, tá aqui, ó. Ah, isso aqui é algo que eu sugeri também, tem o playback.
+P06: Agora tem.
+P06: Tá. Não, gostei, gostei.
+P06: É isso, é isso.
+Moderador: Bom.
+P06: Não vi nada que me prejudicou, não. Ah, a única coisa é, tipo, tu não poder trav... não pode travar a bicicleta quando em movimento, mas fora isso tá ok.
+Moderador: Perfeito. É... você... enfim, na... na última... na... na nossa última conversa, eu lembro de você ter falado sobre a questão do mapa, né, que antes o mapa não ficava na primeira tela, e você chegou a mencionar que você iria, é... pro mapa direto. É...
+P06: Ah, porque ele tá na primeira tela, né?
+Moderador: É, exatamente. E eu apliquei essa alteração. E como você, assim, enxerga isso agora?
+Moderador: Você acha que realmente foi uma decisão acertada, ou de alguma forma deveria estar escondido e outra coisa deveria estar em primeiro plano?
+P06: Antigamente o mapa era uma aba separada?
+Moderador: Era uma aba separada. Antes era só uma tela de informações.
+P06: Não, não, não, não, não. Isso aqui tá bem melhor. Tu vê... tu vê o quanto que eu fiquei manipulando esse mapa aqui no momento... desde que eu comecei a tocar no... no momento inicial que eu toquei, eu já tava manipulando esse mapa aqui.
+P06: Pra você ver.
+Moderador: Sim.
+P06: Na verdade, a mai... a maior parte do meu... dos... sei lá, eu diria que eu tô com 60, 70% dos meus olhos nesse mapa, comparado com o menu.
+Moderador: Perfeito, perfeito. Hã... no geral, é isso. É... tem só uma última etapa.
+Moderador: É... eu meio que pulei, né, as tarefas em si, já que você tinha um tempo bem apertado. É... a partir daí você pode parar de compartilhar a tela.
+Moderador: É... a última etapa é um formulário que tem 10 perguntas, que só tem de 1 a 5, pra você avaliar. Você poderia fazer nessa chamada.
+Moderador: É bem rápido, as perguntas é tipo... é super simples, basicamente quase um resumo do que você falou aqui. É totalmente anônimo, então quando você acessar você precisa colocar o código, o seu código de... de análise que eu uso no TCC, que é P06, e aí você pode preencher, e depois disso está tudo feito.
+Moderador: Aí eu não vou falar nada pra você preencher aí.
+P06: Foi.
+Moderador: Tá ótimo. É... tem alguma coisa importante sobre a operação, sobre a interface, que eu não te perguntei e você gostaria de falar?
+P06: Não.
+Moderador: Então, ok. É... muito obrigado pela participação. É... as respostas vão ajudar, principalmente nessa conclusão do... do reprojeto, da reavaliação.
+Moderador: E, como eu falei da última conversa, todas as respostas são analisadas de maneira totalmente, é... acadêmica, então a sua identidade vai ser preservada. E pronto, acabou.
+P06: Por acaso esse seu site tem a demo que fica no ar sempre?
+Moderador: Tem. É esse link aí mesmo, é só você não colocar o...
+P06: Como?
+Moderador: É você acessar esse link aqui que eu vou te mandar.
+Moderador: Pronto. O que eu te mandei ele vai... não vai te atrelar a nenhuma sessão de... é... de pesquisa, aí vai ter o nome, e aí você pode acessar o cenário completo, direto.
+Moderador: Não tem como mudar pro cenário reduzido, porque foi só pra... pra comparação de... enfim, de uso com a interface antiga, que era o mesmo cenário.
+P06: Tá bom, então.
+Moderador: No geral, você achou que a interface, ela... é... tá mais prática, realmente está mais organizada também?
+P06: Muito melhor.
+Moderador: A outra... eu queria até trazer a outra, né, mas aí eu mudei a versão, mas a outra é bem diferente.
+P06: A estação lá? Não, não, não, só vi melhorias. Só vi melhorias.
+P06: Meus parabéns.
+Moderador: Ah, tá ótimo.
+P06: Show. Obrigado, [moderador].
+Moderador: Muito obrigado. É... só uma pergunta. É... a próxima entrevista é com o [P07].
+Moderador: Ele vai entrar? Ele tá aí?
+Moderador: Você tem acesso a ele ou não?
+P06: Ele tá aqui na minha frente.
+Moderador: Ah, que legal. Então...
+P06: Você envia o link pra ele ou me repassa pro envio?
+Moderador: Tá. Se quiser enviar esse mesmo link, seria ótimo pra mim.
+P06: Tá bom então. Vou passar pra ele.
+Moderador: Muito obrigado, [P06].
+P06: Show. Valeu. Obrigado.
+Moderador: Valeu. Tchau, tchau.

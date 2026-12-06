@@ -1,0 +1,14 @@
+[
+  {
+    "session_id": "e0b859ef-ab60-48aa-81e5-4fb862ac0358",
+    "client_instance_id": "8564e3e8-ce96-43ce-a921-e20e89aa1807",
+    "route": "/gestao",
+    "selected_bike_id": null,
+    "visibility": "visible",
+    "viewport_width": 1920,
+    "viewport_height": 945,
+    "pending_event_count": 0,
+    "pending_pointer_chunk_count": 6,
+    "last_seen_at": "2026-11-25T23:23:09.165+00:00"
+  }
+]

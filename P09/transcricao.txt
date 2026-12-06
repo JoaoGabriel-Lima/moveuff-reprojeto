@@ -1,0 +1,507 @@
+Moderador: Olá, [P09], tudo bem?
+P09: Oi, bom dia.
+Moderador: Bom dia, Satélite.
+P09: Oi? Tudo certo e você?
+Moderador: Tudo certo também.
+P09: Legal.
+Moderador: Só... como é que está o meu fone? Porque eu achei que ele estava conectado e ele conectou no meu celular, e aí eu não percebi. Ok.
+P09: Uhum.
+Moderador: Hã... deixa eu só mudar aqui o microfone também, senão vai ficar ruim.
+Moderador: Tá. Consegue me escutar bem, né?
+P09: Sim. Aham.
+Moderador: Então, está ótimo. É... primeiro, só para eu saber e me organizar: quanto tempo você tem? Você tem 30 minutos?
+Moderador: Ou é mais reduzido? Porque normalmente eu tenho visto que algumas pessoas estavam com menos tempo, e aí eu estou adaptando conforme a disponibilidade.
+P09: Está tranquilo. Eu estou... eu estou com esse horário reservado.
+Moderador: Tá, então está ótimo. É... está bom. Hã... muito obrigado, é, por retornar.
+Moderador: Essa é a segunda parte do meu TCC, né, sobre o sistema que vai apoiar ali a central de monitoramento do projeto Moviuf. E, desde a nossa última conversa, a interface que você viu, ela foi refeita, então eu quero entender como você utiliza essa nova versão.
+Moderador: E, no modo geral, acho que vale as mesmas regras que a gente já tinha... é... que eu tinha comentado com você da última vez, que não é uma avaliação, não tem uma resposta certa ou errada, você pode deixar de responder qualquer pergunta em qualquer momento, ou até mesmo deixar de participar da... dessa entrevista, dessa conversa. É... antes de tudo, só por protocolo, eu vou fazer algumas perguntas em que, é, basicamente perguntando se você autoriza o consentimento ou não, e aí você precisa responder ou com "eu concordo",
+Moderador: ou "eu discordo", ou "eu autorizo", ou "eu não autorizo". Está bom?
+P09: Beleza.
+Moderador: É... bem, a primeira pergunta é: você concorda em participar dessa segunda etapa?
+P09: Sim.
+Moderador: Ok. Hã... você autoriza a gravação do áudio?
+P09: Sim.
+Moderador: Você autoriza o compartilhamento e a gravação da tela?
+P09: Sim, também.
+Moderador: E, por último, você autoriza o registro técnico das interações e o questionário?
+P09: Sim.
+Moderador: Então, está ótimo. É... vai ser bem rápido. A gente não vai ter uma etapa de perguntas antes da interface, então a gente vai basicamente pular já para a interface.
+Moderador: É... vão ser dois cenários. O primeiro cenário vai ser um cenário idêntico à primeira etapa.
+Moderador: Ah, só uma informação: a sua câmera, ela está meio travada, e aí eu não sei se sou eu. Agora está bom.
+Moderador: Só está pixelado, mas eu não sei se sou eu ou se sou você. Eu acho que pode ser eu, na verdade.
+P09: Não sei. É... a conexão com a internet, será?
+Moderador: Eu acho que é a minha. Hã... deixa eu dar uma olhada.
+Moderador: Engraçado que... só para eu acertar, para não ter nenhum... nenhuma chance da gente ser interrompido.
+Moderador: Tá, um minuto.
+Moderador: Pronto.
+Moderador: Você ainda consegue me ouvir? Eu mudei de... eu mudei o meu Wi-Fi.
+P09: Ah, tá. Deu uma mudança na imagem.
+Moderador: Ok. Mas consegue me ver e me ouvir normal, certo?
+P09: Sim. Aham.
+Moderador: Tá. É... na última conversa, a gente acabou fazendo uma... quase como se fosse uma sessão exploratória. A gente vai seguir um pouco desse caminho também nessa, mas é... tem tudo... é... mas seguindo um pouco do contexto da persona da última entrevista, né.
+Moderador: A gente tem aí um operador fictício que está assumindo o turno, e você vai utilizar a interface de monitoramento para tentar entender a situação geral, tentar descobrir mais ou menos o que você examinaria primeiro. É... não sei se você vai lembrar ou não, mas é exatamente o mesmo cenário da última, com as mesmas informações, só com a interface remodelada.
+Moderador: Então, é... eu vou te enviar o link dessa sessão. Se você conseguir compartilhar a tela, seria ótimo para mim.
+Moderador: Se não conseguir, não tem problema. E aí, a partir disso, você vai poder, é... fazer as suas observações e tentar me dizer se... o que a interface, ela te diz em relação a esse primeiro cenário.
+Moderador: Tudo bem?
+P09: Está bom.
+Moderador: Aham. Então, eu vou te mandar o link. Ok, vou te mandar no chat, e aí você vai poder utilizá-lo.
+P09: Aquele link anterior que você havia me enviado, ele deixou de ser atualizado ou acompanhou as atualizações do que você foi fazendo?
+Moderador: Hã... ele, é... seguiu as atualizações, porque eu fiz o reprojeto no mesmo repositório. Até tenho uma outra cópia, só que ele não está, é... disponível. Mas você gostaria de visualizar o quê?
+Moderador: Tipo, ter uma comparação?
+P09: Não, não. É... era só uma... uma observação que, depois de um tempo, eu deixei a janela aberta, né, então depois eu acessei novamente e naveguei com mais calma, né, e daí eu observei que tem uma tela só. É... bom, fala já para você.
+P09: Vai que mudou, né, pode ser que ela tenha mudado. Mas que tem a tela do mapa, ela tem uma quebra, né, que quando você clica no menu da interface toda, ela é sempre na esquerda.
+Moderador: Uhum.
+P09: É... e quando você clica no mapa, o mapa entra na esquerda e o menu, tipo de visualização de informações, fica na direita. E isso é uma quebra bem... bem grande, né, porque o menu some e a navegação vai para...
+Moderador: É.
+P09: Para a direita. Daí foi uma observação que eu pensei: "ah, eu vou falar isso para ele para..." porque isso gera uma quebra de expectativa, né, da... do funcionamento da interface, do padrão da interface. Mas eu acessei aqui, vou transmitir a tela para você.
+Moderador: Ok. É... assim, ficou... acho que a interface, ela está... acho que é bem diferente em relação à última versão. É... acho que depois, no final da entrevista, eu posso mostrar melhor um pouco do processo, porque, na verdade, assim, a primeira interface, ela foi algo bem fora.
+Moderador: Você pode digitar qualquer nome que você quiser, o seu ou o que você achar melhor. É... e, bem, essa é a interface já refatorada.
+Moderador: Você pode mexer à vontade, tentar entender o que a situação te fala. Se você lembrar do último cenário, você vai acabar percebendo as mesmas coisas.
+Moderador: Então, é... é um ponto.
+P09: O que eu tinha te comentado era do mapa, mas agora não... acho que o mapa já aparece aqui, então não tem uma aba "mapa", né?
+Moderador: Exatamente.
+P09: Legal. Nossa, ficou bem... bem diferente, né? Tipo... é... você chegou a usar a Cloud ou?
+Moderador: Hã... para o desenvolvimento, sim. Para o design system, não. Na verdade, tem até o input, até o componente de suíte que você vai ver lá nas preferências, foi feito à mão, o desenho dele primeiro.
+Moderador: Então, hã... o Cloud foi muito mais para o auxílio em relação a algumas... alguma parte, principalmente a parte da simulação. É... a parte até visual de integração também não foi... a disposição toda foi pensada em prototipe antes, então, na verdade...
+P09: Uhum.
+Moderador: No final da entrevista, eu vou te mostrar o Figma, porque ele não faz muito parte do escopo, e aí tem toda uma questão de viés também, que eu acho que talvez eu já esteja quebrando. Mas, é... na verdade, tudo que você está vendo, é... foi feito antes. Tipo, todo o prototipo.
+Moderador: Então, na verdade... bem, é... é isso.
+P09: Está bom.
+P09: Tem uma... é... uma coisa... eu posso fazer tipo observação já?
+Moderador: Pode, pode, à vontade.
+P09: Hã... eu acho legal esses cards serem clicáveis, né, tipo, auxilia bastante na... na navegação de quem vai utilizar. Mas também tem uma... uma coisa que eu fico pensando que, claro, o hover, ele dá um sinal de interatividade, e quando você clica, dá uma confirmação também que é interativo. Mas ele não tem uma informação textual falando assim "ver", sabe?
+P09: Tipo, que...
+Moderador: Hum, sim.
+P09: Mesmo que você pode navegar através desse card. Porque normalmente esses negócios, eles parecem quase como se fosse KPI, sabe? Tipo, é... como se fosse só números grandes relevantes da interface, e meio que só de aparência, mas não, eles são interativos.
+Moderador: Sim. É um bom ponto mesmo.
+P09: É... ver detalhes. Ah, tem uma tela daí que entra.
+P09: Foi adicionado bastante coisa, né, desde a última vez?
+Moderador: Foi. É... assim, foi um reprojeto bem geral da interface, muito com o foco mesmo de atender todo o escopo de operação. Então, tem coisas que estão... não existem por estar fora do escopo.
+P09: Uhum.
+Moderador: É... mas aqui eu acho que é quase a nível de atender a totalidade do projeto e do que faz parte da operação, eu acho que está bem... bem completo, eu acho.
+P09: Sim, aham. É, tanto que ele está com... com bastante função, assim, é... comparando com o [sistema da empresa], né, que nós temos, que seria o equivalente. É... a gente não chegou ainda nessa etapa.
+P09: A gente está com tantos problemas técnicos que... que ficou pausada a parte da interface, assim, tipo, ela nem... nem acompanha, assim, sabe?
+Moderador: Sim.
+P09: Mas está bem legal. Nossa, tipo, está bem mais... é... completo mesmo. Chamado aberto.
+P09: Aqui os relatos seriam tipo feedbacks, né, seriam avaliações.
+Moderador: Isso. Ou, por exemplo, alguns reportes de problema vindos do usuário. É... você vai ver que tem um outro cenário, que é um cenário mais completo.
+Moderador: Aí ele vai atender tudo que essa página não mostra ou diz que ainda não tem. Essa por levantamento estatístico, é... é a mesma... é... o mesmo cenário da última, então eu não adicionei nada a mais.
+Moderador: Mas o cenário B, ele... ele tende a ser bem mais completo.
+P09: Esse tudo pega de um sensor que está no veículo.
+Moderador: No caso, nessa tela que você está vendo, essa é a geração da estação de recarga.
+P09: Ah, da estação. Nada a ver com o veículo.
+P09: Viajei.
+P09: Aqui seria trajetos, né?
+Moderador: Isso. É, está no singular, né. Também é um bom ponto.
+P09: Uhum.
+P09: Eu tinha chegado daqui, né? Eu tinha clicado aqui, daí eu... ah, entendi.
+P09: Beleza.
+P09: De curiosidade, você chegou a usar uma biblioteca tipo Chat CN?
+Moderador: Hã... não Chat CN em específico. Eu fiz uma adaptação de uma biblioteca chamada PortUI. É... foi um pouco da minha inspiração.
+Moderador: Eu, sinceramente, não gosto muito de Chat CN por manter, assim, uma padronização muito grande com todas as outras UIs do mundo.
+P09: Sim.
+Moderador: Hã... acho que também talvez o que esteja chamando um pouco da sua atenção, de forma inconsciente, seja os ícones também, que não são os ícones do Lucid, que são, eu acho, eles também bons, porque são ícones, mas eu acho eles todos muito padronizados, e isso acaba trazendo uma... acho que... acho que é o que tira um pouco das... das diferenças.
+P09: Uhum.
+P09: Eu gostei bastante, tá? É... achei bem... bem massa.
+Moderador: Que bom.
+P09: Tem uma...
+Moderador: Pode falar.
+Moderador: É porque a minha pergunta ia já ia talvez fugir do que você ia falar 100%, então eu acho mais fácil você falar primeiro.
+Moderador: Ah, tá.
+P09: Não, não, na verdade era só uma observação que ali na empresa, é... a equipe de TI fez um projeto, tipo, inteiramente tipo vibecode, né, assim, tipo, não teve uma mão de uma pessoa, assim, e foi, tipo, nossa, um grande projeto. Você sabe o que é um ERP?
+Moderador: Sim.
+P09: Então, eles fizeram um ERP, é... da empresa, e daí, tipo, imagina isso, fazer um ERP super, tipo, extremamente vibecodado, assim.
+Moderador: Ai, meu Deus.
+P09: Então, veio, assim, uma coisa gigantesca, com várias funções e telas e etc., e daí falaram: "ó, pronto, está na sua mão agora, você pode mexer e fazer as... a... o que você achar melhor, né, como designer". Daí, óbvio, né, me diverti e tal, mas também, cara, como dá trabalho você ficar corrigindo, tipo, depois, né, e tal.
+Moderador: Problemas de uso, né, e a falta... isso não ter sido pensado antes faz com que o projeto e o processo seja muito mais complexo, né.
+P09: Aham. Então, daí eu acabei, tipo, tendo bastante trabalho, assim, de, ah, analisar... no caso, tem uma parte que é meio... meio, tipo, você consegue dar para uma IA e falar: "não, agora você tem o papel de fazer o básico de um designer", beleza, ele faz, ele inicia, e depois você fica com o restante, que é mesmo printar e ficar observando. Aí eu vi que tem esse... esse... atalho aqui, né, que está bem bonitinho, e no jeito que estava na interface que eles vibecodaram, estava puro texto, assim,
+P09: o atalho era como se fosse um texto, tipo, não dava para entender se era uma sugestão de atalho ou se era texto puro no input ali, sabe?
+Moderador: É.
+P09: É... enfim, está, tipo... aqui fica bem mais claro que é um botão de atalho.
+Moderador: É... é... é... assim, e tem, acho que tem uma regra, né, é... da parte da fonte, né, é... eu acho que eu usei alguma... enfim, a fonte Monospace para poder deixar bonitinho, pequenininho, mas existe uma guideline para você colocar esse... esse shipzinho de... esse... de... para representar shortcut.
+P09: Hum.
+Moderador: E aí é bem interessante também ver, porque se você acaba fazendo diferente, fica realmente bem fora, né, parece um botão a mais, tipo um botão de enviar.
+P09: É.
+Moderador: É confuso.
+P09: Você tem agora, tipo, alguma atividade específica? Pode dar sequência, pode.
+Moderador: Tá. É... é... a ideia seria, nesse primeiro cenário, você, é... tentar me falar, né, a gente sabe que tem uma bicicleta com problema, que é o mesmo cenário do último, mas ali ele está dizendo que ele está com a comunicação degradada, tudo bem. Você consegue, a partir dessa... das informações que são mostradas, tentar levantar uma causa, uma hipótese e, hã, a partir da UI, tomar uma decisão em relação ao que você faria nesse cenário?
+P09: Uhum. Seria em relação a esse que está em atenção, isso?
+Moderador: Exato.
+P09: É o mesmo que está andando?
+Moderador: Não.
+P09: Ah, tá.
+Moderador: Nesse caso é porque você tinha aberto essa bicicleta YT no menu lateral antes, e aí ficou aberto.
+P09: Pera aí, então, deixa eu recarregar. Tá. Então, daí, tipo, seria assim, eu, no caso de uso normal, eu entraria no atenção, ele ia me mostrar qual que é o veículo com atenção.
+Moderador: Uhum.
+P09: E daí... só repete essa pergunta, por favor.
+Moderador: Hã... você sabe que ele está com comunicação degradada, mas até o momento que você vê esse alerta, você não sabe o motivo ou uma possível causa. Você acredita, no caso, aí vai depender da sua análise, né, e aí você teria que fazer essa análise, é... que a interface consegue te explicar ou consegue te dar uma dica da causa ou de uma possível causa para que a comunicação, é... ficasse degradada, e também qual seria a ação que você tomaria pela interface, é... dado o que você conseguiu aí
+Moderador: ter com essa hipótese, é... enfim, qual é a ação que você tomaria? Acho que essa seria a pergunta.
+P09: Uhum.
+P09: Tem. Ai... desculpa, o olhar do designer é... é... não desliga, né.
+P09: Essa informação, elas estão do mesmo, tipo, para mim, elas estão na mesma classe de leitura do restante, então para mim fica pensando, é como se ela fosse uma informação, tipo, que não merecesse mais atenção que essas outras, sabe? É... tipo, isso aqui é como se fosse uma informação técnica, um dado técnico, e aqui, tipo, é... você precisa resolver esse problema, né, você precisa dar atenção a isso.
+P09: Não sei se talvez agrupar num card separado o... sabe, tipo...
+Moderador: Sim.
+P09: Delimitar que esse é o... a atenção que você precisa dar mesmo, porque aqui ele está tudo no mesmo conjunto, né, daí, tipo, talvez segregar esse... acho que é esse grupo aqui, ou... ou essas ações... não sei se essas ações têm a ver com resolução desse problema. Mas, respondendo à sua pergunta, hã... acho que a comunicação degradada poderia ser pelo sinal fraco, pelo que... pelo que, tipo, a interface dá de informação, eu acabaria associando a isso, tipo, ah, o sinal está fraco, então pode ser que a comunicação
+P09: degradada seja por isso. É...
+Moderador: Entendi.
+P09: Seria, acho que não... não teria muito a ver, né, porque o funcionamento seria... manteria o mesmo funcionamento, independente se a bateria está baixa ou não. Não seria como um telefone que vai desligando funções, né. Mas eu acho que é principalmente o sinal.
+Moderador: Perfeito.
+Moderador: Você, a partir da interface, você tomaria alguma ação? É... tudo bem que existe a divergência?
+Moderador: Por quê? Porque, por você não ter o perfil do operador, talvez isso fique também... tenha também a questão do... do domínio em relação ao uso desse tipo de interface.
+Moderador: Mas você... seria uma situação que você abriria um chamado? Você iria... é... chamar uma equipe de campo para poder atuar nesse problema?
+Moderador: Ou você iria tomar um outro tipo de decisão, por exemplo, hã... dado que, pela sua, né, hipótese, talvez isso possa não ser um problema que necessite de equipe, ou talvez necessite? Como que você veria isso?
+P09: Teria uma questão que é, tipo, se... se... se eu fosse a mesma pessoa, né, da... que fizesse parte ali do... desse perfil, é... teria já um... um conhecimento do contexto se isso acontece com frequência ou não, né, e daí, tipo, acabaria, é... classificando, tipo, ah, beleza, isso é normal, assim, sabe, isso é... não preciso de... não preciso dar tanta atenção a isso. Mas considerando isso, tipo, se eu tomaria alguma ação, eu acho que eu tentaria abrir um chamado aqui. Ah, pera, mas esse botão reconhecer... ah, tá,
+P09: então, tipo, ops, ops, ops, ops. Se eu clico nesse botão... ih, não tem como voltar, pera aí. Operação.
+P09: Continua na mesma. Hum, aqui.
+P09: Ih, depois que eu cliquei, ele não volta ao estado que estava. É...
+Moderador: Nossa.
+P09: Mas então, entendi, tá, tipo, independente, ele tinha o botão ali do lado e tinha o botão começar a agir. Aí eu ia fazer isso, abrir o chamado. Aí o chamado seria, tipo, deixa eu ver as opções.
+P09: Ainda não sei a causa, bateria, falha, equipamento, sinal fraco.
+P09: Entendi. Tenho geral e tenho o geral de rede e o sinal fraco nesta região.
+P09: Seria talvez esse? Ai, mas eu... eu não saberia, tipo, se isso tem a ver com a bicicleta ou... ou a região.
+P09: Então eu marcaria qualquer um desses e faria ali o... o comentário, tipo, ela está apresentando sinal fraco, verificar se é o veículo ou se... ou se é a região mesmo, daí seria isso, concluir.
+Moderador: Perfeito.
+P09: Tá. É, faria essa ação.
+Moderador: Entendi. Hã... ok, ótimo. É... de todo modo, você acha que, é... as informações, elas estavam, nesse cenário, bem conectadas a ponto de você conseguir visualizar ou tentar entender, é... sem precisar recolher ou juntar esse... essas... é... esses dados em outras telas, ou, enfim, navegar?
+Moderador: Você acha que está... ficou de uma forma bem... como eu posso dizer? É... integrada, talvez?
+P09: Aham. Eu acho que sim, eu acho que eu não precisei, é... sair. Eu... eu consegui seguir a ação, tipo, ah, eu tenho o problema, aí eu... eu vejo o que... aonde que está o possível problema e abro um comunicado para a equipe externa.
+P09: Acho que... está... está bom.
+Moderador: Está ótimo. É... então, agora, até para não usar todo o tempo que você tem, que na verdade talvez esteja acabando, então tem... temos que... não sei se você pode ficar mais pouco. Mas, é... é... ainda assim, tem algum problema em relação a continuar ou você... ou... você tem exatamente um horário para você sair?
+P09: Não, pode ser qualquer um que você precisar.
+Moderador: Tá. Ok. É... a gente vai para a próxima etapa, que é basicamente o cenário B, então você vai receber um novo link, aí você pode manter a aba aberta ou fechar.
+Moderador: É... nesse... nessas... nessa parte B, você vai ter aí um cenário bem mais cheio, então você vai ter múltiplas estações, múltiplas bicicletas, e... e aí o desafio também não... na verdade, não teria um desafio específico no... nesse caso, mas seria mais ou menos você analisar essa interface e, principalmente, tentar, é... avaliar, na... na sua visão, se você conseguiria... se você consegue facilmente reconhecer, por exemplo, as bicicletas que estão com problema, é... quais são... você ter uma dica de quais são os problemas da bicicleta sem necessariamente ter
+Moderador: que ir atrás de tantas informações para tentar concluir qual é o problema de cada uma. E... e no mais, é... verificar também, eu acho que, como está... está caracterizado como uma sessão mais exploratória, você explorar, acho que, esse cenário completo, hã... com até com algumas funcionalidades que até então você não tinha, é... conseguido visualizar, né, nesse primeiro cenário.
+P09: Uhum. Começou a fazer uma descrição de... de... do que a gente está falando aqui. Ah, tá, eu acho que cliquei nesse negócio.
+P09: Legenda instantânea. Cara, como é que desliga isso?
+P09: Está me incomodando para caralho. Aí.
+Moderador: Do Chrome?
+P09: Aham. Ele tem um botão agora, né, que é tipo.
+Moderador: Eu... eu... mas o seu é do próprio... do próprio navegador ou do... do Meet?
+P09: Do Meet ali, ele é um botãozinho com o sinal.
+Moderador: Eu já tinha visto isso também. Eu sei que o... o meu Chrome, ele tem também do próprio Chrome para qualquer mídia que toca.
+P09: Aí, é... então, daí é para eu me navegar, verificando se eu consigo resolver as ações sem precisar, tipo, ir para outros lugares, né?
+Moderador: Isso. É. E depois explorar no geral.
+P09: Uhum.
+P09: Desligar assistência.
+Moderador: Uhum.
+P09: Ah, tá, é o motor da bicicleta.
+P09: Eu acho que eu faria um inventário. Se eu conhecesse mais como que é os equipamentos, falar, tipo, ah, verificar tal componente X ali, e daí abrir o chamado.
+P09: E daí, depois que abrir o chamado, não... não dá para marcar como resolvido, né, ele ainda ficaria em aberto aqui no.
+Moderador: Sim.
+P09: No estado cri.
+Moderador: É, a parte do chamado, ele acaba fazendo aí uma interseção com a parte dos... do... da equipe de campo, né. A equipe de campo também tem toda uma frente voltada para o sistema deles, né, então teria essa relação aí entre... entre a equipe de campo e... e você também, né, então você marcaria como resolvida caso a equipe de campo tenha, é... é... feito ali a inspeção e você tenha concluído, você como operador, que realmente a situação foi resolvida, né. E existe muito um princípio também que a
+Moderador: interface, ela não pode assumir as coisas, é... pelo operador, então em nenhum momento a gente fala, ah, tem X por cento de chance de ser esse problema. Então fica muito aberto, talvez seja até o que você esteja vendo agora, né. Então, às vezes seria... parece muito interessante, né, para uma pessoa sem perfil de operador, é... dizer que, ah, não, seria muito bom se falasse, olha, é muito provável que seja isso, e aí te faria pensar, mas aí acho que tiraria o... o papel do operador na... na
+Moderador: interface, né.
+P09: É, faz sentido mesmo.
+P09: Então, tipo, na prática, a pessoa, o operador, ela vai ficar com essa mesma aparência, né, tipo, ai, beleza, não sei o que ela vai fazer nesse problema.
+P09: Ela continua com esses dois vermelhinhos, assim, ela vai continuar com isso aqui até a equipe externa lá.
+Moderador: Uhum.
+P09: É... resolver e ter um retorno, né. Esse retorno, ele acontece dentro dessa interface ou a comunicação seria, tipo, WhatsApp, alguma outra... algum, é... externo dessa interface?
+Moderador: Hã... pelo escopo, como ainda precisaria de uma definição maior da parte do... dos operadores de campo, né, operadores de campo não, né, da equipe de campo, essa interface hoje ela não contempla isso, a ideia de você ter uma comunicação bidirecional. Você consegue abrir um chamado para essa equipe, e você também consegue fazer a gestão desses chamados, mas você vai ver que é algo até que fica, né, como um ponto, né, como será que eu, né, recebo uma resposta ou peço, eles se comunicam comigo, fica em aberto.
+P09: Ah, sim. É, não, é normal, é uma... é uma... é uma situação bem... bem da prática mesmo, né, que, tipo, o sistema não vai conseguir contemplar toda a resolução completa, então, tipo, provavelmente teria um... a gente se comunicando em outro ambiente e daí traria para cá, né. Esses são os dois que eu interagi ali na... no início, né.
+Moderador: Isso.
+P09: E daí, hã, tá. Então, tipo, tem a informação da... das etapas.
+P09: Hum, se a... se a equipe estaria, tipo, atendendo. Hum.
+P09: Sem pontos definidos, sem interrupções.
+P09: Ah, daí eu teria esse papel, deixa eu ver. Chamado aberto.
+P09: Hum.
+P09: Chamado aberto, verificar.
+P09: Hum, entendi. Daí ele avança.
+P09: Ok.
+P09: Ai, só deixa eu desligar o.
+P09: Caraca, cadê o... o meu... meu termo aqui? Aqui.
+P09: É... esse momento eu me sinto tipo, caralho, cheguei numa... na... no momento da minha vida que eu procuro o tema claro, o que é isso, que absurdo.
+Moderador: Hum. Mas você tem algum motivo para você ter ativado o tema claro nesse caso ou foi realmente... o que que... o que você pensa sobre?
+P09: Cara, depois de um tempo eu comecei a desconfiar do tema escuro, porque eu percebi que nem todas as interfaces estão... percebi não, né, é meio que um fato, ela... nem todas as interfaces são otimizadas 100% no escuro, então, é... algumas coisas ficam quebradas, né, visualmente falando, tipo, ou elas somem ou elas ficam com um contraste problemático, aí por isso que às vezes eu... eu desligo, foi o caso aqui agora, eu pensei, ah, vou desligar só para ver assim como que... como que ocorre a informação. Tipo, eu
+P09: estava navegando aqui e, ó, quer ver, esse botão aqui no tema claro fica muito bom, tipo, fica certinho.
+Moderador: Sim.
+P09: No escuro.
+Moderador: É. Está... é... está ficando escuro.
+P09: É... entende? Tipo, e isso é uma coisa que me incomoda muito, porque eu também estou passando por isso, tipo, dessa inversão, né, que acontece, é... do tema escuro, que ele não... ele não fica como se fosse chamando atenção, ele fica como se fosse, é... inativado.
+Moderador: Sim. É... é... realmente, e tem esse problema em relação à parte mesmo de... de contraste, né. Depois eu, assim que a gente terminar essa parte, eu ia te mostrar, acho que muito mais porque eu acredito que talvez fosse.
+Moderador: Do seu interesse, eu acho, é... como que foi feito um pouco do... da parte, assim, do por trás da... desses levantamentos, eu acho que seria bem interessante.
+P09: Sim, sim, eu quero ver mesmo.
+P09: Uhum. É... eita, eu quero voltar para onde eu estava.
+P09: Sabe uma coisa que eu não sei o quão difícil é fazer isso num sistema, mas acho que hoje em dia é mais... mais ok. Não tem um botão de voltar.
+Moderador: Uhum.
+P09: E daí, tipo.
+Moderador: É... é um botão de voltar também dinâmico, né, é algo que eu percebo, porque, por exemplo, às vezes... às vezes tem, só que o botão de voltar te joga para o lugar que não era onde você estava antes. Isso acontece.
+P09: Aham. Então, é, daí, tipo, eu vi que eu naveguei em vários momentos, e daí, tipo, que eu naveguei de uma... de uma aba para outra, assim, né, dessas aqui, por exemplo, eu estava aqui, né, daí eu acho que, ai, agora eu não vou lembrar, está, minha memória é ruinzinha, mas eu apertei em alguma coisa, acho que era aqui, né, ou não. Não, não era.
+P09: Mas eu acabei indo para uma outra... uma outra aba. Tipo, e daí eu queria voltar onde eu estava, e não tem um botãozinho que retorne, é... essa interação na interface.
+P09: Parece que, tipo, eu deixei uma coisa incompleta, sabe, tipo, ai.
+Moderador: É. Entendi. E aí você vê muito isso, né, que você pode acabar se distraindo ou indo para outro lugar e você sentir a dificuldade de voltar ao fluxo que você estava antes, talvez algo desse tipo.
+P09: Uhum. Cara, agora volta.
+Moderador: Uma pergunta também. Você acredita que hoje essa... esse menu lateral, né, o mapa, ele consegue ser mais útil do que o mapa em si, do que a navegação no mapa?
+P09: Ah, pera aí.
+P09: Ó, tipo, aqui ele tem o botão.
+Moderador: Esse é um caso.
+P09: Uhum. Ó, ele tem o botãozinho de voltar para o... para os relatos. É... essa aqui, né, que você está falando, a navegação pelo mapa, se ela poderia ser mais útil do que a navegação lista aqui?
+Moderador: É, no caso, claro que um complementa o outro, né, no caso, quase um.
+P09: Claro.
+Moderador: Uma maneira de visualização diferente, mas eu notei que você não utilizou muito o mapa durante a sua navegação, e aí a pergunta seria: você não utilizou por preferir muito a visualização na lateral ou porque você acredita que o mapa não... não traz o, talvez, o feedback rápido que você espera, ou traz um feedback mai... é, menor do que a... a lista lateral?
+P09: Aham. Então, eu fui direto pela lista porque ela já parece algo pronto para resolver, assim, tipo, eu tenho eles ali meio que... eu já entendi como se eles estivessem elencados na ordem de prioridade, né, está realmente normal-normal, atenção-atenção, crítico-crítico. Então, realmente, aqui pareceu a interação mais... mais correta a ser feita.
+P09: E também tem uma coisa, o mapa, por mais legal que ele seja e interativo, ele é bagunçado, né, tipo, os itens estão.
+Moderador: Se movendo.
+P09: É, aham, então, e daí, tipo, e... é, dá para ver bem, assim, né, o, ah, o crítico e tal, mas aqui do lado eu consigo ler a informação. Ah, não tem comunicação há muito tempo. Aqui eu teria que ficar caçando qual que é o problema, e... e não, aqui está, aqui na... na barra lateral já está tudo claro o que que é, a informação está bem mais à disposição mesmo.
+P09: E eles estão se movendo porque, é, tipo, era para... é para simular o fun... funcionamento, né?
+Moderador: Exato.
+P09: Ah, tá.
+Moderador: Todos eles têm um caminho mesmo.
+P09: Uhum.
+P09: E daí eu... tá, eu realizei os chamados desses, beleza. Aí, esse aqui é bateria baixa.
+P09: Ah, não, tinha um que eu estava vendo que a pessoa fez um comentário, né, tipo, aqui tem um relato de usuário.
+Moderador: Sim.
+P09: Tá. Aí, dá para ver o relato.
+P09: Uhum. Abrir chamado seria o correto, né.
+P09: Instruções, relato para... abrir chamado.
+P09: Uhum. Aí ele vai para cá.
+P09: Tá.
+P09: Uhum. Beleza.
+Moderador: Ok. Hã... você tem algo mais para que você queira visualizar ou explorar?
+P09: Hum, deixa eu ver. Deixa eu continuar vendo aqui nas configurações. Densidade da lista, compacto mostra mais detalhes na mesma altura.
+P09: Mostrar a área de operação. Hum.
+P09: É isso que ele ativa, né?
+Moderador: Isso.
+P09: Aham.
+P09: Um, um outro comentário, né, como designer, eu adoro essa tendência que começou pela Apple, de eles contornarem os grupos de informação e daí, tipo, ficar agrupadinho, sabe?
+Moderador: Fica muito mais fácil para visualizar, né, do que.
+P09: Uhum.
+Moderador: É, eu fiz um... um teste só com uma lista inteira e foi péssimo.
+P09: É, então, nossa, melhor horrores, como que isso não era feito antes, né, tipo, enfim, é bizarro assim, mas que bom que hoje está sendo feito. E também, tipo, aqui, né, a diretriz de acessibilidade, nossa, tipo, topíssimo, acho que eu tenho uma professora que ela falava muito sobre isso, tenho certeza que ela ia ficar muito feliz.
+Moderador: É, assim, aí eu já até entraria também num outro ponto. A verdade, assim, se você usar leitor de voz ou usar, você consegue, eu foi testado, né, você consegue usar isso aí, essa interface toda usando o teclado, você não precisa de nada.
+P09: Aham.
+Moderador: Você consegue usar tudo, desde skip links, todos os conceitos do... do WCAG, eu não sei no modo escuro, mas no modo claro também foi medido o contraste de todas as cores.
+P09: Aham.
+Moderador: No modo escuro eu fiz também as medições, só que, hã, eu, é, por exemplo, do botão me fez, é, me acendeu um alerta para realmente rever, por exemplo, para ver se eu não estou com algum problema de código onde, é, eu não estou usando o contraste certo. Mas na... no... no Design System, ele tem isso também muito bem feito. Leitor de tela, é... até as partes, por exemplo, o guideline do WCAG, no TCC tem um apêndice só para isso, né, mas no guideline ele fala, por exemplo,
+Moderador: que todo gráfico, enfim, é, que a gente tem, igual o de gestão, de geração de energia, ele precisa ter um modo de visualização em tabela, é, para que ele seja acessível, isso também tem. Então, assim, é, está bem, bem forte.
+P09: Sim, que legal, muito massa.
+Moderador: Tema também, tem tema de alto contraste, por exemplo.
+P09: Hum. Ah, aqui, padrão alto. Ah, entendi.
+P09: Aham. E para nós isso é horrível, né?
+Moderador: É, é. Pois é.
+P09: É, tamanho de texto. Uhum. Nossa, muito massa.
+P09: Pode... pode continuar.
+Moderador: Hã... acho que no geral é isso. É, assim, dessa parte eu acho que, hã, a gente já pode ir para conversa pós-uso, e você pode continuar mexendo se você quiser. É... mas de todo modo, é, você... você consegue perceber, assim, é, na verdade, refazendo a questão, eu acho que seria, hã, a principal, né, é, se você pudesse priorizar até três mudanças na versão atual da interface, hã, quais seriam essas mudanças?
+P09: Uhum.
+P09: Nossa, bem difícil, porque eu senti que já está, você conseguiu cobrir muitos casos, né, tipo, muita, realmente, tipo, pensou em muitas coisas na interface, então, se eu pudesse fazer três considerações de melhoria, assim?
+Moderador: Uhum.
+P09: Uhum.
+P09: Eu vi que, tipo, aqui existe o sinalzinho, né, aqui não tem, mas é o.
+Moderador: Sim.
+P09: Eu acho que é justamente uma outra área da interface que teria essa interação, né, de... de você estar acompanhando um número. Talvez sempre teria um número ali aberto, então ficasse sempre chamando atenção, não sei. Mas eu... eu imaginei que também talvez fosse deter, acho que essa é uma única observação.
+P09: É...
+P09: Cara, não sei, tipo, falar três coisas, meu Deus.
+Moderador: Mas tem algumas que você falou, né, a questão do botão de voltar, assim, por exemplo, porque tem, mas não tem.
+P09: Mas é o.
+Moderador: É só o texto.
+P09: É, porque fica parecendo às vezes, tipo, desativado, mas isso é uma, claramente é uma coisa que designer observa, tipo, uma pessoa claramente ela ia pegar e dizer: "Ah, não, está funcionando", sabe?
+Moderador: Sim.
+P09: É... deixa eu ver. Hum.
+Moderador: E... e aí, é, sim, mas eu falo, por exemplo, que você tinha citado que alguns lugares não têm o botão de voltar.
+P09: Ah, essa é uma consideração mesmo, tipo, é, eu traria ela para esse momento aí de considerações. Hum, porque eu realmente senti que, tipo, eu estava indo para várias telas e tal, na, é, tipo, navegando, navegando, navegando, e no sistema que existia aquela linha.
+Moderador: Uhum.
+P09: Pessoas pegaram isso, tá, mas eu, na época, usei o Nokia Lumia e, cara, isso ficou gravado na minha mente como era interessante você ter a análise do sistema, marcou cada etapa do que você fez, porque toda vez que você clicava no botão de voltar, ele voltava, tipo, toda a ação que você fez, é, toda, tipo, ah, eu entrei numa tela, ele voltava, voltava para a tela anterior e tal, e se você não tinha mais telas anteriores naquele app, ele fechava esse app e ia para o app
+P09: anterior e fechava. E, por exemplo, e isso continuava se você ficasse clicando no botão voltar até ele chegar na tela home. Então você ia passar por todos os apps abertos até chegar na tela home, e isso tinha uma sensação de unidade no sistema, muito foda.
+P09: É...
+Moderador: É, eu... eu e o pior é que eu cheguei a usar o, eu esqueci o nome, é, depois virou, depois a Microsoft chegou a atualizar o sistema operacional para o Windows 10 Mobile, né, mas o Windows Phone, e realmente, né, era algo, era algo único, né?
+P09: Era algo único, tipo, era uma sensação muito massa aquele sistema. É... essa é uma, é uma ideia, assim, que eu deixaria, tipo, o botão voltar porque ele traz uma sensação de, tipo, ah, eu esqueci o que eu estava fazendo, eu esqueci onde que eu estava, e se você clicar ele vai, vai dando voltar, quase como um navegador faz, assim.
+Moderador: Sim.
+P09: Eu acho que esse aí é um pequeno desvio na interface, uma pequena desvio, assim.
+Moderador: E você não teria um terceiro ponto além desse?
+P09: Hum. Nossa, eu realmente acho que não.
+Moderador: Ok. É... na, na nossa primeira conversa, algo que eu, que eu lembrei bem, é, foi você falando sobre a questão da, da hierarquia dos títulos. Aí você tem a antiga, apesar de estar.
+P09: Ela está subida aí, tipo.
+Moderador: Tá aqui com.
+P09: Era esse único elemento mesmo que eu falei, eita, a bateria, calma aí, close, a bateria foi, pode falar aí que eu vou conectar para carregar as coisas.
+Moderador: É, você tinha falado bastante sobre a questão da hierarquia dos títulos, né, e o tamanho do texto, sobre a padronização dos tamanhos, foi algo que eu lembro que ficou bem. Você chegou a citar, né, essa aquela questão da divisão da sessão, né, da ocorrência, né, em relação a um problema que está acontecendo, mas, é, vejo também que você não chegou a mencionar da hierarquia também nesse caso, né, do, do resto, fora esse ponto. E aí eu queria perguntar até para entender o que que você, o, o
+Moderador: que você sente agora, né, como, como é, esse mesmo aspecto, ah, aparece para você nesse momento.
+P09: Uhum.
+P09: Só um minutinho.
+P09: Então, no geral, sobre hierarquia, eu sinto que está, tipo, muito bom, né, está, é, claramente, tipo, foi pensado na organização das informações. E acho que era aqui, né, que eu tinha comentado que.
+Moderador: Uhum.
+P09: Aqui é como se fosse aspectos do, do veículo, mas aqui fosse, ó, tipo, sem comunicação há muito tempo. Essas ações remotas, elas têm a ver diretamente com resolver o problema, lidar com o problema, tipo, ou são coisas que elas sempre estariam ali disponíveis para esse?
+Moderador: Numa bicicleta comum, se você abrir, você vai ver que você consegue também ter as ações remotas. As ações remotas não ficam tão acima porque, hã, há o pensamento de que dependendo da situação você queira agir rápido. Então, por exemplo, a bicicleta está fora da área de operação ou ela está sendo usada por muito tempo e se distanciando muito, mesmo que ainda dentro da área de operação.
+Moderador: Talvez você tenha interesse de desligar a assistência ou acionar um alarme, mas nem sempre. Existem, por exemplo, essas de sem comunicação há muito tempo, você tentar acionar uma ação, na verdade não vai surtir efeito, né, porque não tem comunicação, ou ficará numa fila até que esse efeito consiga ocorrer.
+Moderador: Então, é, mais ou menos foi isso que eu pensei. Eu queria trazer um ponto.
+P09: Ah.
+Moderador: Pode falar.
+P09: Ah, não, o, é, então, só, só complementando, era tipo, é como se fosse a mesma ideia de criar mais um, uma segregação mesmo, tipo, é, um, um subgrupo falando: "Esse aqui é o problema", né, é, é isso. Então, tipo, talvez isso complete os três pontos, assim, de, de sugestões, tipo, que você pede, assim. Acho que seria esse.
+Moderador: Uhum.
+P09: Ele fica aqui, então ele já chama a atenção do resto, né, mas é, é isso, pode falar.
+Moderador: Você, a gente tem o botão de ver detalhes, né, que abre basicamente a mesma visualização dessa, as mesmas informações, mas numa tela um pouco maior. Você acha que nessa tela você tem o mesmo problema que você viu antes ainda sobre a necessidade de segregar, ou seja, o fato de lá estar mais compactado, né, parece que traz ali essa desorganização, e nessa não traz, ou você acha que nas duas telas você vê essa necessidade, hã, da mesma intensidade?
+P09: Entendo. Não, acho que, eu acho que não, e que não tem essa necessidade. É... esse tamanho aqui está bem maior do que esse daqui, né?
+Moderador: Tá. É provável que.
+P09: Seja outra categoria, sim.
+Moderador: É, é, o sem comunicação há muito tempo não, não pode, não pode ser, não vai ser 12, porque a última leitura é, é 12. Ou, é, porque é um, é, está padronizado, então não tem nada menor do que 12. É... então acredito que seja um a mais, é, por sem comunicação do que 12, hã, e oito às vezes também seja mais depois do sem comunicação, então está nessa ordem mesmo.
+P09: Tá.
+Moderador: Um a mais no caso, eu digo, por exemplo, 12, 16, e só que 18 ficaria muito grande. Vou até olhar aqui.
+Moderador: É, porque eu lembro que eu fiz alguns testes também, no system design, em relação à padronização dos tamanhos das fontes, e isso também pode ser uma, uma questão.
+P09: Falando na interação do, entre a tela e o, não consigo ver o que eu estava mexendo.
+Moderador: Mas aí, no caso, é algo de fato no seu computador?
+P09: É, o, esqueci o nome disso.
+P09: Ele está, ele está ficando, eu tenho certeza que deu algum bug.
+Moderador: Aí, é um exemplo também, realmente, em relação à falha de contraste, e dá para ver que é um detalhe não, que realmente não está correto, porque se você for em uso, você vai ver que a cor certa para estar aí seria a mesma que do botão de ver trajeto. É, por exemplo, se você clica, no caso, na aba de, de uso mesmo.
+P09: Ah, o uso.
+Moderador: Aí o botão de ver trajeto na tabela está com a cor que foi definida para esse modo escuro.
+P09: Entendi. É, esse daqui, essa cor é a mesma que fica aqui dentro?
+Moderador: Acho que não.
+P09: É, né? Ai, que saco, esse mouse travando. Para você, eu estou vendo que ele responde corretamente o que eu estou mexendo, mas na minha tela do, da segunda tela, ele engata num ponto e não anda.
+P09: Ô merda.
+Moderador: Aí eu ia até te falar para você não se importar muito com o trajeto em si, porque simular bicicletas andando em ruas está sendo algo desafiador.
+P09: Simular, né?
+Moderador: É, porque aí foram simuladas, as bicicletas andando no mapa, acho que foram, assim, a, a termos de simulação, foi um dos maiores feitos, porque ela tem que, ela, ela anda de verdade e o caminho certo, mas aí no replay eu não, não dei tanta essa atenção.
+P09: Uhum.
+Moderador: Hã...
+Moderador: E, e assim, você então acha que realmente melhorou comparado à primeira versão? É, você vê essa melhora de forma nítida ou tem algo ainda que realmente ficou muito remanescente da outra versão?
+Moderador: Assim, fora o contexto, né, claro que as imagens das bicicletas ficaram, mas eu acho que, assim, a sessão também está.
+P09: Uma coisa, ai, mas é foda, né, porque eu sempre vou falar como, como designer daí, mas.
+Moderador: Não, mas é isso que vale.
+P09: O logo, você tem logo, é, branco e preto?
+Moderador: Hã, tem, tenho sim. O que eu não tenho, o que eu realmente acho ruim era uma versão, é porque a logo é logo, né, mas uma versão talvez na horizontal dessa logo, uma adaptação, que eu não sei o que fiz, né, e aí eu não, eu não posso quebrar o, o, a aplicação da logo que fizeram, né. Só que eu também não queria deixar a logo desse tamanho na nav bar, então eu tive uma dificuldade aí de como que eu ia fazer isso ter destaque.
+P09: Pior que.
+Moderador: E acabou não tendo destaque.
+P09: Pior que, tipo, se fosse mexer era muito, só pegar o move e colocar do lado e dar um prada e ia ficar perfeito, né, tipo, ia funcionar super.
+Moderador: Eu queria fazer isso, só que aí teria que ser uma licença poética aí de eu pegar, colocar no Figma e cortar ou colocar no Photoshop, e aí eu sei que depois poderiam reclamar comigo falando: "Não, mas essa não é a aplicação da logo". Até o Favicom foi um problema, porque essa, essa bicicleta fina, você vai ver que no Favicom do, do site, ele não, eu não consigo olhar essa bicicleta. E aí eu falei: "Não, talvez transparente, talvez branco e a, a bicicleta no negativo", mas nada foi
+Moderador: uma aplicação muito boa não, foi um problema.
+P09: Aham.
+Moderador: Mas aí eu deixei isso como um ponto menor.
+P09: Claro. Você, tipo, no TCC fez todo o projeto da interface desse dashboard?
+Moderador: Isso, e todo o estudo de interface humano-computador por trás que levou às mudanças e justificaram, é, essas, essas diferenças no geral. Tem bastante coisa, é, então a monografia está gigante com tudo que foi falado, todos os, todos os, as, os contrastes também entre fala e ação, é.
+P09: Quantas páginas?
+Moderador: Tem 102 páginas, mas ainda vai faltar três relatos contando com o seu, então ainda tem.
+P09: Achei que já estava, tipo, nas 300 páginas já, meu Deus.
+Moderador: Não, não, não, mas tem bastante coisa. Acho que só, só não deu mais porque se limitou aí o número de entrevistados, foram em torno de 10 pessoas, 12 pessoas, então, é, não tem muito, se tivesse mais eu acho que ficaria bem grande.
+P09: Uhum. Você quer mostrar daí o, o que comentou?
+Moderador: É, tem uma coisa que, é, como eu ainda vou compartilhar a tela, mas tem uma coisa que você precisa fazer enquanto, aí você pode parar de compartilhar a tela, que enquanto eu te preparo para te mostrar, que seria responder um questionário de, do SUS, que é um método chamado System Usability Scale, que são 10 perguntas que você vai marcar, tipo assim, de 1 a 5, é muito rápido para fazer, aí você não pode compartilhar a tela para eu não ver.
+P09: Ah, tá.
+Moderador: E aí você vai fazer, você não precisa comentar nada comigo, aí ele vai pedir um código, que é o código que eu estou usando nas entrevistas, né, para codificar cada pessoa, e aí o seu é o P09, aí você pode ir respondendo, enquanto eu deixo o, o, o meu Figma pronto.
+Moderador: Era mais para mostrar, assim, o progresso, né, como, como um todo.
+P09: Uhum.
+Moderador: Uhum.
+P09: Realmente, né, eu sou um, um usuário de teste bem específico, porque eu já tenho contexto com esse tipo de interface.
+Moderador: Sim.
+P09: Porque eu vi aqui, precisei aprender várias coisas antes de conseguir usar o sistema. Aí eu fiquei pensando, putz, eu já tenho o, eu já imagino o que são certas coisas ali, né, porque eu já conheço.
+Moderador: Mas é, mas isso é pontuado, porque na verdade os testes foram conduzidos com muita gente que tem relação, até com o próprio projeto, então.
+P09: Ah, ok.
+Moderador: O operador, né, até operadores de outros sistemas de supervisão, então eles acabam todos tendo a mesma, a mesma situação que você, até por isso que você também faz parte da dos entrevistados.
+P09: Uhum. Claro, né, tipo, é, não é um sistema feito para uma pessoa assim, não sei o que que é um sistema de compartilhamento de bicicleta.
+Moderador: Sim.
+P09: É, eu vou colocar aqui.
+P09: Você pedala também?
+Moderador: Hã, sim.
+P09: Sim? Terminei ali o questionário.
+Moderador: Epa, ok, muito obrigado. É, agora eu vou te mostrar rapidamente. Estranho.
+Moderador: Ah, tem hora de compartilhar com.
+Moderador: Deixa eu deixar aqui.
+Moderador: Hã, você consegue ver? Está bem limpo no meu Figma, porque eu meio que tirei o.
+Moderador: De, é, dos rascunhos, né, é, porque aqui já documentou bastante. O que foi feito antes mesmo de projetar a interface foi meio que o levantamento real, assim, de tudo que ia ser utilizado.
+Moderador: Então, desde a tipografia, assim, também nada muito diferente, né, eu estou usando o Inter, mas eu fiz as separações de cada tipo, é, os ícones que eu queria utilizar, os campos de texto, os switches foram feitos à mão, tipo, é, eu tenho um problema com switch e visual box e checkbox, porque eu queria que fosse diferente, e no, no CSS normal também é chato de editar, então acho que a IA usou muito, se você perguntasse onde você usou IA, provavelmente foi muito mais que, ao invés de
+Moderador: eu falar: "Não, a interface toda", é muito mais, tipo, não, para poder personalizar a checkbox do jeito que eu gostaria que ficasse bonita. É, enfim, campos de texto, os botões, apesar de ter botão que, assim, por exemplo, aquele botão, olha, é, eu tinha mapeado ele aqui, só que esse daqui não é o, não era para ser o botão do modo escuro. Então, é uma das questões também que, de implementação mesmo, que eu ia, é, olhar novamente.
+Moderador: O, o shapes, a parte também toda na nav bar, enfim, as colocações, quase todas elas foram feitas bem, assim, separadamente, e você pode ver que aqui não, não são imagens, né, é realmente a aplicação no Figma da melhor maneira possível. O layout, porque eu não sei, eu tenho um problema sério com as pessoas que não usam auto layout.
+P09: Não, depois que você, depois que você aprende a usar auto layout, tipo, você fica assim: "Meu Deus".
+Moderador: É, mas.
+P09: Se você entra no Figma e não usa auto layout.
+Moderador: Mas aí é que está, acho que agora com IA as coisas, sei lá, acho que o código virou muito commodity, né, mas, assim, eu, eu sempre fui muito desenvolvedor front mesmo antes da IA, assim, é, aponto hoje de, por exemplo, se me derem algum código em React e falar, tapar meu olho e falar a situação, vou falar onde tem que mexer. E assim, quando eu, é, quando o Figma lançou o auto layout, é, as pessoas falavam: "Não, acho que é muito difícil e tal", eu falava: "Gente,
+Moderador: mas isso é flexbox, é a mesma coisa, isso é CSS".
+P09: É igual do código, mas eu percebi que quando eu comecei a trabalhar com interface. Que era isso, era tradução quase literal do, disso.
+Moderador: É, assim, se você pegar CSS, pegar flexbox, é o auto layout, e aí tinha gente que sabia mexer com flexbox, mas não sabia usar auto layout, eu falava: "Gente, não, é só coluna e linha, vai".
+P09: Isso, aham.
+Moderador: E, e assim, é, foi feito esse levantamento em relação a tudo, então você pode ver que tudo que você está vendo quase que 100% foi desenhado para ficar daquele jeito, então, é, aí depois eu fiz o, gente, puxado, é, eu fiz o, as interfaces todas, né, é, e o prototipo inteiro das interfaces, aí se você olhar, você vai ver que ele, ai, calma aí, deixa eu tirar do prototipo, você vai ver que está quase de um para um, tem pouquíssimas diferenças que foram trabalhadas no código, mas
+Moderador: imperceptíveis, na verdade, eu acho, é, quase, a ideia realmente foi tentar desenhar isso antes, da forma que eu gostaria que fosse. Então, é, foi mais ou menos isso, assim, tem ali a parte do, das ideias, né, e as aplicações, aqui está bem limpo, aí das ideias está uma bagunça, então, é, é até meio vergonhoso assim mostrar, porque, é, não, não é um processo bonito, é tipo.
+P09: Ah, eu sei como é que é, a gente vai mexendo, vai tipo para cima, para lado, para baixo, sabe, tipo, é, é totalmente do nada.
+Moderador: É, exatamente, então, aí aqui você pode ver que foi a exata mesma coisa também, e, e foi essa ideia mesmo, foi tentar imaginar a interface do jeito que eu gostaria, e do jeito que eu gostaria não, né, do jeito que, na verdade, em UI, muito do meu gosto, mas em relação à usabilidade, o que as pessoas trouxeram, né, todas foram condensadas nos relatos, então, na verdade, muita coisa que, tem coisas que você não chegou a perceber, por exemplo, no mapa, é, quando no cenário com muitas bicicletas,
+Moderador: você vai ver que quando você dá zoom out, todas as bicicletas que estão ok, eles viram só bolinhas, e as bicicletas que estão com problemas ainda mantêm o foco, é, são coisas que vieram, por exemplo, de outros relatos, outras pessoas que falaram, a, a parte também operacional, existe uma heurística também de hipóteses que foi feita para poder ter, também trazer um apoio maior aos operadores que tentaram investigar, então, na verdade, foi uma combinação muito grande de tudo que foi falado, então, muitas das melhores de todos os
+Moderador: aspectos vieram do que você disse, mas vieram também de outras pessoas que identificaram problemas muito diferentes, a depender da ali da, da qual é a relação, qual é a atuação profissional da pessoa, então.
+P09: Sim.
+Moderador: É, foi muito, foi muito bom, eu acho, eu acho que foi bem, bem produtivo, e aí eu fiquei viciado em fazer entrevista, então, depois que eu vi que realmente você falar com pessoas que vão usar o seu sistema e vão, é, enfim, é, usar aquilo que você está fazendo ou têm um conhecimento sobre outros sistemas, você realmente consegue propor uma interface que é outra coisa comparado à sua versão ideal, que você imaginava que seria mais útil para aquele tipo de pessoa, é algo diferente.
+P09: Uhum.
+Moderador: E aí foi isso.
+P09: Legal, hein, nossa, tipo, tem coisa para caralho, né?
+Moderador: Tem, tem, e a parte da análise é bem grande, assim, porque, por exemplo, tem um, é, junto a isso tem um, um, tipo um, um software, não é um software, né, mas uma extensão da página, hã, que eu fiz para poder capturar ali, hã, qual é, é, por exemplo, as suas, as suas ações no site, o que você acessou, o que você mexeu, para o operador, né, que realmente segue bem o roteiro de investigar e não uma análise ali exploratória igual é o nosso, o nosso caso,
+Moderador: é, é muito, foi muito bom, porque muita gente falou: "Não, quero muitos dados técnicos na minha frente", mas na hora de analisar e resolver o problema, resolveu usando só o mapa, e passou muito pouco tempo, então isso entrou muito nos relatos, assim, é bem, ficou bem legal.
+P09: Uhum.
+Moderador: Aí foi isso, esse é o, esse é o todo, assim, aí tem o modo escuro também, o modo eu não fiz prototipe porque é preguiça, né, de fazer, eu preciso duplicar o prototipo, mas o modo escuro parece que é muito bonito só de longe, acho que de perto ele tem as suas fraquezas, né.
+P09: Ah, mas eu ainda prefiro o modo escuro.
+Moderador: É.
+P09: Eu prefiro usar o modo escuro.
+Moderador: É, é.
+P09: É só.
+Moderador: Sim, eu também.
+P09: Na tela você viu que o meu navegador tem a abinha lateral, né?
+Moderador: Sim.
+P09: Daí, tipo, eu deixei ele branco porque o meu trabalho é, tipo, eu falei assim: "Não, o trabalho ele vai ter que me chamar a atenção que eu estou na navegação do trabalho", daí no meu é o escuro, foi bem in and your way.
+Moderador: É, eu também abordo muito no, na monografia sobre isso, até o quanto que o modo claro realmente serve para chamar a atenção. O curioso é que os, os, os estudos mais recentes falando sobre isso, né, será que o modo claro chama mais a atenção do operador, dizem que é indiferente. É, tipo assim, eu tentei muito procurar alguma coisa que eu comprovasse, porque eu falei: "Vou oferecer o modo claro", no final a recomendação é oferecer os dois, e todas as partes de acessibilidade, mas eu achei isso muito
+Moderador: interessante também, porque eu tinha convicção, eu até escrevi isso, eu falei, tipo, que era uma suposição minha, né, o modo claro, tem que ter modo claro, que o modo claro que vai fazer a pessoa trabalhar mais. Eu acho que, na minha cabeça, até tem, né, por luz azul e tal, mas meio que o seu monitor continua emitindo luz azul em modo escuro, né.
+P09: Uhum.
+Moderador: Acho que.
+P09: Mas é, visualmente, é, eu acho bem mais confortável o escuro, assim, é.
+Moderador: É, eu também.
+P09: De, enfim, de trabalho e tal, se bem que teve uma coisa que mudou em mim também, da, da época que eu era estudante, e daí agora a época que eu, que eu, enfim, só sou trabalhador e tal, é, é que eu comecei a usar o fundo do Figma claro.
+Moderador: Ah, é, é. Eu meio que só com a diferença dos dois aqui.
+P09: Para a interface, você concorda que quando você está trabalhando ali no Figma, você ter o fundo claro, talvez você consiga enxergar mais coisas, talvez.
+Moderador: Sim, sim, eu acho que até para encontrar também.
+P09: É.
+Moderador: Às vezes mudo, tem alguns projetos que eu faço diferente também, aqui mesmo foi um caso, eu não, não deixo branco branco, né, mas claro, né.
+P09: Sempre branco é.
+Moderador: É, aqui por organização deixei claro também, eu acho que fica mais fácil de visualizar.
+P09: É.
+Moderador: O escuro, esses cinelhos, é uma, é estranho.
+P09: Uhum. Nossa, mas muito massa, parabéns, hein, o trabalho está bem grande.
+Moderador: É, então, é, muito obrigado, é, a versão antiga, por isso que eu falei, eu acho que na primeira conversa, que a versão antiga era algo assim que não, não ia existir definitivamente, e o reprojeto foi isso, né, porque a primeira interface não tinha, não foi consultando ninguém, foi quase que assim, eu também num período também da, da minha vida também que eu, primeiro que eu precisava fazer aquela interface rápido por uns N motivos da pesquisa, depois que eu não podia consultar, e eu gosto muito de desenhar
+Moderador: as coisas primeiro, e isso é o maior tempo do mundo, e é, né, você tem uma interface toda do jeito que você precisa no Figma, e aí você faz o pixel perfect na hora de você implementar, porque aí você não tem o que errar na, na interface, então, é, é bom.
+P09: Mas deixa eu fazer a tua pergunta, você, é, você, tipo, você está concluindo a faculdade, aí você pretende trabalhar com qual área?
+Moderador: Eu acho que talvez eu faça um shift um pouco grande, eu não sei, eu gosto muito de design, eu gosto muito de front, acho que é muito legal, é, hã, sempre foi a minha área desde antes da graduação, é porque, assim, eu sou uma pessoa meio nova também, é, é um ponto importante, porque, assim, é, por exemplo, até o início, acho que quando a gente fez a nossa entrevista, eu ainda tinha 19 anos, a primeira.
+P09: Nossa.
+Moderador: Então eu completei 20 nesse meio tempo, eu termino agora, e eu começo o mestrado, eu vou fazer mestrado, e aí eu.
+P09: Ai.
+Moderador: Mestrado ano que vem é aos 20.
+P09: Mestrado você vai fazer ano que?
+Moderador: É, então, aí é isso que eu estava falando.
+P09: Ah, tá.
+Moderador: Eu gosto da área de, de HC, gosto da área de front, trabalhava com front antes da, de começar a graduação, é, só que eu não sei, acho que eu fico com uma questão, com medo de ficar desempregado no futuro, agora que meio que a IA está tomando, tomou o que me fez conquistar as bolsas e as coisas que eu conquistei, e aí eu estou pensando em ir para uma área muito mais de matemática aplicada, eu gosto, dentro da área de computação, eu gosto muito da área de
+Moderador: sistemas distribuídos, que é assim a minha paixão, que é você poder criar um sistema que seja escalável, é, é a segunda coisa que eu mais gosto, e na verdade o, eu tenho um Chrome aqui, eu não tenho um Chrome aqui, tem, tem um agente de IA atrás do, do meu Figma, mas não tem o meu Chrome aqui, é, o meu, o artigo que eu apresentei, é, também em relação ao projeto MOVUF, era um sistema distribuído gigante para poder fazer o sistema, o controlador da bicicleta funcionar, então,
+Moderador: assim, era algo também bem, aqui, eu usava a interface antiga, né, é, inclusive não, não apliquei nesse, na minha monografia, mas a gente tem simuladores dos controladores das bicicletas, então a gente pode simular bicicletas reais, isso aqui não é, isso aqui não é simulação igual o que você viu, é simulação, só que de controladores reais simulando as bicicletas se movimentando.
+P09: Uhum.
+Moderador: E aí, como lidar com essa quantidade de bicicleta enviando informações para um servidor central a todo momento, né, é, cada mensagem, cada bicicleta enviando uma mensagem a cada 5 segundos, com 1.000 bicicletas, em 15 minutos você tem 140.000 mensagens a serem processadas, e aí depois você tem aquela questão, né, só que a maior parte vai falar: "Ai, minha bateria está boa", "Ai, eu estou aqui pertinho da estação", só que, e as mensagens das bicicletas que estão, tipo, eu estou perto do precipício com 5%, então elas precisam
+Moderador: ser priorizadas, então, enfim, esse artigo é isso daí, aí, eu gosto muito dessa área, e aí eu talvez eu faça um shift para. E essas tendências, infelizmente.
+P09: Isso aí é o quê? Você ainda faz esse portfólio?
+Moderador: Ah, é esse portfólio.
+P09: Ah, tá, isso aqui é.
+Moderador: É, pequenino assim, e aí, enfim, eu fiz ele antes de entrar no trabalho, aí, hoje eu vejo muita gente que fala: "Ai, mas está, nossa, esses dias eu fiz o meu, nossa, mas o portfólio do seu site não é bonito, né, feio", aí eu fico falando: "Nossa, por que que as pessoas pegam o portfólio e querem criar uma landing page igual uma landing page de produto para um portfólio, sabe, você não é um produto".
+P09: Exatamente.
+Moderador: E aí eu gosto do meu bonitinho, pequetitinho assim.
+P09: Aham.
+Moderador: Aí foi feito antes, antes da IA, né, então hoje eu acho que é um bom ativo para, para se ter, o 3D eu fiz em 3JS também, então ficou, enfim.
+P09: Mas aí agora você é um mini gênio, caralho.
+Moderador: É, eu não sei, mas enfim, eu até é, é.
+P09: Mas assim, com a IA é meio, é, esqueci o que eu ia dizer, eu dava muito esforço para aprender e elaborar e fazer.
+Moderador: Então, hoje eu vejo isso em desenvolvimento, acho que quem sabe, sabe, agora quem não sabe, não vai saber mais, tipo, o framework, essas coisas, e aí eu fico pensando: "O que que vai ser muito do meu futuro como desenvolvedor front-end? Ou eu vou para uma coisa meio UI/UX que eu gosto, mas, ai, eu não sei, eu tenho tanto medo de".
+P09: Ah, mas sei lá, eu acho que você não devia migrar não, tipo.
+Moderador: De trabalhar, trabalhar com UI, eu fico aí pensando, né, eu gosto muito, gosto muito, mas, ai, eu não sei.
+P09: Eu entendo, eu entendo a sensação, porque, bom, eu trabalho com isso e, é, tipo, meu, todo dia tem uma ferramenta nova que faz o que você fazia de forma diferente, é desgastante, assim.
+Moderador: É, então, é complicado, e aí, sabe, você vai vendo as coisas sendo substituídas, aí primeiro imagem, depois, aí começou a UI, você fala: "Não, uma IA nunca vai fazer uma UI boa", e aí depois começa a fazer algumas UIs que são realmente boas.
+P09: São boas.
+Moderador: Você tem visão de HC, mas começa a implementar.
+P09: Sim, exatamente, tipo, é, enfim, é, o papel do humano fica cada vez mais específico.
+Moderador: É, e aí, enfim, a gente consegue produzir mais, e é claro que o conhecimento dá para aplicar muito bem, mas, ah, não sei, não sei, eu fico com essa, essa pressão aí do futuro, eu sou uma pessoa tão apressada em terminar as coisas, então eu não sei o que que eu vou fazer, mas, é, assim, legal, é, eu fiz muitos trabalhos para a própria universidade também, quando eu entrei na graduação principalmente, ao site da, site de, enfim, isso aqui é um WordPress, então eu não, não posso
+Moderador: ter muito julgamento sobre a qualidade dessa interface, porque era impossível mexer nisso daqui, porque o site, os sites do governo não, pelo menos da UF, linkados ao governo são todos em WordPress, é a pior coisa do mundo para fazer, mas tem muitas coisas assim, é, e aí, realmente, realmente, é, o mundo está virando de cabeça para baixo, então eu não sei o que que, o que que vai ser de, de mim.
+P09: Alguma coisa.
+Moderador: Tá, é isso.
+P09: Legal, muito, muito massa.
+Moderador: Aí, é, mas fica aí o meu, o que eu fiz agora e fica aí o, o trabalho aí, eu espero que você tenha gostado, se você achar legal, aí, uma coisa também, que talvez eu acredito que possa ter interesse, se você precisar de usar esse site para mostrar qualquer coisa, é, esse link que eu te mandei no chat, ele é o direto, porque se você mandar o seu link, ele vai começar a registrar coisas da, da captura da, da sessão, e aí isso seria um, um problema
+Moderador: para a minha pesquisa, mas o de baixo você pode usar à vontade quando você quiser, não tem restraint, não tem nada, é.
+P09: Vou fechar o.
+Moderador: Ok, e aí, e aí é isso, é, esse foi o, o grande, a grande refatoração aí da interface.
+P09: Legal, genial, muito massa.
+Moderador: Ficou, eu, eu gostei, eu gostei muito também, eu nem sei como ficou o play aqui, nossa, a entrevista, a maior entrevista, também, vai ficar a terça-feira assim, né, as entrevistas de 30 minutos e depois essa aqui, tudo bem, eu normalizo também para cortar parte da explicação final, é, agora dá para ver melhor, né, que as coisas estão idênticas, aí eu acho que.
+P09: Uhum.
+Moderador: Foi mais ou menos assim que foi pensado, mas também não tem tudo, né, que Deus me livre, teve coisa que eu fiz também na hora, assim.
+P09: Muito massa.
+Moderador: É isso.
+P09: É, então, até mais.
+Moderador: Até, é, muito obrigado, é, aí para finalizar aquela coisa toda, seus dados vão ser anonimizados, você não aparece, e é isso, muito obrigado por ter participado, me ajudou para caramba, suas respostas, recomendações, tudo isso vai ser considerado, hã, se, depois que eu, é porque eu ainda teria que fazer a defesa e depois colocar, mas se você tiver interesse em ler a pesquisa, eu acho que é muito interessante, porque vai colocar todos os pontos, então talvez, é um, é um relato interessante, eu acho que por você estar
+Moderador: trabalhando em sistemas, então você vai ver o que todo mundo disse, e essa parte do operador talvez consiga te ajudar de algum aspecto no que você está fazendo, então talvez eu mande um e-mail lembrando, talvez eu não lembre, mas depois, assim, meados de dezembro ou qualquer momento do ano que vem, se você falar assim: "Ah, talvez me ajude", me manda um e-mail que eu te mando contato.
+P09: Eu, eu quero receber, com certeza.
+Moderador: Muito obrigado, tá bom?
+P09: Obrigadão, até mais, [moderador].
+Moderador: Até depois.

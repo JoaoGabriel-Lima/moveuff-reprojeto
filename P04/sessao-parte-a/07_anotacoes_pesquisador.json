@@ -1,0 +1,18 @@
+[
+  {
+    "id": "b89a48e3-68a5-4db4-8516-3952509cefd7",
+    "session_id": "8a8a8222-c649-4663-88a3-438171621c79",
+    "task_run_id": null,
+    "kind": "decision_verbalized",
+    "note": null,
+    "created_at": "2026-11-16T17:45:26.444008+00:00"
+  },
+  {
+    "id": "a0fa14f6-da42-444b-be03-6fb97c403b7e",
+    "session_id": "8a8a8222-c649-4663-88a3-438171621c79",
+    "task_run_id": null,
+    "kind": "decision_verbalized",
+    "note": null,
+    "created_at": "2026-11-16T17:45:28.158697+00:00"
+  }
+]

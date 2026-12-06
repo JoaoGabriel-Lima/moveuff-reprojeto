@@ -1,0 +1,261 @@
+Moderador: Olá, alô.
+P07: Opa, boa tarde. Está me ouvindo?
+Moderador: Estou, sim.
+P07: Tá, então está tudo certo.
+Moderador: Ok. É... você está em um computador, certo?
+P07: Certo. Vai precisar que eu ligue a câmeras?
+Moderador: Não, não precisa. Talvez você precise compartilhar a tela, se não for um problema pra você.
+P07: Ah, não, tranquilo. Eu consigo sim.
+Moderador: Tá bom. É... nossa, deixa eu só ligar a luz, que quando eu comecei a fazer as entrevistas estava claro e agora está escuro.
+P07: Beleza.
+Moderador: É... bem, hã, eu... primeiro: você também está com tempo muito curto. Quanto tempo você tem?
+P07: Ah, uns 20 minutos.
+Moderador: Tá, ok. Então eu vou fazer também bem corrido com você. É... ok.
+Moderador: Hã, muito obrigado, tá, por ter voltado. Então, assim, como eu falei pro [P06], essa é a segunda etapa do...
+P07: Aham.
+Moderador: Do meu TCC, que visa realizar ali uma análise e um reprojeto da interface do MoviUF. E, desde a nossa última conversa, essa interface foi completamente refeita, com base, é, nos comentários e nas opiniões de todos os participantes. E... bem, é... eu quero ver como você utilizaria essa nova versão, tá?
+P07: Ok.
+Moderador: É... primeiro ponto: é que tudo que você vai ver na tela é simulado, então esses dados são inventados. Talvez nem todos eles sejam exatos. E... é... os comandos que você vai realizar, eles só simulam a ação, eles não são enviados para nenhuma bicicleta de verdade, tá?
+Moderador: É... eu vou precisar, antes da gente começar, que você confirme, é... algumas autorizações. Então eu vou perguntar e você fala se você concorda ou autoriza.
+Moderador: Então a primeira é: você concorda em participar desta segunda etapa?
+P07: Concordo.
+Moderador: Você autoriza a gravação de áudio?
+P07: Autorizo.
+Moderador: Você autoriza o compartilhamento e a gravação da tela?
+P07: Sim.
+Moderador: Você autoriza o registro técnico das interações e o questionário?
+P07: Sim.
+Moderador: Então nós podemos começar. É...
+P07: Ok.
+Moderador: Eu vou te mandar um link. É... ele... é... é uma dos... é um dos cenários do MoviUF, que é o mesmo cenário daquela interface antiga, e a gente vai seguir o mesmo processo onde você vai aí assumir o papel de um operador fictício. E, usando essa interface, você vai precisar ali falando em voz alta o que você está pensando, o que você entendeu daquela interface, e como você analisaria ali a situação geral.
+Moderador: Então você vai poder, pra não deixar muito preso, você vai poder mexer na interface como um todo, mas no final você precisa, é... me explicar, é... o que está acontecendo com as... as bicicletas, ou com o sistema ao todo. E, caso exista algum problema, e você identifique algum problema, você me falar, é... na sua opinião, na sua visão, qual é a possível causa ou hipótese pra que aquele problema tenha sido causado, ok?
+P07: Ok.
+Moderador: Então, um minutinho, que eu vou criar o seu link.
+Moderador: Pronto.
+Moderador: Vou jogar aqui no chat.
+P07: Perfeito.
+Moderador: Aí você pode entrar. Ele vai pedir um nome. Você pode colocar o seu nome, ou qualquer nome que você quiser.
+Moderador: Esse nome não fica registrado, é só pra ficar, é... como nome do operador da... do centro de operação.
+P07: Da simulação ali.
+Moderador: Isso. E aí, se você puder compartilhar a sua tela, é... seria muito bom pra mim.
+P07: Tá vendo a minha tela?
+Moderador: Consigo ver sim. É...
+P07: Continua vendo?
+Moderador: Sim. Agora você pode utilizar. A ideia é você observar o cenário como um todo.
+Moderador: Você pode falar em uma data.
+P07: Entendi.
+Moderador: Que você percebeu, que você acha.
+P07: Hã, eu tô vendo aqui que essa bicicleta aqui, PWX GX390, teve... tá com a comunicação ruim, mas eu não tenho a certeza se aqui ela está ou foi a última... o último registro dela. O que... pelo visto foi o último registro, já que aqui ela deu registro aqui às 02:10, e essa aqui, o último sinal que eu tive dela foi 01:58.
+P07: Então teria que haver igual o que aconteceu, e foi perto da trava.
+P07: Ah, aqui: "abrir chamado". Entendi, maneiro.
+P07: Eu consigo... no caso... é... colocar alguém pra resgatar a bicicleta caso necessário.
+P07: Hã, essa bicicleta aqui tá circulando ali na orla. O ponto de recarga aqui é com 4 bicicletas.
+P07: Se eu clicar... ah, entendi.
+Moderador: Uhum.
+P07: Geração de energia, hidrogênio... tá, a doca tá livre.
+P07: Essa aqui... entendi. Hum, isso foi em frota.
+P07: Bom. Pô, isso aqui ficou... melhorou em relação da última vez.
+P07: Ficou bom.
+P07: Hã... ok.
+P07: Deixa eu ver qual bicicleta aqui deu problema. 2390.
+P07: Revolução... entendi.
+P07: Eu consigo ter... tá.
+P07: Entendi. Peraí.
+P07: Tá medindo o nível de hidrogênio da estação toda?
+Moderador: Hã, no caso, a ideia seria que a estação de recarga tenha um tanque de... de hidrogênio pra poder recarregar as bicicletas.
+Moderador: Então a gente teria aí o índice, pelo menos, da... da estação quanto ao tanque pra poder fazer essa recarga.
+P07: Ah, não, na mi... na... eu achei que seria, no caso, cada bicicleta individualmente tivesse seu tanque e você abasteceria por bicicleta.
+Moderador: Então, é... mas você iria abastecer por bicicleta, ok. Mas a estação de recarga, na sua visão, é... não deveria ter um... um tanque de hidrogênio pra poder realizar esse abastecimento? Não pelo... pelos utilizadores, né, mas...
+P07: Sim, pra um opera... pra um operador.
+Moderador: Isso.
+P07: Pô, depende muito de onde estaria a estação. Acho meio perigoso.
+Moderador: Hum, entendi. Entendi.
+P07: Tendo em vista que o hidrogênio é bem inflamável.
+Moderador: Entendi.
+P07: Mas é interativo. Eu tô achando o dashboard bem interativo, com muita informação, mas esse é um ponto aqui que... que me gera um pouco de preocupação, sabe?
+Moderador: Perfeito.
+P07: Tá, registro. Eu consigo. Entendi.
+Moderador: Nessa bicicleta, você consegue me dizer uma possível causa do problema que ela tá relatando, né, de comunicação degradada?
+P07: Hã... provavelmente foi perda de sinal.
+Moderador: Hum.
+P07: Hum, deixa eu ver. Pera, mas... eu não... eu não... se eu não tenho ch... se eu não tenho, no caso, sinal, eu não consigo fazer nada disso aqui.
+Moderador: Sim.
+P07: Eu também não... acho que a gente não consegue travar a bicicleta por... por remotamente. Mas... olha, cadê o mapa? Voltando no mapa.
+P07: Entendi. Ah, tá.
+P07: Ah, tá aqui. No caso, o que pode ter gerado isso, além da perda de sinal, é... possivelmente... será que pode ter dado algum problema nesse cara aqui e ela ter descarregado?
+Moderador: Pode ser.
+P07: Pode ser também um problema. No caso, você teria... a única... a única opção aqui que o operador teria é só abrir o chamado mesmo, porque se você não tem sinal e você já tá... você já tá, tipo, sei lá, mais de 15 minutos sem ter comunicação com a bicicleta, você acho que já é tempo bom o suficiente pra você marcar como perdida, sabe?
+Moderador: Perfeito. Perfeito.
+P07: Você... e averiguar isso.
+Moderador: Mas você acha que essa... essa tela, ela consegue te trazer informação suficiente pra que você consiga entender que é necessário abrir um chamado, ou você ter uma hipótese, né, igual você teve, você citou a bateria, né? Você acha que a interface te dá munição suficiente pra poder, é... trazer isso pra você, te dar essa conclusão? Ou você acha que falta informação, ou que as informações estão muito espalhadas, é... ao longo da interface?
+Moderador: O que... o que você acha disso?
+P07: Hum. Eu acho que sim. Deixa eu ver uma coisa.
+P07: Deixa eu clicar aqui pra ver o que aparece. Ah, tá.
+P07: Eu achei só um... só uma coisa que eu não... eu acho que eu ter que scrollar pra ler, tipo, algumas informações.
+Moderador: Uhum.
+P07: É... tudo um pouco... pode desviar um pouco o foco, ou então, se alguém, por algum motivo, deixar sem a tela, você perde um pouco de informação. Porém, a das estações, pra mim, estão boas. Só essa bicicleta mesmo, eu achei que tem muita informação aqui.
+P07: Não sei o quão trabalhoso seria você, por exemplo, subir um pouco isso aqui e jogar umas informações então em cima.
+Moderador: Sim.
+P07: Ou subir um pouco mais pra evitar, tipo, ter que scrollar.
+P07: Mas isso aqui é bom, de você ter... aqui você define se você quiser ver ou não.
+P07: Você consegue ver tensão, corrente, dados da telemetria.
+Moderador: Perfeito. Hã... ok.
+P07: Deixa eu ver. É. Tá.
+Moderador: Eu vou te mo- mostrar. Pode continuar usando, se quiser. Mas eu vou te... te mandar um link agora de um outro cenário, que é um cenário muito mais completo, que é o cenário que tem uma frota bem...
+P07: Aham.
+Moderador: De bicicletas, bicicletas com mais problemas.
+P07: Ok.
+Moderador: E, a partir daí, você também vai poder ter uma análise, é... da sua... da sua visão, realmente, a usabilidade quando nós temos muitas bicicletas, principalmente muitas bicicletas com problema também, que é um... é algo.
+P07: Aham.
+Moderador: É... bem comum, né, de se acontecer. Eu vou abrir aqui o link pra você. Mas, enquanto isso, você então realmente acha que está conciso?
+Moderador: Você acha que essa tela tem muita informação? É... muito por conta, talvez, dos botões, né, de chamado, de ação, né?
+P07: Sim. E é interativo também. Isso aqui, de você conseguir ver informações de telemetria em tempo real, eu gostei.
+Moderador: Hum. Muito bom. É...
+P07: Ou de você simplesmente clicar na bicicleta e ser jogado pra ela. Eu acho que comentei... eu acho que comentei isso com você na... na última vez que a gente conversou sobre isso.
+Moderador: Sim.
+P07: Sobre ter curtido isso.
+Moderador: É, inclusive, é... tem um ponto também que eu queria trazer, aproveitando até pra adiantar, né. Na... na nossa última conversa, é... eu lembro de você ter falado, hã, em algum momento, que você colocaria a telemetria da bicicleta em destaque, é... durante... assim, dur... apesar de que durante o seu uso, você usou muito mais o mapa, na nossa última conversa, do que realmente a telemetria da bicicleta. E tudo bem que, naquele caso, também os dados eram simulados, então talvez eles não pudessem ajudar muito.
+Moderador: Mas eu queria entender como você vê agora. Você acha que, nessa interface atual, a telemetria da bicicleta, né, as informações... aí eu... eu coloco como telemetria talvez os dados técnicos, mas também depende da sua visão, porque a gente tem informações de telemetria ali, como a bateria.
+P07: Eu acho que... é o seguinte: pra uma operação rápida, eu... eu só tô vendo duas bicicletas, né? Eu gostaria de dar essa resposta se eu tivesse uma tela maior. Mas o que eu te responderia agora, que você me perguntando, é: eu vendo que a... onde elas estão, eu conseguindo ver rápido se ela tá com sinal ou não, ou bateria, pra mim é o suficiente, por enquanto, pra um diagnóstico rápido.
+Moderador: Eu te mandei no Meet o link da sessão, é... detalhada. Aí você pode fechar a outra guia, e aí você coloca o seu nome e pode usar. Então... aí você já vai ter um cenário bem maior, com várias bicicletas, bicicletas com... ali, com ocorrência, bicicletas sem ocorrência, e aí você vai conseguir usar.
+P07: Caramba.
+P07: Ok.
+P07: Calma aí. Onde que eu clico pra aparecer todos?
+P07: Entendi. Aqui.
+P07: Todos. Ó, isso aqui é legal.
+P07: Peraí que eu saio do meu channel. O que seria esse "reconhecer"?
+Moderador: Seria, hã, você...
+P07: Ah, entendi.
+Moderador: Eu...
+P07: Eu marcar como... como se eu tivesse abrindo uma ocorrência pra ver aqui o que aconteceu.
+Moderador: Isso. Você reconhece aquele problema e depois você abre um chamado. Hã, muito também pensando na ideia que teriam outros operadores nessa... nesse centro de operações atuando juntamente a você.
+P07: Tá. Ok.
+Moderador: E aí, a análise que eu queria trazer pra você, você falou sobre a ideia de você ter um cenário maior pra você poder entender a situação.
+P07: Aham.
+Moderador: Nesse cenário, a gente tem algumas bicicletas com problema. Você, a partir dessa... desse mapa, né, você consegue entender o que tá acontecendo em cada bicicleta, é...
+P07: Consigo.
+Moderador: A análise tá... tá prática, principalmente aí nesse caso, né, de erro, né?
+P07: Uhum. Só que uma coisa eu reparei agora.
+Moderador: Uhum.
+P07: Eu não sei se foi porque que eu reconheci essa bicicleta com... ah, tá, entendi. Entendi já. Quando eu selecionei, eu só tô vendo as que estão em atenção.
+P07: Aí em estação... nas estações eu consigo ver e em uso todas que estão circulando. Beleza.
+P07: Tá.
+P07: Tem comunicação há muito tempo. Ver ocorrência.
+P07: Esse é o cara. Ah, entendi.
+P07: Pô, leg... gostei desse pop-up que subiu.
+Moderador: Muito bom. Muito bom. E... acho que você chegou a clicar, né, na parte de geração de energia.
+Moderador: Você tem uma opinião.
+P07: Aham.
+Moderador: Com ela? Ela tem.
+P07: Pô.
+Moderador: Múltiplas visualizações também. Se você for explorando, você vai ver.
+P07: A parte de geração de energia?
+Moderador: Uhum.
+P07: A parte de geração de energia? Pô, acho que... talvez.
+Moderador: Uhum.
+P07: Não. Não, tá legal. Tá legal.
+P07: Tá legal.
+Moderador: Você acha que tem muita informação?
+P07: Eu acho que, pra um operador, isso é necessário. Talvez eu só daria uma forma de colocar essa parte das estações mais pra cima, já que eu prefiro ver primeiro as estações do que o gráfico. Ou talvez eu escondesse o gráfico, deixasse isso aqui em cima, e quando eu clicasse na esta... na estação, eu colocaria geração.
+P07: E deixaria, sei lá, geração total aqui menor.
+Moderador: Hum. Mas se você tivesse um gráfico, pô, mostrando a geração por estação, você acha que seria melhor você ter a informação da estação? Seria suficiente pra você, por exemplo?
+P07: Eu acho que talvez... então, eu acho que eu deixaria o total aqui do lado, e eu pudesse selecionar qual estação eu poderia ver, porque às vezes, dentro... se tiver dentro do esperado, eu não vou querer clicar porque tá tendo muito problema com outras bicicletas. Se eu quiser fazer um diagnóstico rápido, eu vou querer olhar só onde tá o problema.
+Moderador: Uhum.
+P07: Igual aqui agora, eu vi esse problema do hidrogênio. Eu vou querer primeiro resolver esse problema do hidrogênio. Eu vou querer primeiro olhar as que estão em atenção, porque possivelmente as que estão em uso e ainda não apresentaram problema.
+P07: Ó, em relação à tensão: uma, provavelmente, a bateria tá baixa, pelo símbolo. Essa tá sem rede, eu tenho que mandar alguém atrás.
+P07: Essa... essa queda de pressão do hidrogênio, parece que acabou o gás, né, do cilindro.
+Moderador: Sim.
+P07: Então o cara deve tá rodando na bateria ou sem nada. Então eu não sei aqui exatamente se esse chamado eu coloco pra... ah, tá, entendi. Hum, legal.
+P07: Hã, pode ser uma falha... é... ah, tá, ainda não sei a causa. Legal.
+P07: Ok. Aí essa aqui, do tempo, seria... uso muito longo.
+P07: Entendi, vai acabar o tempo do cara.
+P07: Ok.
+P07: Pô, ficou legal. Eu acho que, a partir de uma certa porcentagem, seria legal nem liberar a bicicleta pra evitar correr esse risco, já que tem estação numa certa distância, a gente não sabe ainda quanto tempo o usuário vai poder ficar com a bicicleta.
+P07: Aí seria sem estimado ainda.
+Moderador: Hum.
+P07: Mas eu só acho.
+Moderador: É que, se você tentar usar alguma ação remota na bicicleta sem conexão, você chegou a mencionar que você não poderia, né? A ação, ela fica em fila, ela não é executada. Inclusive, você pode... depois, se você quiser, você pode até testar.
+Moderador: Você vai... nessa daí, como ela tá ok, ela vai executar, né? É... no... no desenho não vai aparecer, ela continua movimentando porque eu não quis.
+P07: A simulação.
+Moderador: É, eu não queria trazer esse... acho que já foi muito difícil simular as bicicletas andando em.
+P07: Tudo bem.
+Moderador: Liberdade.
+P07: Não, tudo bem.
+Moderador: E... mas.
+P07: Mas.
+Moderador: Pode falar.
+P07: Mas acho que você entendeu o ponto.
+Moderador: Sim, com certeza. A parte de travar, né? Ainda mais porque ela está em movimento, né?
+Moderador: Então existe também essa questão, né? Tecnicamente, se a pessoa tem permissão pra travar, ela poderia travar todo mundo ao mesmo tempo e causar uns 15 acidentes.
+P07: É isso aí. Daria um problema.
+Moderador: É um problema.
+P07: É assim. Eu acho que não seria legal fazer isso, não.
+Moderador: Realmente.
+P07: Mas um alarme sonoro você... seria... acho que seria o... seria bom. Mas travar com a pessoa pedalando, você, porra, pode causar um... é isso que você falou, um acidente mesmo.
+Moderador: É.
+P07: E você não sabe onde a pessoa tá, como é que tá, se tem alguma criança perto. Isso é perigoso.
+Moderador: Exatamente. Então, no geral, você acha que a... a interface, ela realmente está melhor?
+P07: Mas.
+Moderador: Quanto à qualidade de interface, eu também queria saber, porque realmente houve também uma... um estudo muito grande em relação à... à parte mesmo de... não só de experiência, né, mas também de UI. Então seria bom saber.
+P07: Tá.
+Moderador: Se o que você.
+P07: Tá, isso tá legal. A única... então, só a única coisa que eu... a única coisa que eu mudaria é aquela questão da geração de energia. Talvez eu deixaria as que estão ok aqui e daria um destaque maior em o que tá em atenção.
+P07: E aí isso aqui é questão da... da organização que eu te falei. Mas de resto, eu acho que tá muito bom.
+Moderador: Muito bom. Ok. Hã... tá bom.
+Moderador: Eu acho que, no geral, é... é isso. Você... é... eu queria saber, você... se você fosse priorizar três mudanças, eu sei que você citou algumas, quais seriam?
+P07: Um, não poder travar bicicleta... não travar a bicicleta.
+Moderador: Uhum.
+P07: Essas ações aqui remotas. No máximo, um alarme. Essa seria a primeira mudança.
+P07: Hã... dois.
+P07: Seria a questão da... das mensagens aqui, de eu conseguir ver as questões das estações. E três seria a organização da... daqui das informações também, pra eu não ter que ficar com muita coisa.
+P07: Tipo, subiria... subiria isso aqui pra eu ver o máximo de coisa, sem ter que ficar mexendo muito na tela.
+Moderador: Então, você acha que realmente, no detalhamento da bicicleta, né, nessa... nesse menu dividido com o mapa, parece que é muita informação. Quando você abre, clica no botão de ver detalhes dessa bicicleta, você acha que ainda assim fica com cara de muita informação também?
+P07: Não. Aqui já... já acho bom, porque você está vendo detalhadamente e você... você já tá fazendo uma análise mais profunda. Acho que daqui no... aqui tá bom.
+Moderador: Essa visão geral, apesar de ser a mesma de lá, eu acho que, por... na sua visão, por estar com uma largura muito pequena, fica estranho, né, de... de absorver toda... todas essas... essas ações, informações, botões que você pode apertar, na sua visão. Seria isso?
+P07: Isso.
+Moderador: E o outro ponto seria, no topo ali, você, além de mostrar onde tá a recarga, agora tá abaixo do esperado, mostrar também as outras subestações e os status delas.
+P07: Isso. E... ou você usar cores é bom pra detalhar o que tá acontecendo.
+Moderador: Ótimo. É... no geral, é... é isso. Tem só uma última etapa.
+P07: Qual?
+Moderador: É... você pode já parar de compartilhar, se você quiser.
+P07: Aham.
+Moderador: Hã... a última etapa seria, é... responder um formulário que é muito curtinho, é tipo 1 minuto, que você poderia fazer.
+P07: Beleza.
+Moderador: Que é só você ir marcando de 1 a 5, 10 perguntas rápidas, e aí.
+P07: Aham.
+Moderador: Acabou. E aí, é... a gente não coleta ou relaciona atrela esses dados a você, o seu nome, o seu e-mail, mas eu... pra poder fazer uma análise, né, do que você disse.
+P07: E qual é o meu código?
+Moderador: É P07, pra poder.
+P07: P07?
+Moderador: Isso.
+P07: Ok.
+P07: Achei assim... não, não achei complexo, não.
+P07: Hã... no caso, eu vou responder... não conse... tem que ser considerando a mim ou uma pessoa comum?
+Moderador: Hã... pode considerar você.
+P07: Tá.
+Moderador: Assim, a sua análise, o que... com o seu conhecimento, o que você.
+P07: Tá.
+P07: Não é consistente.
+P07: Pronto.
+Moderador: Perfeito. É... bem, tem alguma coisa importante, algo... algo importante sobre essa parte da operação, a interface, que eu não cheguei a perguntar pra você e você gostaria de falar?
+P07: Como assim?
+Moderador: Ou... no caso. Tem alguma coisa que eu não te perguntei e você gostaria que eu tivesse perguntado, ou algo que você gostaria de falar que eu, enfim, não perguntei pra você?
+P07: Não, acho que dessa... acho que dessa vez a gente conseguiu abor... abordar sobre tudo. E eu vi que você mudou bastante em relação à última interface, pô, e melhorou, na minha opinião.
+Moderador: Ah, que bom. É... então é isso. Muito obrigado pela participação.
+Moderador: É...
+P07: De nada.
+Moderador: Passou, eu acho, um pouco o tempo que você.
+P07: Ah, foi um pouquinho.
+Moderador: Seis minutinhos. É... bem, todas as suas respostas, a forma que você usou o protótipo, vão, é... ajudar a reavaliar esse reprojeto. Então, novamente, todas as informações vão ser analisadas e utilizadas, é... de forma acadêmica, então a sua identidade vai ser completamente preservada, ok?
+P07: Ok.
+Moderador: Então é isso. Muito obrigado.
+P07: Valeu, [moderador].
+Moderador: Topado em participar, tá bom?
+P07: De nada.
+Moderador: É isso. Valeu.
+P07: É isso.
+Moderador: Tchau, tchau.
+P07: Valeu. Boa tarde. Boa sorte no TCC.
+Moderador: Muito obrigado.
+P07: Valeu. Tchau, tchau.
+Moderador: Tchau, tchau.

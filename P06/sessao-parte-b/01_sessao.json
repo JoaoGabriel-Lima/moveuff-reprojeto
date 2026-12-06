@@ -1,0 +1,14 @@
+{
+  "id": "85dc1a06-0ab2-4a0c-a180-8b264bbf5681",
+  "participant_code": "P06",
+  "scenario_version": "fleet-demo",
+  "app_build": "round-two-eval",
+  "status": "ended",
+  "consent_metrics_at": "2026-11-16T20:19:07.317+00:00",
+  "started_at": "2026-11-16T20:19:07.317+00:00",
+  "paused_at": null,
+  "accumulated_pause_ms": 0,
+  "closing_at": "2026-11-16T20:33:04.604+00:00",
+  "ended_at": "2026-11-16T20:33:34.841+00:00",
+  "created_at": "2026-11-16T20:19:07.802965+00:00"
+}

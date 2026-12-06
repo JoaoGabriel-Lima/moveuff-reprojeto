@@ -1,0 +1,26 @@
+[
+  {
+    "session_id": "fa1349c1-7b96-40c6-af04-ec858a9031d8",
+    "client_instance_id": "dfb8da9d-93bb-4d4b-bdde-61702b46afe9",
+    "route": "/operacao",
+    "selected_bike_id": "PWX2390",
+    "visibility": "visible",
+    "viewport_width": 1426,
+    "viewport_height": 1038,
+    "pending_event_count": 2,
+    "pending_pointer_chunk_count": 1,
+    "last_seen_at": "2026-11-19T15:28:53.675+00:00"
+  },
+  {
+    "session_id": "fa1349c1-7b96-40c6-af04-ec858a9031d8",
+    "client_instance_id": "53629b99-dbde-4272-a91b-0b68b707e354",
+    "route": "/entrar",
+    "selected_bike_id": null,
+    "visibility": "visible",
+    "viewport_width": 1525,
+    "viewport_height": 951,
+    "pending_event_count": 0,
+    "pending_pointer_chunk_count": 0,
+    "last_seen_at": "2026-11-19T15:28:54.868+00:00"
+  }
+]

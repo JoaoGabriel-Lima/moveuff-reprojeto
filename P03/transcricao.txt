@@ -1,0 +1,383 @@
+P03: Oi, [moderador]. Tudo bem? [moderador], perdão.
+P03: Nossa, não sei por que eu pensei em [moderador].
+Moderador: É porque é composto, é [moderador]. Tá certo, tudo bem.
+P03: Ah, tá. Achei que eu tava inventando nomes aqui.
+Moderador: Não. É... muito obrigado por voltar, tá? Essa é a segunda parte do meu TCC, né, sobre o sistema que vai apoiar ali toda a operação do projeto MoveUlt.
+Moderador: É... desde a nossa última conversa, a interface que você viu, ela foi refeita, é, com a sua contribuição e a contribuição de todo mundo que foi entrevistado. E hoje, é, eu quero ver como você usa essa nova versão.
+Moderador: Então, tudo que eu falei naquela última, é, entrevista, é, serve agora. Então, não é uma avaliação, não tem mais resposta certa ou errada, você pode deixar de responder ou encerrar a participação a qualquer momento.
+Moderador: E é isso. É... tudo que você vai ver é uma simulação, então são dados ali inventados, mocados, pra que a gente consiga, é, mostrar, né, todas as funcionalidades dessa nova interface.
+Moderador: E... antes de começarmos, eu só preciso... eu vou fazer algumas afirmações de autorização e de permissão, e aí você responde com "eu autorizo" ou "eu concordo". Então...
+P03: Tá. Só... antes disso, é... quem que... quem que... chegou mais gente da empresa a participar ou não?
+Moderador: Sim, sim. Bastante gente, na verdade.
+P03: É? Quem? Só pra eu saber.
+P03: Porque às vezes eu menciono a tua pesquisa e daí não sei se eles estão sabendo.
+Moderador: Foi o [P09], ahn, e a [P05], se eu não me engano.
+P03: Ah, legal.
+Moderador: Só esses. Mas eu posso.
+P03: O [nome] não conseguiu.
+Moderador: Hum, não. Não.
+P03: Ah, então tranquilo. Ele... o [P09] e a [P05] já é suficiente pra.
+Moderador: Isso.
+P03: Fazer esse paralelo.
+Moderador: É... bem. Ahn, então, pra começar, a... a... as... a pergunta... as perguntas são: é... você concorda em participar dessa segunda etapa?
+P03: Sim.
+Moderador: É... você autoriza a gravação do áudio?
+P03: Autorizo.
+Moderador: Você autoriza o compartilhamento e a gravação da tela?
+P03: É... autorizo.
+Moderador: Ok. E por último: você autoriza o registro técnico das interações e o questionário?
+P03: Sim, autorizo.
+Moderador: Ok. Então nós podemos começar. É... bem, a gente vai começar seguindo pelo mesmo cenário da primeira entrevista.
+Moderador: Então, a gente vai acompanhar a... a nossa operadora fictícia, que é a Joana, que trabalha numa central de operações. Eu vou te mandar um link, é, dessa... dessa interface, que vai ter o mesmo cenário que o da primeira entrevista.
+Moderador: E a tarefa vai ser também as mesmas: você vai, é, inicialmente olhar ali o que você consegue observar naquela interface e ir me falando em voz alta o que você tá procurando ou o que você entendeu. E depois você vai, é, tentar ali me falar, né, vai ter um... um... uma bicicleta com um problema, e você vai me falar o que você consegue interpretar dessa bicicleta com problema.
+Moderador: Claro que.
+P03: Tá bom.
+Moderador: E também.
+P03: Pra eu simular uma rotina da Joana. Ela abriu a dashboard pra onde o pensamento dela vai.
+Moderador: Isso mesmo. Eu vou te mandar o link. Se você puder compartilhar a tela, iria me ajudar muito, é, porque eu poderia ver como... como é o seu uso.
+Moderador: Se não puder também não tem problema.
+P03: Uhum.
+Moderador: Vou te mandar o link aqui agora.
+P03: Hoje eu vou ter que ser mais rápida porque eu vou ter um compromisso e aí ficou.
+Moderador: Sem problema.
+P03: Tá, deixa eu compartilhar a tela antes de eu começar a mexer.
+P03: Tá aparecendo pra você?
+Moderador: Tá sim.
+P03: Tá. Então vamos lá.
+Moderador: Aí agora você pode colocar o seu nome, o nome da Joana ou o que você achar melhor.
+P03: Legal. Geração normal.
+P03: Opa, deu ruim aqui. Ocorrências abertas.
+P03: O que que tá acontecendo? É... reconhecer ouvir chamado.
+P03: Ah, peraí. Eu sei, eu já cliquei e não sabia, né, que é a primeira vez que eu tô usando.
+P03: A Joana não teve treinamento. É... tá, última leitura faz 13 minutos, problema desde 13:44.
+P03: Aqui você sabe qual que é o horário atual? É...
+P03: Ahn. Isso daí vai tá no relógio dela, né, do computador dela.
+Moderador: É, seria próximo aí das 2 horas.
+P03: Tá.
+Moderador: Quase. Isso é uma informação importante. Eu deveria ter colocado um reloginho, porque realmente tem um... um histórico, né, bem consistente, mas dentro de um horário da... da simulação.
+P03: Sim. É, de repente colocar a data aqui também, sabe? Desde tal, do dia tal.
+P03: De hoje.
+Moderador: Sim.
+P03: Ontem. E aí quando? Hoje, ontem, ou três dias atrás.
+P03: É... ações remotas. Trabalhas, ligar assistência.
+P03: Que legal, dá pra fazer isso à distância. Acho que ainda tem que marcar uma apresentação sua lá pro pessoal da empresa.
+Moderador: Com certeza.
+P03: Tá muito legal o dashboard. Bateria 18, abaixo de 20. Sinal de internet fraco.
+P03: Pacotes... é... perda de pacotes na telemetria. Última posição: 13:58.
+P03: Tá, então ele tá lendo o GPS. Ela tá ali.
+P03: Não sei se é uma estação aqui. É... o que não se sabe.
+P03: Onde está agora? Opa.
+P03: Então, ele não sabe onde tá a bicicleta e se a trava segue fechada. Causas possíveis: quatro hipóteses, com evidência a favor e contra.
+P03: Problema geral de rede. As outras duas bicicletas comunicam normalmente.
+P03: Ahn, na estação. Operação: 3 minutos.
+P03: Tá. Ah, olha, eu tô perdida aqui.
+P03: Ficou muito bom, mas é muita informação. Eu tô.
+Moderador: Bastante.
+P03: Confusa. Eu tenho a intenção, tipo, "ah, eu quero ver a bicicletinha, o que que tá acontecendo nela". Tá, essa comunicação tá degradada.
+P03: Se der um zoom, eu não consigo saber se ela tá na estação ou não, né. Aparentemente ela tá em uso.
+P03: Teve uma... assim, a sensação que eu tenho é que ela teve uma falha. Aqui é o quê?
+P03: Travas?
+P03: Vou configurar o negócio... tá. Estação de travas.
+P03: Eu... eu não sei se é nomenclatura, eu não sei o termo, tá? Eu não sei o que é uma estação de travas.
+P03: É, aqui tem uma bicicletinha tudo bem, com sinal bom.
+P03: Aqui é recarga.
+P03: O que que é isso aqui? Estação de recarga.
+Moderador: Isso.
+P03: Eu tô vendo aqui uma...
+Moderador: Então, o projeto, né, ele prevê, é... bicicletas, né, à base de energia elétrica e também à base de hidrogênio. E aí você tem estações que, é... realmente fazem a recarga dessas bicicletas, e estações onde você pode só deixar a bicicleta sem a recarga, né, pra que a gente possa...
+P03: Uhum.
+Moderador: Disponibilizar estações em maior quantidade pela cidade.
+P03: Tá, entendi. Nesse sistema de vocês, a recarga é feita na estação.
+Moderador: Isso.
+P03: Tá. É porque no do [sistema da empresa] a recarga ela vai ser... é... operação, que a gente vai ter uma central onde, é... abastece os cilindros e a gente, é... repõe, né, nas bicicletas. Identifica onde tá a bicicleta e faz essa reposição do cilindro.
+P03: Aí tem que ver se uma ou duas vezes ao dia. Bom, fantástico.
+P03: Só que ficou, assim, confuso. De repente colocar estação de recarga e estação comum, sei lá.
+Moderador: Entendi.
+P03: Porque... mas eu também não sei como que vocês vão treinar a Joana, né, mas, é... pra mim, o termo estação é que aqui é uma redução, né. Tá escrito completo aqui. Travas.
+P03: Eu que não li. Tá bom.
+P03: Beleza. Falta de treinamento.
+Moderador: Se a bicicleta com problema, você acredita que você conse... você consegue trazer ali uma hipótese do motivo dela... do por que ela está com a... a... com a comunicação degradada?
+P03: Ah, sim. A minha suposição é que teve uma falha de... de comunicação. Foi alguma coisa nossa, assim.
+P03: Não é, tipo...
+Moderador: Sim.
+P03: Claro, pode ter sido um vandalismo que eu... que ocasionou essa falha de comunicação. Mas eu teria que... aqui, por exemplo, pela área de abrangência... oi, Ela. Tá, quando que a pessoa pegou essa bicicleta?
+P03: É... alguém usou... digamos que é hoje, né, o dia 30.
+Moderador: Uhum. É, aí.
+P03: Agora.
+Moderador: É...
+P03: Nos deslocamentos.
+Moderador: Mais consistência, né, em relação a... aos horários. Mas isso foi realmente uma falta de atenção minha na hora que eu fui simular os cenários.
+P03: Hoje seria que dia? 30/05? No mocado?
+Moderador: Não, pode... pode interpretar aqui sim, nesse caso. Mas realmente tá... foi mais uma falha na hora do projeto dessa... dessa parte de trajeto. Então pode.
+P03: Tá, mas fica susto. Isso aí é pra melhorias, né? Assim.
+Moderador: É.
+P03: Eu tô chegando agora, o termo "hoje" ajuda a me situar, né. Mas óbvio que se fosse o dia de hoje, talvez eu também não ia achar estranho. É... tá, isso foi um... uma... aqui, ó.
+P03: É, então, tá confuso. Porque eu acho que hoje não é dia 30.
+P03: Se hoje o horário é 2 e pouco?
+Moderador: É.
+P03: Tá. Mas enfim. Olha, é...
+P03: [moderador], é um salto, assim, de melhoria impressionante. O que você fez da última pra agora, sabe?
+Moderador: É, eu mostrei pro [P09], ele... eu mostrei também a... toda a parte também que levou a... ao reprojeto, né.
+P03: Uhum.
+Moderador: De todo o design system. Ele gostou pra caramba.
+P03: Não, sério. Muito bom. É... eu tô confuso aqui porque é muita opção, mas óbvio que demanda um treinamento.
+P03: E aí não sei se a tua intenção é fazer aquele... onboarding, assim, sabe? Vá por aqui, vá por ali.
+P03: É... te ajuda. Também a pessoa, de repente, você podia passar uma lista de tarefas.
+P03: Eu pensei que eu sou a Joana, então o que que a Joana vai procurar? Problema.
+Moderador: Exato.
+P03: Problema é essa bicicleta. Ela tá parada, entendeu? Ela não tá em deslocamento.
+P03: Talvez alguém largou ela, ou ela parou de funcionar, teria que... só que ela tá muito próxima de uma estação. Então, daria pra abrir um chamado.
+P03: Vamos abrir um chamado. Vamos abrir um chamado.
+P03: É... ainda não sei a causa. Eu colocaria... falha no equipamento da bicicleta.
+P03: Seria, pra mim, o equipamento de comunicação. É... código controlador, perda de pacotes de telemetria.
+P03: Ó, já tem as evidências anexas. Muito bom já ter isso.
+P03: Parabéns, Joana. Tô impressionada.
+P03: Sempre... sempre falei de uma forma estranha, mas é porque eu tô impressionada mesmo. Muito legal já ter isso no chamado.
+P03: É... porque reforça, troca esse palpite que é uma falha de comunicação. Eu não sei o termo correto de comunicação, mas imagino que telemetria seja comunicação, pelo que... que o [P07] fala pra mim.
+Moderador: Sim.
+P03: É... outra coisa, a tele tava disponível e a navegação sem falha. Tá. Tô com medo dessa pessoa ter sofrido um acidente com a bicicleta, não tá.
+P03: Mas enfim. Eu acho... eu colocaria prioridade aqui.
+P03: A operação ir buscar a bicicleta e entender o que aconteceu. Ou tentar contato com o usuário.
+P03: É... de repente leva uma bike de reposição, sei lá.
+P03: Vamos abrir o chamado aqui. Equipe de manutenção foi avisada.
+Moderador: Esse seria o seu próximo passo então, né? Assim, dado o que você viu, o seu passo seria realmente abrir um chamado pra equipe de campo pra que eles possam tentar averiguar melhor a situação, já que você também não teria muito controle. Seria nesse sentido?
+P03: É, se eu fosse a Joana que cuida do social, eu ia fazer isso. Meu olho olhou pra esse verdinho porque curti um verdinho, mas no segundo momento eu olhei pro "atenção" aqui. Tava aqui, né.
+Moderador: Perfeito.
+P03: É, eu poderia já ter esse treinamento de olhar pra cá. Como o sistema de vocês tá muito focado em energia, pra quem tá operando, é uma informação meio secundária. O mais importante é, tipo, problema na operação.
+P03: Claro que não tá gerando energia pode ser um problema muito em breve. Mas eu, como esse aqui é um lugar que tá mais limpo, meu olho foi pra cá, assim, porque é uma informação que tá com bastante destaque a geração aqui.
+P03: Claro que eu poderia ter... por curiosidade eu quis ver o que que é normal. Mas enfim.
+P03: Tá muito bom. É...
+Moderador: Perfeito.
+P03: Então eu olhei essa aqui. Como ela tá muito perto da estação, não é uma pessoa que tá fugindo, não é uma... sei lá, uma área ocupada aqui, bastante gente no entorno, sabe? Então alguma coisa aconteceu, abriu o chamado.
+P03: Tá. As outras duas nem vou ver porque tá bom, mas eu vou ver de curiosa.
+P03: Aqui. Tá lá deslocando normal.
+P03: É... aqui eu não tenho dados sobre o usuário que tá com ela.
+P03: Acho que não, né. Nem tem usuário.
+Moderador: Tem o botão ali, ó, de ver trajeto ao vivo.
+P03: Tá, ver trajeto ao vivo. Mas eu não sei quem tá com ela, né.
+Moderador: É. Aí, realmente, aí tem uma questão sobre... que fica em aberto, né, na... na pesquisa eu até coloco sobre isso. É... sobre a ideia de você ter um pseudônimo, porque a gente até tem, se você for na visão geral vai aparecer um identificador.
+Moderador: Então dá até pra atrelar, mas a gente não tem as informações daquele usuário. Mas é muito porque, nesse contexto, a interface de... de operação, ela não... acaba não contemplando, é... esse tipo de... de uso da... de você poder ter essa parte mais... muito próxima do contato com o usuário.
+P03: Uhum.
+Moderador: Então acaba tendo esse contraste mesmo. É... o que eu vou fazer agora é... eu vou te mandar um... um outro link que é um cenário maior. Porque esse cenário ele tá ali bem parecido até por conta da medição, pra que... é... é muito parecido com o primeiro.
+Moderador: Idêntico quase. É... agora a gente... é... vai ter um cenário aí com várias bicicletas com problema, com várias... é... estações.
+P03: Tá.
+Moderador: E aí ele vai...
+P03: Um cenário caótico então. Esse aqui foi o cenário comum.
+Moderador: É, foi o cenário da... da primeira entrevista. Até pra eu poder ter um... uma comparação entre as ações, os comentários de uma parte e da outra.
+P03: Tá.
+Moderador: Esse daqui é a próxima segunda etapa.
+P03: Tá, só pensando no que eu tinha comentado, né. Na hora de abrir o chamado eu falei: "tentar contato com o usuário". A operação vai pra lá, vai colocar na ordem do dia pra ver o que tá acontecendo com essa bicicleta.
+P03: Mas eu poderia, eu mesma, já mandar uma mensagem pro usuário aqui. "Oi, fulano, tá precisando de ajuda?
+P03: Notamos que..." Sei lá.
+Moderador: Sim.
+P03: E aí até, assim, pensando no suprassumo, né. Eu achei muito boa a abertura de chamado. E aqui, inclusive, já poderia ver a sugestão de... falta deixar... tá milhões, assim.
+P03: Já deixar a sugestão de mensagem pro usuário. Sabe, pro copiar e colar.
+P03: Mas eu nem sei se isso é possível, se faz sentido. Mas eu... agora que eu pensei que eu mesma posso mandar essa mensagem pro usuário pra chegar pelo aplicativo, de repente eu já poderia colocar aqui.
+P03: Já tem uma sugestão, né.
+Moderador: É, dependendo da opção que você seleciona.
+P03: Ai. Ah, eu fui falando e você já tinha feito. Tá muito bom, [moderador].
+P03: Sério. "Estamos com dificuldade de acompanhar a bicicleta.
+P03: Se estiver tudo bem, siga normalmente. Se precisar de ajuda, avise."
+P03: Perfeito. Olha, eu não tinha lido, tá?
+P03: Eu já fui falando antes de você ter feito aqui. Eu li aqui que você já tinha feito.
+Moderador: Aí agora a gente tem esse outro link, aí você pode.
+P03: Tá, vamos pro caótico agora.
+Moderador: Você pode... é... pode fechar esse e abrir o outro. E aí esse é um cenário bem maior, né. É... como você tá com pouco tempo, a gente não vai colocar o mesmo desafio.
+Moderador: Porque... é... é mais... talvez essa tela sirva mais pra você dar uma olhada, olhar as ocorrências, mas...
+P03: Uhum.
+Moderador: Você ter aí uma noção.
+P03: Tá, que daí entra a questão da energia lá, né. Recarga agora tá abaixo do esperado, queda de pressão do hidrogênio. Isso... é... tá, mas é... o que que é... é... queda de pressão é risco crítico de... eu... eu daí precisaria saber o que é esse risco crítico, pra ver se eu tenho que chamar alguém pra ir agora lá.
+Moderador: Uhum.
+P03: É, tipo, é algo que a gente tem que resolver. Você não... o que não se sabe se há vazamento.
+P03: Ai, gente. Tô bem feliz com essa entrega aqui.
+P03: Tá muito bom. Eu acho que a gente tem que fazer essa troca de experiência ali com o pessoal do... do [sistema da empresa], porque tá muito bom.
+P03: Avisar. Avisar quem?
+P03: Destinat... é... destinatário da bicicleta. Pedir a devolução.
+P03: A bicicleta tá com muito tempo de uso? Não.
+P03: Outra mensagem. Dá pra... pra assustar a pessoa, né, com queda de pressão.
+P03: De repente a gente podia até substituir a bicicleta. "Fulano, a bicicleta está com defeito, vamos substituir pra você.
+P03: Se possível, pare agora." Aí eu vou simular aqui, tá bom?
+P03: Ah, tá.
+Moderador: É, pode... pode... é só simular mesmo. Dá pra entender.
+P03: "Pare agora e vamos trocar seu veículo."
+P03: "Em 10 minutos chegamos aí."
+P03: Até você... coitada, a pessoa nem vai ver essa mensagem, ela tá pedalando.
+Moderador: É.
+P03: E é muito estranho a gente parar uma pessoa no meio do caminho, mas a pessoa vai tá uniformizada, né. Tá, beleza.
+Moderador: Exatamente. E aí você pode agora navegar pelas outras telas, ou o que você quiser fazer, antes da gente...
+P03: Essa aqui é aquela bike que não tava com comunicação? Agora perdeu total?
+Moderador: É, ela... ela tá aí também. Isso.
+P03: Hum.
+Moderador: Que ela ficou... ela tava sem comunicação e nesse cenário ela está sem comunicação há muito tempo.
+P03: [moderador], vamos já agendar uma palestra sua lá pra equipe. Urgente.
+Moderador: Vamos sim.
+P03: Isso aqui tá... tá maravilhoso. E daí não vai ser só pro [P09] e pra [P05]. Vai ser o [nome], que é o... o líder da TI, e o [nome].
+P03: E também outra pessoa. Vai ser várias pessoas, mas acho que é bem importante.
+P03: Ficou muito legal. Muito bom mesmo, assim, impressionante.
+P03: Parabéns.
+Moderador: Tá.
+P03: Mesmo. Agora eu tenho aqui, ó, as regras. Daí eu posso saber o que que é queda de pressão.
+P03: "Sem limite numérico, a pressão do tanque caiu de forma anormal." Tá, mas o importante era saber a... uma ideia aqui de ação, sabe?
+P03: Ação imediata a campo. Ação... até saber pra quem chamar dos times, assim.
+P03: Porque a Joana teve... aquela história, né, "só tenho 6 anos". A Joana acabou de... de começar.
+P03: Então ela já tem que saber a ação que ela tem que tomar, né, quando vem o dia... uma coisa muito crítica, assim.
+Moderador: Pra cada tipo de critério, né.
+P03: É. Pra saber, tipo... é... velocidade do veículo, não da bicicleta. É, aqui fala do limite, que é interessante, mas isso aqui é mais um conteúdo... não é tanto de ação, sabe?
+P03: E nesse controle de operação a gente tem que saber qual ação tomar. Por isso aqui as mensagens já vêm prontinhas, tá maravilhoso.
+P03: Parabéns, [moderador].
+Moderador: Perfeito.
+P03: Sério, eu tô bem impressionada, assim, com... quanto tempo que deu de diferença do último pra esse?
+Moderador: Em relação ao quê? A tempo de...
+P03: De execu... de trabalho teu?
+Moderador: De trabalho? Nossa, bastante. Porque, assim, tem um fi...
+P03: Não, mas foram meses. Eu lembro que... que... quando que você me entrevistou?
+Moderador: Sim. É, foi em setembro. Final de setembro.
+P03: É.
+Moderador: Mais ou menos lá pro dia 20.
+P03: Então deu uns dois meses. Dois meses de trabalho. Parabéns.
+Moderador: Foi. E aí teve um... tem um Figma com system design enorme. Então, assim, botões, até o switchzinho da tela de preferências, isso tudo foi desenhado à mão.
+Moderador: E aí depois foi... foi passado pra componente, até pra ficar tudo bem mais harmônico. Depois a tela de preferências, você vai ver que tem até o tema escuro, tem o tema claro, tem bastante coisa.
+P03: Ah, qual tela? Aqui?
+Moderador: É... preferências.
+P03: Ah, preferências. Ah, agora você quer mostrar o design system. Eu nem fui pra isso.
+Moderador: É.
+P03: Eu fiquei só na funcionalidade ali. Muito bom. Sério.
+P03: Você e [P09] têm que conversar. Urgente.
+P03: Não só o [P09], todo mundo ali. Que a gente deu uma pausada nessa produção do dashboard, a gente conversou hoje sobre isso lá na empresa.
+Moderador: E aí... bem, agora a gente tem... só pra finalizar.
+P03: É... a minha reunião é online. É, eu tenho que... 6 minutos pra migrar de link.
+Moderador: Então eu vou bem rápido. Primeiro a gente tem só algumas perguntas. Hã... é... que... é basicamente o que você... é... achou que facilitou e dificultou pra você entender as situações no geral dessa interface.
+Moderador: E depois eu vou perguntar as duas... da... da... juntas, né. É... é... quais... é... se as informações pra você pareceram conectadas o suficiente pra você conseguir investigar um problema.
+Moderador: Então seriam essas duas perguntas. O que facilitou e dificultou pra você entender, e se você acha que estão... está tudo bem conectado e existe um fluxo aí pra você poder usar essa... é... realizar essa investigação.
+P03: Eu achei muito bom. É... porque aquilo, né, eu antecipei pra você do tipo, "ah, precisava já de um textinho pra me ajudar a abrir o chamado". Tá ali o textinho, eu que não tinha visto.
+P03: Só quando é essa questão crítica, é já ter essa... essa... esse botão que... que chama pro... pra ação, sabe? Que aqui eu tava vendo, né, é... as regras de alerta, a mesma coisa.
+P03: Eu não... eu, como operadora, eu não saberia o que fazer, assim.
+Moderador: Uhum.
+P03: Claro que eu já teria sido treinada e ia saber o que fazer. Mas se a tela já deixar meio pronta, igual ficou aquela mensagem pré-setada ali nos... nos... na mensagem pro usuário, já ganha tempo, sabe? Ainda mais sendo uma questão crítica.
+P03: Tipo, "ah, ligar pro... pro líder de operação", "ligar... ligar pra central", "ligar pro SAMU". Às vezes é isso, é tipo, "o usuário reportou acidente".
+P03: Não sei, né, se... se o usuário se acidentasse pegaria o celular pra fazer isso.
+Moderador: Sim.
+P03: Mas se de repente for um acidente leve, né, que ele tá bem, ele poderia mandar mensagem. E aí eu tenho que já... já ter fácil aqui quando é crítico, principalmente quando é crítico. Um botão assim... ajud... é... já sugerindo a tomada de... de ação ajudaria, sabe?
+Moderador: Perfeito.
+P03: O que mais que você perguntou mesmo?
+Moderador: É... se você acha que as informações estão bem conectadas pra você conseguir tomar uma... uma ação ou investigar ali o que tá ocorrendo com a bicicleta.
+P03: Sim. Eu achei bem bom isso quando eu entrei na bicicletinha lá. Cadê ela que tava com a comunicação?
+P03: Tinha uma lá que tava com problema de comunicação, que era a primeira. Eu esqueci o nome dela.
+P03: Essa aqui. Ele tem já o históricozinho.
+P03: As outras tão funcionando, então não é um problema da... da estação ou das... das... do sistema, é um problema dessa bicicleta mesmo. Linha do tempo, cinco registros.
+P03: Olha lá.
+P03: Assim, claro que é muito difícil você prever tudo que pode acontecer. A dashboard ela tem que tá sendo alimentada... com as oc... com... aprendendo com as ocorrências, né, pra ficar mais fluido o processo.
+P03: Acho que nunca se vai entregar uma dashboard pronta, né. Mas, pelo que tem aqui de informação, já tá bem redondinho.
+Moderador: É... e aí... hã... as últimas... tem mais duas últimas perguntas, mas... é... na pri... na... na nossa primeira conversa, você chegou a comentar, que eu lembro, logo na primeira tela, né, que tinha aquela... tinha uma parte de geração, né, um gráfico com a geração.
+P03: Uhum.
+Moderador: E você tinha mencionado que você colocaria, né, o... o estado das bicicletas antes da geração. O que você acha da forma que está agora, né, onde basicamente a primeira tela que você vê é o mapa e a geração passou a ser ali quase como se fosse um ponto secundário, apesar de você ter comentado que o verde tinha chamado muito a atenção na tela?
+P03: É, no ponto de questão de... de... como tá bem vazio aqui, a gente entende que é uma... uma área nobre.
+Moderador: Sim.
+P03: Aí depende muito do objetivo. Se a minha função é controlar a operação... lembra que a gente já tinha falado de customizar essa... essa tela de entrada? Aqui é legal porque ele tem um geralzão.
+P03: Mas dependendo da... da... é role, né, que você chama? Dependendo do... do... eu posso já deixar na... na minha dashboard inicial aqui, na tela inicial, aqui é operação, né.
+P03: Então já teria um resumo pra quem tá focado nos usuários. É... ah, pra quem tá focado na recarga, na parte assim, se desse pra customizar.
+P03: Porque eu achei uma área muito nobre pra... pra esse ponto. Eu entendo que pra pesquisa do Mob ele é o... é o fator mais importante porque a gente quer gerar esse relatório.
+P03: Inclusive, dá pra ver que teve professor aqui pedindo, porque dá pra exportar o relatório.
+Moderador: Sim.
+P03: Os outros não dá pra exportar. Eu... eu...
+Moderador: Exatamente.
+P03: Senti falta disso, assim. Pô.
+Moderador: De você poder exportar mais de outros... cada tela quase, né.
+P03: É, do tipo quantos quilômetros foram rodados nesse mês, né. A gente tinha aqui, pera aí que eu não sei se é aqui, tô confusa ainda, tá. Então eu posso ver 7, 10, 30, 90, mas é só pelo histórico.
+P03: Não tem muito o que eu possa fazer. E não tem essa... essa... acumulado total.
+P03: Esse nível de relatório aqui do uso energético tá muito bom. Aí seria interessante a gente ter esse tipo de relato que dê pra exportar, inclusive em planilha também, ou em PDF.
+P03: Que é isso. Pessoas de código vão baixar o código.
+P03: Mas eu... eu como gestora eu ia querer um PDF pra apresentar pro meu chefe, sabe?
+Moderador: Entendi.
+P03: Um resumo assim, cruzar os dados. É...
+Moderador: Entendi.
+P03: Da gestão, por exemplo. Aqui a gestão realmente tá focada em energia. Mas não tem assim quilômetros totais... é...
+Moderador: Da... é... um relatório da frota, né, ou de cada bicicleta.
+P03: Isso. No [outra empresa], por exemplo, eles identificaram uma curva assim. É... aumenta o uso de empréstimos, cai... é... aumenta o número de empréstimos, aumenta os chamados de mecan... de reparos, e cai a qualidade do serviço.
+P03: Caindo a qualidade do serviço, diminui o uso de empréstimos. E você... eles conseguem ver essa onda, assim.
+P03: Olha, muita manutenção, cai o uso. Melhorou a manutenção, aumenta o uso.
+P03: E fica nesse ciclo vicioso. E a gente... podendo ter a dashboard que apresenta isso, seria muito bom, sabe?
+P03: Olhando do olhar de operação. Aqui eu imaginei que o olhar era a turminha da energia lá querendo... tá muito bom.
+Moderador: Mas a gestão...
+P03: É... seria ampliar essa gestão energética pros outros campos da operação. Da frota, da estação, dos próprios usuários também. Mesmo que seja dado inventado ali, é... pseudônimo.
+P03: Quantas pessoas alugaram, tem pessoa que tá alugando com recorrência. Pô, esse cara aqui usa todo dia, duas vezes por dia.
+P03: Então ele é um usuário maravilhoso, quando a gente criar um benefício a gente vai priorizar ele. Coisas nesse tipo.
+P03: Mas olhando pela operação, né. Que é o que eu já tenho que fazer com o [sistema da empresa].
+P03: Mas, [moderador], desculpa a pressa, eu vou ter que sair.
+Moderador: É... eu... deixa eu então só te falar, é... a última coisa pra encerrar. É... tem uma última etapa da... da entrevista que você pode até fazer enquanto você tá mudando pra outra... pra outra chamada.
+P03: Tá.
+Moderador: Que é um questionário. É um questionário assim, de 10 perguntas você marca de 1 a 5, que é super rápido. Normalmente as pessoas têm feito em um minuto e meio.
+Moderador: Que, pra mim, é assim, o mais importante, porque é isso que entra no meu relatório.
+P03: Ah, demorou. Eu vou avisar elas aqui que eu vou atrasar.
+Moderador: Aí o código é esse P03, quando você pedir, né, porque eu também trabalho com pseudônimo, então o seu pseudônimo nessa pesquisa é P03. E aí você vai colocar. Eu não coleto e-mail nem nada, até pra não poder associar é... esses resultados a nenhuma pessoa, né, que respondeu.
+Moderador: E aí você vai respondendo sem falar pra mim. E... e depois disso a gente entra só no encerramento.
+P03: Tá, beleza. P03. Não é pra projetar a tela, né, Ué, não entendi.
+Moderador: Não, não, não. Aí é totalmente individual.
+P03: Ah, que coisa. Tá.
+P03: É... só uma questão ali que eu acho... é que você... você considera que P03 é uma pessoa que já tem um repertório, algum repertório sobre o tema?
+Moderador: Isso. Isso. É uma pessoa ali com conhecimento, né, podendo... que... que seja capaz de atuar como operadora.
+P03: Tá.
+Moderador: Então ela não seria super técnica. Até poderia ser, né, mas ela é ali alguém com conhecimento básico ali de operação. Não é uma pessoa tão leiga, mas que é... conseguiria ter esse entendimento básico sobre como operar a interface.
+P03: Tá bem. Acho que vai ser... até a gente pode... se você quiser, você pode testar pessoas que não participaram na primeira?
+Moderador: Idealmente não. É... a gente pode até continuar a pesquisa. É porque, na verdade, como tá indo pro... pro meu TCC, meio que ela já tá se fechando, porque.
+P03: Ah, tá.
+Moderador: Eu defendo daqui a uns 14 dias, mais ou menos.
+P03: Não, vem tranquilo.
+Moderador: Essa é a certa etapa.
+P03: Mas desde... se você tiver disponível, a gente pode marcar uma apresentação? E seria legal... hã... como, por exemplo, tem duas pessoas-chave da empresa pra... pra testar. É a [P05], que eu não sei se você vai marcar com ela.
+Moderador: Ela... ela chegou a testar na primeira etapa. E tem essa segunda etapa. Se ela tiver disponibilidade, seria muito bom.
+P03: Tá, eu vou tá numa reunião com ela agora, eu já pergunto. A [P05]... e vai ter uma pessoa da... do centro... do controle de operação, que a gente já tá treinando. Aí seria bom ele, porque ele não é uma pessoa nativa digital, assim, ele... ele vai ser o... a [P05] já manja das coisas, ele menos.
+P03: Ele quase nem usa computador. Então ele seria muito bom, assim, eu vejo que testar.
+P03: Talvez não pro teu TCC, mas tanto pra ele.
+Moderador: É.
+P03: Já entendeu o produto que ele vai interagir daqui a...
+Moderador: Já.
+P03: Em breve. É. E você também, por curiosidade, né, de ver uma pessoa assim que ele já tá entendendo o contexto, mas nunca migrou... ele consegue fazer coisas em prancheta, assim.
+Moderador: Sim. Sim. Muito bom.
+P03: Tá bom? Daí a gente pode marcar pra ir pra um dia... eu queria marcar pra gente apresentar pra equipe e, de repente, um dia pra testar com ele.
+Moderador: Vamos marcar sim, com certeza. Você pode me enviar um e-mail. Talvez eu fique um pouco agarrado até o dia 7 de dezembro.
+P03: Não, deixa um pra depois do...
+Moderador: Pra depois, apresento com toda certeza. Vai ser um maior prazer.
+P03: Tá. Depois do dia 7, que é tua apresentação, que vai dar tudo certo, você...
+Moderador: Isso.
+P03: Sério, muito bom. Quem que é tua orientadora?
+Moderador: É a [nome].
+P03: Olha, eu já sabia que ela era incrível, que já tinha me falado, mas eu tô impressionada, assim, muito. Muito mesmo. Parabéns, [moderador].
+Moderador: É, muito legal. E aí, olha, muito obrigado pela participação, tá? É... as suas respostas, elas realmente ajudaram na primeira etapa.
+Moderador: Agora também no encerramento, na conclusão do reprojeto. Então tudo vai ser analisado de forma acadêmica, né, a sua identidade vai ser preservada.
+Moderador: E... bem, é... eu... eu falei com o [P09], né, a gente teve o... ele olhou essa interface, a gente conversou muito também no pós-entrevista sobre o que foi feito. E ele realmente gostou também muito.
+Moderador: Eu falei pra ele que o que mudou o rumo dessa interface foi ter feito as entrevistas. Foi ter usado as técnicas de... de interface humano-computador pra tentar usar, né.
+Moderador: Que, na verdade, o processo todo que eu tô seguindo é do design thinking, então tá entrando todas as etapas. E depois, se você tiver interesse, eu mando pra você o... o... o TCC, a monografia.
+Moderador: Porque, assim.
+P03: Por favor.
+Moderador: Todos os relatos, contradições, às vezes as pessoas falavam: "Ah, eu quero tal coisa". Mas aí na interface não usou, não abriu, passou 10 segundos em uma tela e 3 minutos no mapa. Tá muito legal.
+Moderador: Assim, foi tudo que fez eu guiar o processo também. Dá pra aplicar a mesma metodologia aí com vocês.
+Moderador: Então vai... vai ser bem legal.
+P03: E vai ser sim. Eu já tô... se eu fosse tua da sua banca, eu já daria a nota 10.
+Moderador: Ai, que bom.
+P03: Ficou excelente. Parabéns.
+Moderador: É isso. Tá bom.
+P03: Surpreendente mesmo. Não só o trabalho, mas o... o tempo, né. Em dois meses você... o quanto mudou, assim.
+Moderador: É.
+P03: Muito bem. Parabéns.
+Moderador: Muito obrigado.
+P03: A gente volta conversado aí.
+Moderador: Tá bom.
+P03: Pra você apresentar pra equipe lá e a gente vê o que... como que dá pra dar sequência.
+Moderador: Ok. Eu vou mandar um e-mail pra [P05] também, hã, convidando. A janela tá bem curta, então se ela acabar não conseguindo, teria que ser mais nessa... nessa semana.
+Moderador: Então meio que já...
+P03: Que fique tranquilo quanto a isso. É mais porque eu gostaria que eles vissem o lugar. Na minha cabeça existe um lugar onde a gente tem que ir.
+Moderador: Sim.
+P03: E o teu tá muito perto. Assim, é mais isso, é reverter a lógica, né. De em vez de gerar relatórios sobre consumo de energia, que eu acho que são bem importantes também, principalmente pra [agência de fomento], mas ter relatórios de operação.
+P03: E entrar o... o aspecto do usuário, da tarifa, de quanto que tá rendendo. Mas isso aí é pro seu mestrado, né.
+Moderador: É. Com certeza.
+P03: Tá.
+Moderador: Beleza. Tá.
+P03: Valeu, [moderador].
+Moderador: Tchau.
+P03: Desculpa sair correndo aí. Tá bom? Valeu.
+Moderador: Sem problema nenhum. Obrigado.
+P03: Tchau.
+Moderador: Até mais.
+P03: Tchau.
+Moderador: Até.

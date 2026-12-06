@@ -1,0 +1,67 @@
+{
+  "exported_at": "2026-11-26T02:47:29.805Z",
+  "source": "Supabase (leitura somente)",
+  "participant_code": "P08",
+  "session_id": "9a1669ce-bd53-4a66-805a-07893d32a321",
+  "session_status": "ended",
+  "started_at": "2026-11-25T22:54:40.009+00:00",
+  "ended_at": "2026-11-25T23:14:04.323+00:00",
+  "scenario_version": "round-one-v1",
+  "app_build": "round-two-eval",
+  "totals": {
+    "task_runs": 2,
+    "interaction_events": 21,
+    "pointer_chunks": 61,
+    "pointer_samples": 992,
+    "participant_presence_records": 1,
+    "researcher_annotations": 2
+  },
+  "events_by_kind": {
+    "map_pan_completed": 1,
+    "route_left": 3,
+    "route_viewed": 4,
+    "semantic_click": 3,
+    "unclassified_click": 3,
+    "visibility_changed": 3,
+    "window_focus_changed": 4
+  },
+  "events_by_route": {
+    "/entrar": 9,
+    "/frota": 2,
+    "/operacao": 10
+  },
+  "events_by_task": {
+    "sem_tarefa": 11,
+    "T1": 3,
+    "T2": 7
+  },
+  "pointer_samples_by_task": {
+    "sem_tarefa": 60,
+    "T1": 460,
+    "T2": 472
+  },
+  "task_runs": [
+    {
+      "id": "5d7b52d4-00fa-46be-bc3a-65726671799d",
+      "task_id": "T1",
+      "attempt": 1,
+      "status": "completed",
+      "started_at": "2026-11-25T22:56:23.522+00:00",
+      "paused_at": null,
+      "accumulated_pause_ms": 0,
+      "ended_at": "2026-11-25T22:59:55.526+00:00",
+      "cancel_reason": null
+    },
+    {
+      "id": "b825b765-e5ae-4548-89f4-cf738575c00b",
+      "task_id": "T2",
+      "attempt": 1,
+      "status": "completed",
+      "started_at": "2026-11-25T23:00:00.67+00:00",
+      "paused_at": null,
+      "accumulated_pause_ms": 0,
+      "ended_at": "2026-11-25T23:13:16.903+00:00",
+      "cancel_reason": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "route": "/chamados",
+    "selected_bike_id": "PWX2390",
+    "visibility": "visible",
+    "viewport_width": 1468,
+    "viewport_height": 760,
+    "pending_event_count": 7,
+    "pending_pointer_chunk_count": 6,
+    "last_seen_at": "2026-11-24T19:27:26.445+00:00"
+  }
+]

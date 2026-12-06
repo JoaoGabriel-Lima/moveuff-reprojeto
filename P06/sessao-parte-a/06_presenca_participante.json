@@ -1,0 +1,14 @@
+[
+  {
+    "session_id": "b97d2430-37fc-4396-a146-4ddca4c4a2c5",
+    "client_instance_id": "46ccc120-ddee-44b1-8c59-8d7f11b16c0f",
+    "route": "/operacao",
+    "selected_bike_id": null,
+    "visibility": "visible",
+    "viewport_width": 1536,
+    "viewport_height": 673,
+    "pending_event_count": 0,
+    "pending_pointer_chunk_count": 0,
+    "last_seen_at": "2026-11-16T20:18:56.361+00:00"
+  }
+]

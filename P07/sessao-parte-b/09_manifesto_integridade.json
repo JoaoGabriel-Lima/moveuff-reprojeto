@@ -1,0 +1,38 @@
+{
+  "exported_at": "2026-11-16T21:07:16.264Z",
+  "session_id": "5f09d7d1-3779-43df-bde6-e6102650fd78",
+  "files": [
+    {
+      "file": "01_sessao.json",
+      "sha256": "3bee7ed5eda575a613fe7084239a230d46003602fe4138ec36545d2406b26080"
+    },
+    {
+      "file": "02_tarefas.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "03_eventos_interacao.json",
+      "sha256": "1879040b219e31d4aa842a399ddce25b1246d059f9feae173ad9e6855b500e48"
+    },
+    {
+      "file": "04_blocos_ponteiro.json",
+      "sha256": "a15d16d3b0a3f4b523b19df1e53196961cc0fd671bc86a0c20adb6311f3c5b82"
+    },
+    {
+      "file": "05_amostras_ponteiro_expandidas.json",
+      "sha256": "e90c209097939cc8b6a73e2da6041f76db191c792184eb3f3e0e5f17f48df765"
+    },
+    {
+      "file": "06_presenca_participante.json",
+      "sha256": "1d21857117b73aae642731366e0c1f8df84154f90530875d0cecf97ca4b7e2ee"
+    },
+    {
+      "file": "07_anotacoes_pesquisador.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "08_resumo.json",
+      "sha256": "a77286e81ead19128b4acba3ab0cba654c41fe810bdc2eb645f5ff29b4390fc3"
+    }
+  ]
+}

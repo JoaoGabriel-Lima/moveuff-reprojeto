@@ -1,0 +1,69 @@
+{
+  "exported_at": "2026-11-21T21:48:00.403Z",
+  "source": "Supabase (leitura somente)",
+  "participant_code": "P09",
+  "session_id": "fa1349c1-7b96-40c6-af04-ec858a9031d8",
+  "session_status": "ended",
+  "started_at": "2026-11-19T14:30:12.935+00:00",
+  "ended_at": "2026-11-19T15:29:03.794+00:00",
+  "scenario_version": "fleet-demo",
+  "app_build": "round-two-eval",
+  "totals": {
+    "task_runs": 1,
+    "interaction_events": 463,
+    "pointer_chunks": 387,
+    "pointer_samples": 6768,
+    "participant_presence_records": 2,
+    "researcher_annotations": 0
+  },
+  "events_by_kind": {
+    "action_attempted": 8,
+    "bike_opened": 2,
+    "filter_changed": 1,
+    "map_marker_selected": 6,
+    "map_pan_completed": 29,
+    "map_zoom_changed": 50,
+    "route_left": 77,
+    "route_viewed": 78,
+    "semantic_click": 77,
+    "unclassified_click": 99,
+    "visibility_changed": 11,
+    "window_focus_changed": 25
+  },
+  "events_by_route": {
+    "/bicicleta/PWX2390": 33,
+    "/chamados": 31,
+    "/chamados/CH-002": 9,
+    "/entrar": 16,
+    "/estacoes": 8,
+    "/frota": 12,
+    "/gestao": 10,
+    "/mensagens": 26,
+    "/operacao": 254,
+    "/preferencias": 31,
+    "/registro": 4,
+    "/relatos": 20,
+    "/relatos/RL-003": 9
+  },
+  "events_by_task": {
+    "sem_tarefa": 125,
+    "T3": 338
+  },
+  "pointer_samples_by_task": {
+    "sem_tarefa": 1892,
+    "T3": 4876
+  },
+  "task_runs": [
+    {
+      "id": "f0a2636b-6520-4eaa-b487-7d4ba0b28386",
+      "task_id": "T3",
+      "attempt": 1,
+      "status": "completed",
+      "started_at": "2026-11-19T14:32:18.154+00:00",
+      "paused_at": null,
+      "accumulated_pause_ms": 0,
+      "ended_at": "2026-11-19T14:58:01.315+00:00",
+      "cancel_reason": null
+    }
+  ]
+}

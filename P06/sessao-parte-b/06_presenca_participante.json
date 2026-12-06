@@ -1,0 +1,26 @@
+[
+  {
+    "session_id": "85dc1a06-0ab2-4a0c-a180-8b264bbf5681",
+    "client_instance_id": "3717d0e2-ad73-49a3-b7ea-ac056258a6ca",
+    "route": "/entrar",
+    "selected_bike_id": null,
+    "visibility": "hidden",
+    "viewport_width": 1536,
+    "viewport_height": 674,
+    "pending_event_count": 2,
+    "pending_pointer_chunk_count": 0,
+    "last_seen_at": "2026-11-16T20:19:42.708+00:00"
+  },
+  {
+    "session_id": "85dc1a06-0ab2-4a0c-a180-8b264bbf5681",
+    "client_instance_id": "46ccc120-ddee-44b1-8c59-8d7f11b16c0f",
+    "route": "/preferencias",
+    "selected_bike_id": null,
+    "visibility": "visible",
+    "viewport_width": 1536,
+    "viewport_height": 673,
+    "pending_event_count": 1,
+    "pending_pointer_chunk_count": 6,
+    "last_seen_at": "2026-11-16T20:27:42.345+00:00"
+  }
+]

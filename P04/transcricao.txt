@@ -1,0 +1,410 @@
+Moderador: Olá, [P04]. Tudo bem?
+P04: [moderador], tudo certo.
+Moderador: Bom. É... bem, muito obrigado por voltar, né? Essa é a segunda parte do meu TCC, então, desde a nossa última conversa.
+Moderador: A interface que você viu antes, ela foi completamente feita.
+P04: Uhum.
+Moderador: E, é, hoje eu quero ver como você usaria essa nova versão. Então, novamente: não estou te avaliando, não tem resposta certa ou errada. Você pode deixar de responder ou encerrar a participação em qualquer momento da entrevista.
+Moderador: E, hã, também tem um ponto muito importante: tudo o que você vai ver é simulado, então nada que você apertar ou mexer vai enviar nenhuma ação para nenhum lugar. É, acho que é isso.
+P04: Tá. Beleza, beleza.
+Moderador: Antes de tudo, eu vou fazer algumas... só algumas perguntas, porque faz parte do roteiro. Então, eu preciso primeiro perguntar se você concorda em participar dessa segunda etapa. Então, você concorda?
+P04: Concordo. Concordo.
+Moderador: Ok. Você autoriza a gravação de áudio?
+P04: Autorizo.
+Moderador: E também autoriza, é, o compartilhamento e a gravação de tela?
+P04: Autorizo. Autorizo.
+Moderador: E, por último, você autoriza o registro técnico das interações e o questionário?
+P04: Autorizo. Autorizo.
+Moderador: Então, podemos começar.
+P04: Ainda tá gravando?
+Moderador: Hã... não, começa depois. Depois de que você autoriza.
+P04: Não, mas... então, mas ele começou... não tinha que ter a autorização gravada, não?
+Moderador: Bom ponto. Bom ponto.
+P04: Bota aí para gravar. Eu repito tudo de novo.
+Moderador: Tá bom. Tá bom. Então, vamos lá.
+P04: Bota aí. Vamos começar de novo.
+Moderador: Pronto. Tem que ter agora. É porque eu ia fazer o outro termo, né?
+Moderador: Mas serve assim também. Então, vamos lá: você concorda em participar desta segunda etapa?
+P04: Concordo.
+Moderador: Você autoriza a gravação do áudio?
+P04: Autorizo.
+Moderador: Você autoriza o compartilhamento e a gravação da tela?
+P04: Autorizo.
+Moderador: Você autoriza o registro técnico das interações e o questionário?
+P04: Autorizo.
+Moderador: Então, podemos começar.
+P04: Beleza.
+Moderador: É... bem. Primeiro, você... novamente, é o mesmo cenário da versão anterior. Então, você vai acompanhar, é, uma pessoa, né, uma operadora fictícia, que é a Joana.
+Moderador: Ela trabalha na central de operações do MoviUf. Eu vou te mandar um link, você vai abrir no seu computador.
+Moderador: Se você puder compartilhar a tela comigo também seria muito bom. E aí, é, vai ter uma pergunta, né, e você precisa me falar em voz alta o que você tá procurando, o que você entendeu, e o que você esperava encontrar.
+Moderador: Então...
+P04: Tá bom.
+Moderador: Você precisa tentar fazer isso sem minha ajuda. Eu não vou indicar nenhum caminho, mas no final a gente vai ter uma conversa ali sobre as perguntas, tá?
+P04: Tá. Tá bom. Vou mandar.
+Moderador: Vou criar aqui.
+Moderador: Perfeito. Eu vou te mandar aqui no chat.
+P04: Tá mandando.
+Moderador: É, ficou bem diferente.
+P04: Tá. Foi com o nome aqui, né?
+Moderador: Isso. Aí você depois compartilha a tela para a gente começar.
+P04: Tá. Deixa eu compartilhar aqui.
+P04: Só o link que eu tô procurando.
+Moderador: Ok.
+P04: Aqui.
+Moderador: Ótimo.
+P04: Foi, né?
+Moderador: É... bem. Inicialmente, então, é, a nossa personagem fictícia, a Joana, ela acabou de assumir o turno. Então, usando o sistema, você precisa ajudá-la a entender a situação geral.
+Moderador: Então, basicamente, você precisa ali observar e escolher o que que, na sua visão, você deveria observar primeiro e dizer qual é o próximo passo.
+P04: Tá bom. Pode?
+Moderador: Pode.
+P04: Tá. Bem. Primeira coisa que eu tô vendo aqui é... é uma bicicleta aparentemente com uma tensão aqui bem grande.
+P04: Tá com um problema de, é, de comunicação.
+Moderador: Uhum.
+P04: Então, eu diria que... eu não posso nem garantir, né? Já que o problema é de comunicação, eu não consigo nem garantir que ela tá de fato onde está, né, nesse lugar do mapa aqui. Porque ela já pode ter sido levada para outro lugar, se o problema for de fato comunicação.
+P04: Hã... tá dizendo aqui também: sinal fraco. Então, não sei se é a internet dela ou da operadora, apesar de que essa aqui tá funcionando bem, mas não tá muito perto.
+P04: Bateria 18%. Hã... é bem baixo.
+P04: Tô vendo que tem alguns botões aqui, mas eu não vou apertar esse aqui ainda não. Vou apertar esse reconhecer aqui.
+P04: Ah, beleza. Isso aqui deve ser para, é, reconhecer que tá com problema, né?
+Moderador: Uhum.
+P04: Então, bem. Mas aí eu não fiz nenhum teste ainda, né? Eu já apertei... eu nem tinha percebido que tinha algum teste aqui.
+P04: Deixa eu ver. Alarme?
+P04: Não, não quero fazer um alarme, porque vai assustar quem estiver lá. Hã... tem como voltar isso aqui não?
+P04: Tá. Deixa eu ver.
+P04: Não, já era. Aqui, ó: "preencher a etapa que eu reconheci".
+P04: Já era. Não consigo ver a tela de antes.
+Moderador: Perfeito. Mas, no geral, você... assim, se você, é, pudesse, dado o que você viu até agora, responder aí: qual é o próximo passo? Você...
+P04: É, bem. Agora eu abriria um chamado aqui, né, provavelmente.
+Moderador: Uhum.
+P04: Hã... bem. Eu... eu ainda não sei a causa exatamente, mas como tava indicando que era um problema de comunicação, sinal tava fraco. Ah, só dá para marcar um, né?
+P04: Sinal fraco, né? Então, eu faria aqui... provavelmente, provavelmente sinal fraco na região.
+P04: Hã... botaria para verificar, é, situações e bytes próximos.
+P04: Pode ser para saber se é só dela ou é geral.
+Moderador: Uhum.
+P04: Botaria aqui. Bem. Vai ficar aí, então.
+P04: Tá fraco aqui ainda.
+Moderador: Você acha...
+P04: Hã...
+Moderador: É... você acha que o sistema, ele... ele te dá mais informações para você investigar qual é a possível causa?
+P04: Bem. Essa trava aqui, vamos ver. Ela... ela não me dá nada de... de comunicação, né?
+P04: Não. Então, vamos voltar.
+P04: Opa, tem alguma coisa aqui. Tá: "130 metros de distância".
+P04: "Não diz se tem nada ocupado". "Comunicação degradada".
+P04: Caramba, tem bastante coisa. Hã... vamos ver o histórico aqui dela.
+P04: Use o menu técnico.
+P04: Hã... esse já teve manutenção. Isso aqui foi 14/13, não fui eu que fiz.
+P04: "Costuma perder sinal perto do bloco G". Ah, isso é um exemplo.
+Moderador: Uhum.
+P04: Vou botar aqui. Tá. Vou botar para operação.
+P04: Ah, essa aqui tá passando perto e tem sinal. E o sinal tá bom.
+P04: Então, acredito que seja um problema da bicicleta. Agora, o problema é saber se ela tá de fato aqui mesmo, né?
+P04: Teria que mandar alguém. Dando tempo aqui.
+P04: Então, já tá há bastante tempo.
+P04: Intervalo.
+P04: "Comunicação com condições estáveis". Hã... tá.
+P04: É... já parece que já abriram uma chamada. "Causas possíveis".
+P04: "Contra...". Ah, 200 metros.
+P04: Continua. Ah, essa aqui é uma boa, dá a dica.
+P04: "Sem leitura nova há 18 minutos". Ah, fala: "contra... na última leitura...".
+P04: Ah, essa aqui é interessante. Bateria 18, né?
+P04: É, tá. Beleza.
+Moderador: A partir daí, você... você... você tem uma decisão do que ocorreu ou do... de... do qual... qual é a causa desse problema de comunicação degradada? Ou você acha que faltou algum dado para você ter confiança?
+P04: Eu... eu... confiança 100% eu só teria, é, mexendo na... na bicicleta. Mas eu arrisco dizer que um... um grau de certeza bem... bem alto que foi algum problema interno lá do... do sistema dela de, né, ou de... de comunicação ou de monitoramento. Mas mais de comunicação, porque a rede tá boa.
+P04: Passou uma aqui do lado agora funcionando. É... eu... eu diria que a comunicação dela que tá com problema.
+P04: E aí a dificuldade é saber se... se ela tá aqui parada mesmo, né? Se o usuário... o usuário largou ela aqui ou se ela tá aqui.
+P04: Ela não vai estar aqui porque... bem, imagino que essa estação deveria estar dizendo que tem uma bicicleta aqui que ele não sabe quem é, porque ela perdeu comunicação. Mas ele tem uma bicicleta aqui.
+Moderador: Uhum.
+P04: É. Mas não tá dizendo nada, então provavelmente ela não está na estação.
+Moderador: Perfeito.
+P04: É... então teria que mandar urgentemente alguém, é, ir lá buscar. Sobre a bicicleta, acho que é isso. As outras aqui parecem normais, estão andando.
+P04: Carregada 92. Essa aqui tá com 86, sinal bom.
+P04: Carros técnicos.
+P04: É, tem bastante coisa aqui. É bem legal.
+P04: Será que tem alguma mensagem de usuário? Vamos ver.
+P04: Hã... mensagem ao usuário. Tá.
+P04: Situação.
+Moderador: Perfeito.
+P04: É... não sei qual que... se eu botar... bem, vou fingir que alguém fez, né? Ah, beleza. Saiu da fila.
+Moderador: Bem. É... assim, no geral, é, você concluiu essa primeira parte da tarefa.
+P04: Ok.
+Moderador: É... você conseguiu, né? Você chegou a uma decisão. Sua decisão, então, é que você disse, né, que seria um problema interno ali na bicicleta.
+Moderador: E aí você assumiu que a rede, no geral, está boa, né, por conta do... de ter passado uma bicicleta perto. Novamente, você acha que as informações que foram dadas, elas foram suficientes para você ter essa... esse palpite inicial para acionar a equipe de campo, correto?
+P04: Isso. Isso.
+Moderador: Isso. Muito bom. Bem, agora eu vou te mandar um... um link de uma outra situação da... da Joana.
+Moderador: Agora é com mais bicicletas. Então.
+P04: Tá.
+Moderador: É... você pode manter a tela compartilhada. Eu vou te mandar, vai estar em outra aba. Ele é o cenário mais completo, então você vai ver, acho que tudo que você ainda não viu dessa interface.
+P04: Ah, tá. Manda.
+Moderador: E... e no geral, é isso.
+Moderador: Ok.
+Moderador: Agora eu vou criar a sua próxima sessão.
+Moderador: Pronto, te mandei o link.
+P04: Tá. Calma aí que...
+P04: Hã... vou ter que trocar aqui. Opa.
+Moderador: Pode abrir. Aí você pode fechar a outra... a outra tela. Manter aberta fica a seu critério.
+Moderador: Pode fechar, se quiser.
+P04: Tá.
+Moderador: Acho que fica mais fácil.
+P04: Tá. É... calma aí. Aí você aparece aqui o novo.
+P04: É esse, né? Foi.
+Moderador: Isso aí.
+P04: Tá.
+Moderador: É... bem. Agora, né, a nossa personagem fictícia assumiu um outro turno.
+P04: Uhum.
+Moderador: E agora, dessa vez, você tem uma frota completa. E aí é usando o sistema. Aí você pode usar tudo que você quiser.
+Moderador: Agora é bem livre para você mexer e, enfim, é quase como se fosse uma etapa de visualização da interface como um todo. É... você precisa, ah, ter aí uma decisão do que que você observaria primeiro.
+P04: Tá.
+Moderador: E aí o que que você faria em seguida nas ocorrências que você acabar encontrando.
+P04: Tá bom. É... bem. Hã... tá.
+P04: Tô vendo aqui que no mapa o que tá com alerta fica em destaque e o que não tá fica bolinha. Se eu der zoom, consigo ver tudo.
+P04: Bem, essa aqui que tá crítico. Vamos ver quantos críticos tem.
+P04: Parece ter poucos. Bem, queda de pressão do hidrogênio.
+P04: É... vamos ver se eu consigo... se isso tem... tá aparecendo em algum lugar. Bem, 6 bar.
+P04: Bem, eu... queda de pressão de hidrogênio, pelo que eu sei, vazamento no tanque é... a pressão caiu de forma anormal. Tá, isso é ruim.
+P04: O controlador informa queda de pressão no tanque. O controlador também registrou defeito.
+P04: Só uma leitura de pressão.
+P04: Ih, caramba.
+P04: Outra ocorrência.
+P04: Hã... qual ocorrência aqui? Ah, essa é a que tá com defeito lá, né?
+Moderador: Isso.
+P04: Tá. Essa alguém vai ter que ir lá buscar. Cadê o do tanque?
+P04: Bem, esse aqui... queda de pressão... tá. De forma anormal.
+P04: É... se a bicicleta tá andando, não teria como, é, o tanque furar... é... furar com a bicicleta andando normal. Então, acho que, é, vazamento tá... tá descartado.
+P04: É... falha no sensor é possível, mas improvável. E consumo alto da célula.
+P04: Célula em 1.2 sem referência. Falou: "a bicicleta está em uso".
+P04: Bem, é... eu... eu queria ver aqui, não sei se tem como. Hã... corrente da célula 1.2.
+P04: É, mas tinha que ter algum... algum estimador aqui, algum histórico. Deixa eu ver se tem algum histórico.
+P04: Deixa eu ver se dá para clicar aqui.
+P04: Hã... técnico. Não, trajeto.
+P04: Não, uso.
+P04: É... eu gostaria de ver aqui algum... algum histórico do... se ele tá dizendo aqui que caiu. Cadê?
+P04: Que caiu muito rápido ou consumo alto. Mas eu não consigo ver esse... esse gráfico, né, esse histórico para saber.
+P04: Às vezes tá baixo porque tá acabando mesmo. Não é necessariamente um problema.
+P04: Então, não sei como que ele identificou que, é, foi uma... uma queda acentuada ou, enfim.
+Moderador: Entendi.
+P04: Eu não... não entendiria isso, é, por apenas atingir o valor... um valor baixo de que é um problema. É... pode ser só porque tá acabando mesmo. E aí eu... bem, se fosse isso, né, só tá acabando, é... eu mandaria aqui um... isso se não fosse automático, né, mandaria... cadê?
+P04: É... mandaria uma mensagem aqui pro... como é que eu faço para achar o usuário aqui? E agora para achar essa... bicicleta?
+P04: Eu tinha que achar ela por aqui, assim, enviar uma mensagem pro usuário. Já daqui direto.
+P04: Deixa eu ver. Para já clicar e já mandar, ó: "seu... seu hidrogênio está acabando".
+P04: É... você vai ficar sem esse... sem essa assistência aí por um tempo. Vai ficar só na bateria.
+Moderador: Uhum.
+P04: Faria isso. Bem, vamos ver o próximo. Esse aqui tá... tá ruim.
+P04: Então, conhecer. Tem que ir lá buscar.
+P04: Problema. Ah, vamos ver se tá... é, tem mais gente passando, então de fato falha no equipamento.
+P04: Bateria tá baixa também. Não... não dá para se selecionar dois.
+P04: Então, abriria esse. Via das dúvidas.
+P04: É... deixaria travada também. Se é que vai conseguir receber o comando, né, já que tá com problema.
+P04: Pode ser que não consiga receber. Hã... atenção.
+P04: Uso muito longo.
+P04: Bem, ainda tem bastante bateria, então, é... e ela tá se movendo. Então, eu acho que só o usuário, é, tá andando bastante.
+P04: Ah, a favor. Está há 200... 200 minutos.
+P04: Bem, a bicicleta segue e indica que alguém pedalando. Problema.
+P04: Tá. Eu colocaria... eu mandaria aqui também uma... tivesse um botão aqui de enviar uma mensagem pro usuário.
+P04: Algo menos... uma mensagem menos intrusiva. Só algo do tipo: "planeje bem sua viagem".
+P04: É... para não ficar sem bateria no meio do caminho. Você ainda tem 52%.
+P04: Mandaria uma mensagem assim, bem tranquilinha, só para ele entender que ele já tá andando há bastante tempo. Não sei se ele tá vindo para cá.
+P04: É... ou botaria assim na mensagem: "ah, para onde... é... para onde você está indo? Veja se sua bateria é suficiente".
+P04: Aí daria as opções de mais próximas de estação e faria uma continha rápida para ver se a... se a carga da bateria, do jeito que ele tá usando, vai chegar lá. Teria que ter um algoritmo inteligente para fazer isso.
+P04: Vamos ver a próxima. Ele abaixa.
+P04: Ah, esse... ué, mas quem é? HJK.
+P04: Esse aqui. É... poderia centralizar o mapa.
+P04: Assim que eu clicar, centralizar o mapa nela para eu... né, se ficar assim, eu não consigo... né, tem que...
+Moderador: Sim.
+P04: Subir quem é. Poderia centralizar. Tá.
+P04: É... faria a mesma coisa. Mandaria uma... uma mensagem.
+P04: Nesse caso já tá bem baixo. Seria uma mensagem mais de alerta.
+P04: Ó, sua bateria tá acabando. Você vai ter que... vai ter que pedalar.
+P04: Então, não é necessariamente um problema, mas é bom para cliente que tá distraído. Aí essa aqui, o usuário relatou alguma coisa.
+P04: Pneu furado. Mas tá andando, né?
+P04: Pneu furado, mas tá andando. Bem, a princípio vou reconhecer, né?
+P04: Tem que... não dá para ver o... pneu traseiro furado. Não dá para seguir pedalando.
+P04: Tá, mas tá andando. Será que alguém tá roubando?
+P04: Eu vou... como é que volta? Hã... aqui.
+P04: Eu vou travar ela, via das dúvidas. Vou desligar assistência.
+P04: Qual o...
+Moderador: É, eu acho que nessa simulação ela não vai parar, mas...
+P04: É, eu imaginei.
+Moderador: Ainda não foi executado.
+P04: Não, é porque se ela continuar andando, né, é porque a pessoa quer continuar levando mesmo, né? Então, eu ligaria até o alarme, assim, se ela continuar se andando.
+Moderador: Sim.
+P04: Alarme... alarme... um alarme de furto aí. É... ainda tá andando bem rápido ainda.
+Moderador: Hoje, na interface, você não... você sentiu a dificuldade no... em avisar o usuário?
+P04: É... eu não tenho um... um... eu... eu sei que tá aqui, mas assim, é... com uma quantidade muito grande de bicicletas, se eu tiver que sair dessa interface, que é a bicicleta que eu quero falar, para vir aqui... opa... vir aqui... e aí ter que escolher num...
+Moderador: Escolher.
+P04: Eu vou... eu vou ter que decorar o número dela, né, para poder vir aqui e clicar. Se... se já tivesse ali... se já tivesse aqui um... é... um atalho, né, para levar direto para cá, era... era mais fácil. Eu não teria que ficar me preocupando em... em buscar ela na... lá na lista.
+Moderador: Entendi.
+P04: E aí esse... esse botão até pode continuar aqui, mas seria bom ter um botãozinho que já levasse pro lugar certo. Ah, deixa eu ver se tem mais alguma coisa.
+Moderador: Na... na tela da bicicleta você consegue identificar uma bicicleta que tá andando nessa... nesse menu.
+P04: Ah.
+Moderador: Quem está usando ela? O ID do usuário que tá... tá usando?
+P04: Ah.
+P04: ID do usuário.
+Moderador: É. É que o usuário... o usuário, né, que está...
+P04: Ah, tá.
+Moderador: Que está utilizando, ele tem um...
+P04: Tá. Você... você quer que eu veja ele aqui? Ele aqui?
+P04: Aqui eu não tô vendo nada. Ah, uso... bem, só se for esse aqui.
+P04: US... não, U973F. Avisar.
+P04: O que é avisar?
+P04: Ah.
+P04: Tá. Então, tá aqui o botão, né?
+Moderador: É. Mas aí você...
+P04: Entendi.
+Moderador: Não... não ficou claro.
+P04: É. Tá.
+Moderador: Do histórico. Entendi.
+P04: Tá. Aqui são os usuários. Beleza.
+P04: É... esse aqui ficou bem... bem escondido aqui. Eu botaria usuário em vez de uso.
+P04: Beleza. É... esse... esse... talvez... aqui tá como mensagem, né, mas eu não sei se poderia abrir uma... algum lugar que abrisse um chat, né?
+P04: Vai que a pessoa começa a responder lá na hora. Como é que...
+Moderador: Entendi.
+P04: Como é que vai...
+Moderador: Eles comunicar.
+P04: É... meio que comunicar em tempo real ali, né? Então.
+Moderador: É.
+P04: Poderia mandar isso aqui. Deixa eu enviar.
+Moderador: É, hoje com mensagens ao usuário e relato de usuário fica meio uni... uni... unidirecional, né?
+P04: É.
+Moderador: As duas pontas, né? Ele teria que mandar um relato para poder chegar até você, né?
+P04: Exatamente. Se tivesse um... um chatzinho, mesmo que... que crie uma pequena fila de espera ali, é... às vezes, sei lá, buga... buga alguma coisa, enfim. Ou então o usuário não sabe o que... pô, o que que eu faço, né?
+P04: Pneu furou. Eu largo aonde?
+P04: Né? Até para ele poder dizer: "olha, eu... eu vou de..."
+P04: Sei lá, né? O operador fala: "não, você pode deixar... é... aí onde tá e... e eu vou encerrar aqui a sua... né, o... o seu serviço, né?"
+P04: Porque aí, se a bicicleta começar a se mover, não é responsabilidade do cliente. Cliente já avisou: "ó, tô deixando aqui, vou embora".
+P04: É...
+Moderador: Feito.
+P04: Se... se tiver esse tipo de, né, de acordo aí entre usuário e... e cliente. Então, aí sim, ah, a bicicleta agora começou a mover. O cliente não tem nada a ver com isso.
+P04: Ele já foi embora, né? Então, talvez um chatzinho ali para... para coisas simples seja bom ter.
+Moderador: Muito bom. E... e a parte de... de geração de energia? Você clicou bem na hora.
+P04: É, vamos ver. É porque tá com um alerta aqui, né? Vamos ver.
+P04: Geração agora.
+P04: Ah.
+P04: Ó, legal. Bem, abaixo do esperado, mas esquisito, hein?
+P04: Porque... por cima do esperado.
+P04: 93. É, não tá tão abaixo assim.
+P04: Po... não sei se... se isso tá por quantos dias.
+P04: Bem, se isso permanecer por muito, talvez seja o painel esteja começando a ficar, é... sujo, né? E aí isso diminui a... diminui a eficiência.
+P04: Ué, caramba. Onde que eu tava vendo?
+P04: Não ficou muito intuitivo aqui, não. Ah, tá.
+P04: É aqui. Ah.
+P04: Hidrogênio.
+P04: Clicar nisso aqui.
+P04: Tem um tanque lá... lá na... lá, né? Bem, isso aqui é o operador, né, que vai ter que ir lá... é... verificar, mas às vezes é só porque estão usando muito.
+P04: Tá bom.
+P04: É, aqui tá com alerta, mas não tem nem nada para... para clicar aqui de...
+Moderador: É, poder.
+P04: Né? Fazer alguma coisa com relação a isso, né? Eu só consigo ver.
+P04: Voltar aqui na gestão.
+Moderador: Sim.
+P04: Ah. Até porque não tem nada a ver com cliente, né? Mas teria que acionar um... sei lá, uma equipe para... para verificar esse aqui principalmente.
+P04: Ah. Tá bom.
+P04: Parece ok. Ah, dá para ver todos.
+P04: Ih, calma aí. Aí ficou ruim.
+P04: A24. Ah, não tem.
+P04: Recarga gravata.
+P04: É... esse tá descendo bem.
+P04: Nas últimas... ah, nas últimas 6 horas começou a diminuir bem. Nos últimos 7 dias.
+P04: Nos últimos 7 dias eles estavam OK.
+P04: Bem, mas tem algo estranho. Se fosse sujeira, não ia ficar assim tão... tão acentuado assim.
+P04: Isso aqui tá com... com cara de ser problema no sensor, lá no sensor que tá medindo.
+Moderador: Perfeito.
+P04: Não dá para... mas não dá para... enfim, não dá para abrir nada aqui para... para enviar para uma equipe. Então, não tem muito o que fazer. Teria que... seria uma chamada interna, né?
+P04: Não... não tem nada de chamada interna aqui.
+Moderador: Você sentiu falta, então, talvez dessa parte de talvez ter um atalho de chamado para... para... para as estações, né? Não só as bicicletas.
+P04: Exatamente. Não tô... acho que nem tem. Ou tem?
+P04: Tô vendo nada.
+Moderador: Não.
+P04: É. Porque aí, né, ainda é o... aí seria um ser... não é um serviço pro cliente, mas é a operação do sistema, né? Então, acredito que quem tá aqui olhando não é quem vai lá na estação... é... mexer, né?
+P04: Então, até se eu abro uma ocorrência aqui de bicicleta, deve ter uma equipe de rua ou de manutenção que vai receber uma OS, né, uma ordem de serviço e... e vai fazer alguma coisa. Então, tem que ter também um... acho que tem que ter um pras... pras estações, né, pra equipe poder saber o que encontrar lá, né?
+Moderador: De acordo. É... então, assim, de forma geral, hã, de todas as... você pode continuar usando aí à vontade enquanto eu vou perguntando. A gente já tá nas conversas pós-uso, mas aí você pode ir mexendo muito mais por curiosidade, tá?
+P04: Aham.
+Moderador: Mas você acha que, no geral, é... o... você acabou respondendo um pouco dessas perguntas, né? Mas o que.
+P04: Aham.
+Moderador: Facilitou e dificultou você entender as situações como um todo, né, no uso da... da plataforma?
+P04: Então, eu... eu acho que as coisas estão bem mais visuais agora do que da última vez. É... a maioria das coisas aqui estão bem intuitivas, é... em relação à última vez, então é fácil entender. E eu... eu tô olhando bem rápido, né?
+P04: Então.
+Moderador: Sim.
+P04: Não tive o treinamento, não tive nada, mas assim, tá bem fácil de... de achar, salvo essas... esses pontos aí que eu... que eu já destaquei antes. É... e aí eu acho que só tem que melhorar mesmo essa... essa questão de comunicação, né? Tanto em... interna quanto... né, pra equipe interna quanto externa, é... pra cliente.
+P04: Acho que isso seria um... um grande diferencial, ter essas... é... respostas rápidas. Até porque é um sistema de bicicleta, né?
+P04: Então, o cliente não vai querer ficar ali, é... na rua esperando, enfim. Eu... mas fora isso, acho que tá tudo bem... bem visual aqui.
+P04: É fácil de achar. É... um destaque maior para... pras bicicletas, que é o... o grande foco, mas geração, se tiver dando problema, já tá aqui tudo direitinho, indicando.
+P04: É fácil achar também.
+Moderador: Perfeito. E então.
+P04: Tá bem. Legal.
+Moderador: Você... você sente que... que então as... as informações, elas parecem conectadas o suficiente para você conseguir investigar, tomar uma decisão? Você acha que existe, durante o processo de investigação de uma ocorrência, é... eu... eu acho que você até chegou a falar, né? Mas você acha que faltou alguma coisa para aumentar a sua confiança na tomada de... de decisão?
+P04: Sim. Eu... eu acho que... e aí eu não... não sei o quão refinado é, mas se eu tiver um... por exemplo, um histórico aqui de... é... essa tela aqui do jeito que tá, tá boa, mas se eu conseguir, por exemplo, expandir essa... esses dados técnicos aqui, levar para uma... sei lá, para algo assim... deixa eu fazer assim... para algo aqui assim, para quando eu clicar e abrir uma janelinha, uma aba nova aqui com gráfico de tensão, corrente, enfim, as coisas que são medidas na bicicleta, é... em
+P04: formato de histórico, é... de uso de bateria também, pra gente saber se o que tá acontecendo é algo anormal ou é algo... um comportamento padrão assim que... é... de combustível acabando, né? Então, acho que se tivesse isso aqui, acho que daria mais certeza se o que eu tô vendo é um problema ou se é algo... é... típico, né? Isso com relação à quantidade de energia de bateria, quanto de... é... de hidrogênio.
+P04: Porque a de bateria eu até poderia ver: não, tá começando... é... a gastar rápido demais. Pode ser que a bateria seja um indício de que a bateria tá ficando velha, né?
+P04: Então, tem... vai ter que trocar em algum momento. Então, acho que seria bom... bom ter esse... esse gráfico de histórico tipo... tipo da... da estação, né?
+P04: Algo tipo isso aqui. Não precisa nem ser em tempo real.
+P04: Não precisa nem ser em tempo real. Pode ser um pouco mais espaçado para... para poder ver esse histórico aqui.
+Moderador: Entendi. Entendi. Fez sentido mesmo.
+Moderador: Mas você acha que, então, realmente seria algo... é... voltado ao histórico de todos os dados técnicos, somente alguns?
+P04: É, todos. Todo. Então, é... é... talvez sejam todos, porque são todos que variam no tempo, né?
+P04: Então.
+Moderador: Uhum.
+P04: É... latitude e longitude já tá mostrando lá, né? Não sei se... é... mas seria bom guardar no tempo. É... tá mostrando ali, mas se eu quiser recuperar isso em algum momento, né, para saber por onde o cliente passou, até para usar para otimização de rota, indicar o cliente: "ó, por aqui as pessoas quase não passam, vai por aqui".
+P04: Seria bom ter um histórico, né, de... de... de GPS. E tensão, corrente, pressão, é... tensão de célula, corrente de célula, essas daqui são boas, também variam no tempo, né?
+P04: Então, são interessantes ter um... um histórico disso para poder ver se o que tá acontecendo é... é normal ou anormal. Aí o resto, acho que não precisa, né?
+P04: Isso aqui não... ligado, desligado... é... se for ocupar muita memória, acho que isso aqui não é tão... tão interessante não. Ou então ter com... é... sei lá, só uma flag: "ah, deu o satélite, ficou indisponível no momento tal".
+P04: Aí marca lá: "momento tal ficou indisponível". Enquanto tiver disponível, não precisa nem... nem marcar no tempo.
+P04: Não sei se isso dá para fazer.
+Moderador: Sim.
+P04: Mas esses aqui... esses aqui são... são importantes ter no tempo.
+Moderador: Perfeito. É... na... na nossa primeira conversa, você comentou sobre a ideia de deixar um mapa na... na tela principal, né? Na primeira tela.
+P04: Aham.
+Moderador: É... o que você acha... como... como isso se parece agora para você?
+P04: Ah, agora ficou... ficou bem melhor. Foi a primeira coisa que eu vi. É... e logo de cara já tinha... é... aqui todas as... né, em destaque, as bicicletas problemáticas.
+P04: Então, se eu tivesse sentando para fazer o serviço, a primeira coisa que eu ia ver era o que tá com defeito, né? Ou com... com atenção.
+P04: Então.
+Moderador: Sim.
+P04: É... isso provavelmente ajuda... ajuda muito a identificar rápido e... e tomar uma atitude rápida também. Então, eu acho que isso ficou bem melhor. Tem esse mapa aqui e, se der o... o zoom out aqui, destaca o que tá com defeito.
+P04: E as que estão boas ficam bolinhas. Eu não preciso me atentar a elas por enquanto, só no que tá com defeito.
+P04: Só podia... ah, ele... ele leva, né? Eu tinha dito que podia fazer isso, mas ele já faz, né?
+P04: Deixa eu ver se com um zoom maior ele faz. Ah, faz.
+P04: Então, eu achei que não tinha feito.
+P04: E ele pinta aqui de roxo. Tá bom.
+Moderador: E se você pudesse priorizar até três mudanças, seria o que você mencionou ou teriam mudanças diferentes? Seriam coisas.
+P04: Não. Acho que... acho que seriam essas mesmo. Essas mudanças que eu sugeri.
+P04: É... que a princípio todo o resto parece... eu sei que tem bastante coisa aqui, teria que perder um tempo considerável para olhar tudo, mas nesse tempinho aqui que a gente tá, eu diria que... que só essas.
+Moderador: Tá ótimo. Tá ótimo.
+P04: Ah, não é para mudar aqui. Beleza.
+Moderador: É... bem, então, para terminar, é... você já pode parar de compartilhar a tela. Eu acho que.
+P04: Tá.
+Moderador: Foi ótimo... hã... a sua atuação. É... mas tem um questionário... questionário assim, 10 perguntas de marcar bem rápido, de assim, de 1 a 5.
+P04: Tá.
+Moderador: Que é um... é um método, né, que é o... o SUS, que é um método de... de formulário de avaliação. E aí, se você pudesse responder, é... enquanto a gente tá nessa chamada, pode ser até depois, se você tiver com pressa, mas.
+P04: Não, eu vou respondendo.
+Moderador: É... aí você não precisa falar comigo, vou ficar em silêncio durante esse tempo. Aí, no código, você coloca P04, que é o seu identificador aí.
+P04: Qual? AP?
+Moderador: É P04.
+P04: AP04. Tá.
+Moderador: Isso.
+P04: Aham.
+P04: Pronto. Mandei.
+Moderador: Tá ótimo. É... há algo importante sobre a operação ou sobre a interface que eu cheguei a não perguntar?
+P04: Hã... bem, acho que não.
+P04: Assim, é... considerando que a gente já tem aqui um histórico, né, é... tanto de entrevista quanto de projeto, eu já sei do que que é o... né, a interface do que que eu vou fazer. Mas... é... e... e é a segunda rodada, né?
+P04: Então, isso já foi passado antes. Mas o... para um... para um usuário, né, que for usar a primeira vez, né, um... um funcionário, né, da empresa, é... ele vai ter que ter todo o histórico do... é... bicicleta, tem bateria, tem hidrogênio, tem não sei o quê.
+P04: Mas... é... eu acho que não... não... não é o... o que você tá perguntando, mas só gostaria de deixar que, é... foi fácil para mim porque eu tenho todo esse contexto, né? Então, acho que é importante avaliar pessoas, é... que não têm tanto contexto assim para poder ver, porque para mim foi fácil por causa disso.
+Moderador: Com certeza. É... assim, no TCC, a pesquisa tá ocorrendo realmente dessa forma. Tem gente de todos os tipos, assim, ligados a algum tipo de sistema de... de bicicleta, mas não necessariamente na operação.
+P04: Aham.
+Moderador: Então, tem desde pessoas que fazem, por exemplo, da [empresa], né, pessoas que trabalham com vendas da [empresa], usando a interface para entender como seria ali a capacidade de uso. Então.
+P04: Aham, legal.
+Moderador: É bem... bem interessante. Hã... mas é isso. Muito obrigado por participar.
+Moderador: Eu sei que passou.
+P04: Não, tá tranquilo.
+Moderador: 15 minutos aí.
+P04: Tá tranquilo, tenho tempo.
+Moderador: Mas as respostas, elas vão me ajudar, né, a avaliar esse reprojeto do protótipo, a propor principalmente, né, é... o que ficou ainda remanescente.
+P04: Uhum.
+Moderador: É... e, é... novamente, né, todas as informações, elas serão analisadas de forma acadêmica, então você vai ter aí a sua identidade totalmente preservada. Ok?
+P04: Tá bom. Tá bom. Valeu, [moderador].
+Moderador: Mas é isso. Valeu, [P04].
+P04: Obrigado.
+Moderador: Boa tarde.
+P04: E bom sucesso aí nesse... no teu TCC.
+Moderador: É isso. Muito obrigado.
+P04: Valeu.
+Moderador: Tchau.
+P04: Abraço.
+Moderador: Valeu.
+P04: Tchau.

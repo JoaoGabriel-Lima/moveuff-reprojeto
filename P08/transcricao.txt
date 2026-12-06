@@ -1,0 +1,329 @@
+Moderador: É, vai meio que tentar investigar ali a ocorrência que está ocorrendo, né, com uma das bicicletas em operação, e vai, é, tentar ali fazer um levantamento do que que pode ter feito aquilo ali, né, o determinado problema acontecer. E aí, quando você puder compartilhar, a gente começa.
+P08: Tá. Só um minutinho.
+Moderador: É...
+P08: Tá conseguindo ver?
+Moderador: Sim.
+P08: Beleza.
+Moderador: E agora você, primeiro, precisa falar o que você, é, acha que está acontecendo nessa tela. Você pode mover o mapa. Você só não pode trocar de tela ainda.
+Moderador: Você pode mover o mapa e explorar no geral.
+P08: Tá. Aqui é uma versão, uma página inicial, eu acho, que é onde vão ter as principais informações. Então, por exemplo, aqui eu estou vendo as bicicletas que estão em operação, é, estão funcionais.
+P08: E essa daqui tem algum ponto de atenção por algum motivo: comunicação degradada. Ah, ela está com falha de comunicação com a central.
+P08: Acredito que é isso.
+Moderador: Sim.
+P08: Aqui também dá para ver as estações. Estações e traves, né. Ah, tem.
+P08: Então, estação de carregamento e onde você só conecta a bike, né.
+Moderador: Perfeito. Isso aí. Ok.
+P08: Hum.
+Moderador: Pode continuar falando, se você tiver mais comentários.
+P08: Não, acho que não. Aqui dá para ver quanto que está gerando, né, o meu sistema. Gera aqui na estação de recarga, provavelmente, né.
+P08: Aqui tem quantas estações tem e quantas bicicletas estão em uso. Acho que é isso, né.
+Moderador: Isso.
+P08: Isso aqui são quantas estações eu tenho?
+Moderador: Hum, não. Você pode até clicar, na verdade, nesses botões, se você quiser ver.
+P08: Ah, tá.
+Moderador: Aqui, na verdade.
+P08: Ah, tá. E quantas bicicletas estão naquela estação.
+Moderador: Exato.
+P08: Entendi.
+Moderador: Isso mesmo.
+P08: E quantas bicicletas estão em uso. Inclusive, ela está andando aqui. Quantas bicicletas estão com atenção.
+P08: E aqui é, provavelmente, comunicação. Mas aqui não está mostrando que essa daqui está com a comunicação ruim?
+Moderador: É, é um ponto também. É, primeiro que, na verdade, isso é até um, um errozinho do protótipo que eu fiz, porque ela está com comunicação degradada. Ela ainda não está totalmente sem comunicação, porque, é, existe um limiar para que ela seja considerada sem comunicação.
+Moderador: Então, nesse momento atual, ela está só em atenção. Porque senão uma bicicleta que ficaria com conexão ou não, né, ficasse ali algo meio intermitente, iria estar mudando de número toda hora, e aí isso não ficaria tão prático, né.
+Moderador: Foi mais ou menos essa a intenção. Só que depois ela muda de status e acaba que continua com sem comunicação ali zerado.
+Moderador: Então, meio que, no estado atual, não tem, não tem erro, mas depois a interface fica realmente do jeito que você pontuou. Então é um, é um problema no caso do protótipo, e não exatamente da interface.
+Moderador: É, assim, você não precisa executar, mas, é, com o que você viu, o que você tem vontade de clicar primeiro nessa interface? Assim, de toda a situação ou de tudo que está como clicável aí.
+P08: Então, como operador do sistema, eu acho que onde seriam os pontos de atenção, né. Então, se tivesse com algum erro ou algum problema. É, acho que seria isso.
+Moderador: Ok, ok.
+P08: E ele está bem, está bem claro aqui. Então eu consigo ver de forma bem fácil.
+Moderador: Tá, mas tudo bem. Então, agora você tem a segunda etapa. É, basicamente você está aí numa situação, né, é, supondo, né, que são 2:10 da tarde.
+Moderador: É, você, operadora fictícia, recebe informação de que uma bicicleta, ela pode precisar de atenção. E aí você precisa agora usar o sistema para investigar essa situação e, no final, me falar se você, é, é, como você iria agir ou qual ação que você iria tomar.
+Moderador: Você pode agora mexer e clicar onde você quiser, basicamente. E, e no final você também tem que me tentar me dizer o que que, qual é a hipótese que você consegue ter a partir dessa interface, é, do, do motivo da bicicleta estar com esse problema, nesse caso, comunicação degradada.
+Moderador: Se essa interface consegue te dizer. E no final, é, se a interface não te, não trouxer essa resposta para você, também não está errado.
+Moderador: Então é o que que você consegue absorver. Então agora você pode mexer.
+Moderador: Você está livre.
+P08: Legal. Foi, foi muita informação. É, deixa eu ver se eu entendi.
+P08: É, você quer que eu verifique se a interface, é, consegue me mostrar qual é o problema que está ocorrendo com aquela bicicleta. É isso?
+Moderador: Você, você precisa, é, investigar, né, a gente tem uma ocorrência de uma bicicleta com atenção, e você precisa usar o sistema para investigar essa situação. Em resumo, é isso. E no final, me falar o que você faria, quase como se fosse um resumo do que você achou.
+Moderador: E aí você está totalmente livre para poder mexer.
+P08: Tá. Bom, aqui eu entraria onde são os problemas, e especificamente na bicicleta que está dando problema, né. Hum, comunicação degradada, é, vamos ver.
+P08: Tá. Ela está falando que ela está com problema de comunicação, mas ela também está com a bateria baixa, né.
+P08: Hum, então talvez ela não esteja conseguindo, se bem que ela está só no, na trave, né. Ali não tem sistema de carregamento.
+P08: Hum, de composição, quatro hipóteses.
+P08: Ah, nossa, tem bastante informação.
+P08: Eu tinha todas essas informações antes? Acho que não.
+P08: Agora, não, eu acho que dá, que eu consigo, é, resolver sim, no sentido, eu consigo ver o que que está acontecendo. Tem até as hipóteses aqui do que, do que são, quais são as possíveis causas.
+P08: Nesse caso, eu acho que eu olharia para a bateria, né, que a bateria está muito baixa, então eu não estou conseguindo alimentar os, os, os componentes, e aí eu não estou conseguindo comunicação. É, aqui nesse caso eu abriria um chamado, né, para, para algum técnico ir lá, ou mudar ela de posição para, levar ela para onde tem o carregamento, ou verificar se é algum problema realmente técnico com os equipamentos de, de comunicação.
+P08: Acho que seria isso.
+Moderador: Você, então, você pode executar. Então você pode abrir um chamado se você quiser. É, enfim, é porque, como essa é quase um protótipo completo, então meio que aqui dá para você fazer tudo.
+P08: Já dá para fazer tudo. Entendi.
+Moderador: Você fala assim: "Ah, eu quero, eu quero abrir o chamado". Você pode abrir um chamado por essa interface.
+P08: Entendi.
+Moderador: É muito legal, muito legal. É, e assim, a partir daí, então, para você.
+P08: Já está considerando o hidrogênio aqui, né?
+Moderador: Sim, sim.
+P08: Já. Então, nesse caso, a bateria baixa, o hidrogênio já foi embora também, né, porque ele não está, não está sendo usado para carregar a bateria, nesse caso. Mas eu conseguiria ver esse nível de hidrogênio aqui?
+Moderador: Você diz o quê? Um histórico? O que que, o que você gostaria de procurar que você não, não está achando?
+P08: Por exemplo, aqui eu consigo ver os dados técnicos da bicicleta, né, tudo que ela tem. É, consigo ver que tem o tanque de hidrogênio, mas eu consigo ver qual é o nível do tanque de hidrogênio? Porque esse aqui em cima, bateria abaixo de 20%, é literalmente a bateria, não o nível de hidrogênio, né.
+Moderador: É.
+P08: Entendeu?
+Moderador: Sim.
+P08: Não sei se ficou claro.
+Moderador: Não, não, entendi, entendi. Porque, por exemplo, a bateria está bem específica, né. É.
+P08: Na verdade, está geral, né. Porque, pelo menos na bicicleta que a gente está, está, que eu estava trabalhando, a gente, a gente não tem nada disso, obviamente. Mas uma coisa que seria legal era medir o nível de hidrogênio que a gente ainda tinha no nosso tanque, entendeu?
+P08: Até para saber se a gente precisa carregar ou não a bicicleta. Então podia ser uma das coisas para se medir.
+P08: Aí isso não aparece aqui mesmo.
+Moderador: É, a grande informação que a gente tem seria a pressão dele. Então ele acaba e também não tem porcentagem. Aí também fica essa confusão, né.
+Moderador: Qual seria a, o qual, é, qual seria realmente o nível que tem, né, o qual, já que, tudo bem, você tem uma pressão, mas você não tem essa relação, né. É um ponto, na verdade.
+Moderador: Eu acho que, é.
+P08: Mas a pressão aqui que você fala, é a pressão de, de carregamento do tanque, não a pressão dentro do tanque, né?
+Moderador: É. É, seria o.
+P08: Então isso aqui seria só um parâmetro para você carregar o, o, o seu tanque de, de hidrogênio.
+Moderador: Não, no caso, essa seria, esse, esse valor, esse, esse valor ele varia. Seria o do cilindro de hidrogênio da bicicleta.
+P08: Sim, mas a, a pressão de carregamento.
+Moderador: Sim, eu acho.
+P08: Ah, tá. Então.
+Moderador: É, eu fico um pouco, também fico um pouco em aberto. Porque assim, existe suporte a dados técnicos. E aí quando eu voltei à interface, eu peguei as informações que estavam sendo providas ali pelo controlador.
+Moderador: Só que existem coisas que realmente ficam em abertas, porque depende muito mais da equipe de instrumentação do que de mim. Então eu, eu acho que tem algumas questões que eu sei responder.
+Moderador: Mas.
+P08: Entendi, entendi.
+Moderador: O que que eu acho que é bom crítica? Talvez essa.
+P08: Eu acho que vale uma conversa. Acho que vale uma conversa com o [P06], porque ele, ele está mais a par dessa parte. Mas o que, tipo assim, no meu entendimento, a gente tem uma pressão de carregamento, que é a pressão que você, é, que o tanque ali vai, vai aguentar.
+P08: Porque o quanto de hidrogênio tem ali também está associado a uma pressão, entendeu?
+Moderador: Entendi.
+P08: Aí, isso seria variável, que aí daria o nível de hidrogênio que tem no tanque. O que eu entendo, posso estar falando uma besteirona gigante, mas vale, vale uma conversa com o [P06].
+Moderador: Vale. E eu vou estar confiando também na sua palavra, porque eu com certeza sei menos que você dessa parte. Mas é um bom ponto.
+Moderador: Eu acho que, ainda assim, é, é um ponto que não trouxe clareza. Eu acho que isso é legal de pontuar, porque a, a interface precisa ser clara até nas informações que estão sendo mostradas.
+Moderador: Então, talvez, talvez mostrar ali perto da bateria, seria algo que essa informação, você acha que ela seria uma informação que estaria digna de estar ali acima, ali perto, próximo dessa informação da, da carga? Ou ficaria nos dados técnicos mesmo?
+P08: Não, eu acho que próximo da carga, sabe por quê? Bom, assim, o que eu entendo é que o hidrogênio, pelo menos na bicicleta que a gente estava trabalhando, ele é um a mais. Então a gente tem a bateria, e ela, a bicicleta, ela é majoritariamente elétrica.
+P08: O hidrogênio é para, ah, eu estou a 200, estou a 100 metros de onde eu tenho que entregar a bicicleta. Minha bateria está acabando.
+P08: O hidrogênio entra para dar aquela recarga a mais e a, a auxiliar na autonomia do teu veículo, né, mais um tanto. É, e aí se for a mesma ideia para cá, se você estiver com a bateria acabando e o teu nível de hidrogênio também estiver acabando, entendeu, já é um sinal de alerta para o operador que aquela bicicleta vai ficar pelo caminho, por exemplo.
+Moderador: Ah, legal. Nossa, eu não sabia disso. Isso é um ponto muito bom, muito bom.
+Moderador: Eu acredito que as bicicletas do Móvel UFI, é, vão funcionar de forma muito parecida também. Porque, assim, o hidrogênio entrou depois, então eu já estava no projeto antes do hidrogênio, e aí eu estive nele durante.
+Moderador: Só que acaba que por eu não atuar muito nessa parte da, da instrumentação em si, né, da bicicleta, é, muito mais do controlador que vai pegar as informações dos sensores, isso fica um pouco ali perdido, né, em relação a qual é a definição e até qual, quais são as regras de negócio mesmo. Mas, nossa, achei bem legal, muito legal.
+Moderador: Acho que é um, é um relato muito bom. E.
+P08: É, mas assim, se for difer, se for, eu não sei, na verdade, se são projetos diferentes. Eu acho que é o mesmo projeto.
+Moderador: É, é.
+P08: Se for, é isso que eu entendi que ele funciona. Mas se o hidrogênio ele for uma, for também uma fonte de, de alimentação, aí eu acho que é ainda mais crítico você medir o nível, entendeu? Porque, é, se você está usando, você tem que saber quanto que ainda tem e quanto você ainda consegue usar, andar com aquilo que você tem, sabe?
+Moderador: Entendi, entendi. Muito bom.
+P08: Até para você saber a autonomia da sua bicicleta. Bom, pelo que eu entendi, entendi.
+Moderador: Dessa tarefa, é, as, para mim, então, a informação que mais pesou ali na sua decisão seria a informação da bateria, correto?
+P08: É. Não tenho muitos dados técnicos para poder ver a parte de comunicação.
+Moderador: E você, e você acha que.
+P08: Mas aqui aparece outras coisas. Aparece, é, sinal, né, falha do equipamento, é, problema geral na rede. Aí eu não sei se nesses outros casos você conseguiria fazer um teste na rede, né, para verificar alguma coisa do tipo, sei lá, resetar.
+P08: Eu não sei, eu não entendo nada de comunicação.
+Moderador: Não, mas está ótimo. É.
+P08: Mas dá para ver aqui, aqui eu consigo verificar isso.
+Moderador: Mas você, e você acha que, assim, o dado que talvez tenha faltado para apoiar essa decisão seria realmente um detalhamento, talvez um destaque maior para essas informações do hidrogênio, né? Porque, querendo ou não, tem essa, essa relação. Tem lá ali só uma informação, mas não tem o, o todo.
+P08: Uhum. É, se ela fosse só elétrica, é a bateria, acabou. Não tem, não tem mais nada.
+P08: Mas como ela é bateria e hidrogênio, e o hidrogênio carrega a bateria, eu acho que esse, essas duas coisas tinham que estar juntas, assim.
+Moderador: Perfeito.
+P08: Fonte, hipótese da minha cabeça.
+Moderador: Não, mas eu acho que, é, eu acho que, que é muito válido isso. É um ponto muito bom, eu acho. É, bem, ok.
+Moderador: Agora, a gente vai para uma segunda parte da entrevista. Você já viu esse cenário, que é o cenário da bicicleta, né, é, que é o mesmo cenário da outra, da primeira entrevista, inclusive.
+Moderador: Então, na verdade, você está vendo a mesma coisa que você viu antes. E talvez a diferença seja bem grande, inclusive.
+P08: É.
+Moderador: Agora, a gente vai para um cenário onde você tem, é, um cenário completo. Então você vai ter várias bicicletas, várias estações. É, eu vou te mandar o link.
+P08: Ah, tá.
+Moderador: E você vai poder, você vai poder.
+P08: Só abrir aqui para ver o que que aparece, que eu não tinha visto. É, aqui de, a equipe de manutenção. Deixa eu ver se eu consigo acessar.
+P08: Tem a data de instalação, hoje tem as latitudes.
+P08: Ah, tá, você consegue colocar o que que é. Não, é, calma, aparecem coisas aqui.
+P08: Problema geral na rede. Pacote telemétrico.
+P08: Ódio de configuração. Abre de novo.
+P08: Pacote monitoramento.
+P08: Pô, legal. Gostei.
+P08: Eu achei que ficou muito, eu, ficou muito bom. Ficou muito completo.
+Moderador: É, e olha que você nem viu as outras telas. Eu vou te mandar o link. Porque essa parte B, ela, assim, ela tem várias bicicletas, né?
+Moderador: Aí você pode dar uma olhada nos problemas de cada uma. Mas ali você quase que pode falar por cima o que você está observando.
+Moderador: Você não precisa muito fazer quase essa análise para cada uma, porque tem muitas bicicletas. Mas aí você vai poder também ir mexendo no resto e falando.
+Moderador: Então já é mais algo um pouquinho mais aberto.
+P08: Tá.
+Moderador: Nessa parte B, acho que se você quiser uma tarefa objetiva, ah, você poderia, você poderia só me falar o que você daria atenção primeiro nessa tela, no todo, assim. Porque é uma tela que está cheia de problemas na bicicleta, na estação de recarga. Então, assim, você pode, é, da sua visão, o que que te chamou atenção.
+P08: É.
+Moderador: Meu Deus, muita coisa.
+P08: Eu acho que eu ia olhar primeiro as estações.
+Moderador: Ih.
+P08: Porque lá é onde eu tenho que carregar as bicicletas, né? Então acho que o meu ponto de recarga tem que estar funcionando bem. Mas esse aqui está normal.
+P08: Você falou que estava normal.
+P08: Não adianta algum problema. Estamos com vagas 15 de 15.
+P08: Tá. O problema são as bicicletas.
+P08: As estações estão ok.
+P08: Ah, aqui você falou que queda de pressão do hidrogênio. Ah, então ele está medindo isso ou não?
+Moderador: É, então.
+P08: Ah, não, eles.
+Moderador: Aí você tem só essa informação reduzida, entendeu?
+P08: Entendi. Ah, então, isso daqui então está vendo o nível dele, sim.
+Moderador: Ah, que bom. Então alguma coisa que vinha daquele controlador.
+P08: Imaginei.
+P08: Está certo, está certo. É, que a pressão ela está diminuindo.
+P08: Não é a pressão de carregamento dele. Nesse caso, é, o carregamento vai ser feito nas estações mesmo?
+Moderador: Sim, pelo menos nesse, nesse exemplo.
+P08: Então, deixa eu abrir aqui. A estação eu consigo ver. Está em 72%.
+P08: Ah, aqui. É, realmente está medindo.
+Moderador: É, existem algumas, alguns levantamentos aí se, em relação à regra de negócio, se faz sentido ou não. Acho que para esse exemplo você pode supor que sim, apesar de ser realmente, né, um, fica assim, mas quem que vai recarregar isso? Vai ser a própria pessoa?
+Moderador: Acho que não. Mas, é, fica esse ponto, né?
+Moderador: Mas a princípio pode considerar que hipoteticamente vai ter alguém que vai cuidar dessa parte. Mas existe um tanque de hidrogênio na sub, na estação.
+Moderador: Só a subestação, meu Deus.
+P08: Dá para ser igual aquele negócio de troca de Coca-Cola, que a pessoa tira a garrafinha, deixa lá, pega a garrafinha.
+Moderador: Pega a outra. Só que com tanques inflamáveis e de alta energia.
+P08: Então, mas do jeito que eu, que as bicicletas que a gente viu nos exemplos, ele é tipo um plug and play, sabe? Você encaixa, ele trava.
+Moderador: Aham.
+P08: Você encaixa, ele trava, e depois você aperta e ele solta. É bem, é bem mais tranquilo do que a gente imagina.
+Moderador: Então, é, era isso que eu estava em dúvida. Porque chegaram a falar isso comigo, tipo, ah, mas e aí? Mas vai, a pessoa vai poder mexer?
+Moderador: Vai recarregar? Eu falei, eu não sei.
+Moderador: E aí eu falei, aí falaram, mas é perigoso. Eu falei, é, nossa, alguém vai ter que ver isso daí.
+Moderador: É, realmente. Mas agora.
+P08: Depois que você me lembrar, eu te mando as bicicletas que a gente fez levantamento de base, e aí ele mostra a garrafinha. É literalmente, é, tem um negócio assim, você aperta, aí ela entra e sai, sabe? Aí ela pula para fora e você tira.
+P08: Aí quando você quer encaixar, você coloca e aperta, e ela trava. É literalmente isso.
+Moderador: Você tem foto disso? Pelo menos uma, uma foto?
+P08: Hum, então, eu tenho, eu tenho as bicicletas que a gente pesquisou. E aí eu posso te mandar os links para você dar uma olhada.
+Moderador: Pode me mandar, porque eu acho que isso seria até legal de colocar.
+P08: Porque essas bicicletas que a gente fez a pesquisa de forma geral, as garrafinhas são de 390 ml. É um negocinho bem pequeno, sabe?
+Moderador: Legal. Bem, é, então, assim, a sua primeira decisão foi tentar olhar as estações. Pelo que eu vi, você não conseguiu ver, né?
+Moderador: Eu cheguei a informar que tinha, talvez estivesse com problema, mas não deu visualmente para você perceber isso, né? Não, não ficou claro.
+P08: É, é porque na verdade não parece, elas não parecem estar com problema. Porque, no caso, apareceria aqui em atenção, e aqui, entrando nelas, elas estão gerando normalmente. Não vi, ah, aqui não.
+P08: Ah, então deveria estar aparecendo aqui, não?
+Moderador: Sim, sim. É, realmente, né? Não, não teve um destaque visual nos alertas.
+Moderador: Então, para você, parece que estava tudo bem, né?
+P08: É, sim.
+P08: Sim, essa aqui está ok. É porque a primeira que eu abri estava ok.
+P08: Então, as outras não, não cheguei a abrir. Mas realmente, essa daqui está com problema.
+Moderador: Sim.
+P08: Que é a do Gravel Attack. Eu acho que ter um destaque igual tem aqui das bicicletas com ocorrência seria bom. Uhum.
+Moderador: Você pode mexer também, além disso, em todas as outras telas. Assim, você pode estar livre. Porque, na verdade, esse é quase um protótipo completo.
+Moderador: Na outra era bem limitado, né? Mas aqui tem, tipo, muitas outras telas que talvez você não tenha nem chegado à beira de ver, por exemplo.
+P08: É, aqui eu consigo abrir também. Outras telas que você fala aqui?
+Moderador: Isso.
+P08: Ah, que legal. Dá para ver o que as pessoas estão falando.
+Moderador: Sim.
+P08: Tipo um chamado do usuário, né?
+Moderador: Isso, isso.
+P08: Pô, legal. Eu acho que a gente conversou sobre isso.
+Moderador: Foi.
+P08: Sobre a pessoa poder explicar o que que estava acontecendo e, e a gente conseguir dar um suporte, né? E aqui a gente consegue conversar com a pessoa? Mensagens ao usuário.
+Moderador: É, você até consegue mandar uma mensagem. Não é uma conversa, você não estabelece um canal bidirecional com o usuário, de quase como se fosse um chat. E aí fica, né, em aberto, né, algumas questões até mesmo de privacidade.
+Moderador: Um operador poderia conversar o tempo todo com o usuário. Aí tem as suas vantagens, né, e é onde realmente ajuda, principalmente numa situação de risco, né?
+Moderador: E aí também tem a parte mesmo de, é, faz sentido, né, alguém ter esse acesso, todo esse poder de acesso de enviar, é, é, comandos ou mensagens, né, ficou em aberto. Mas aí acabou que ele, acabou não ficando muito no escopo, porque o escopo ficou muito focado nessa parte da operação em si, né?
+Moderador: E, enfim. Mas é um ponto muito, muito válido.
+P08: Acho que talvez se você entrar nisso futuramente, é, ter uma, uma filtragem com IA, né? Tipo, aquelas mensagens automáticas de robô e só ir para o, para o operador se realmente não conseguir resolver, sabe? Aí seria num ponto mais crítico.
+Moderador: Sim.
+P08: Ah, e eles portam, que legal. Aí aqui eu consigo o quê? Dos últimos, por, por tempo eu consigo exportar?
+Moderador: Sim, sim. Ao que você selecionar, né? Tem bastante informação.
+Moderador: E também ele retorna do todo, então dá para ter um histórico aí que vai crescendo indiretamente.
+P08: É bom, porque com esses dados a gente consegue fazer manutenção preventiva, né?
+Moderador: É mesmo. Quem sabe até treinar um modelo de, de IA para poder fazer, é, uma identificação preditiva mesmo, preventiva. Eu falei preditiva, preditiva também, né?
+Moderador: Para prever uma coisa.
+P08: É.
+Moderador: Mas preventiva fazendo predições.
+P08: Cara, eu achei muito legal. Aqui, dá para ver os registros, regras de alerta. Ah, as classificações, né?
+P08: Pô, ficou muito bom, cara. Parabéns.
+P08: Ficou muito bom. Ah, aqui você consegue configurar o jeito que você quer ver a interface.
+Moderador: Sim.
+P08: Pô, muito bom.
+P08: Ficou muito legal.
+Moderador: E.
+P08: Cara, é, está super diferente.
+Moderador: Muito.
+P08: Mas tem.
+Moderador: Bem, no geral.
+P08: Aqui, na, aqui, nesse geral também, né? Não aparece se está com algum problema nas estações, né? Tipo.
+Moderador: É, realmente, aqui só aparece ocupação.
+P08: É.
+Moderador: Não tem indicativo, né?
+P08: Aham. Entendi. Podia ser, sei lá, quando ela chega a 50% dela, 40% dela, igual o nível de, de recarga da bateria.
+P08: Com a bateria está vendo estando em estado crítico. Acho que é a mesma coisa.
+Moderador: Sim.
+P08: Ficou muito bom. Parabéns.
+Moderador: Aí, agora você pode começar mexendo. Então, eu vou basicamente, é, fazer algumas perguntas, assim. Porque, na verdade, é, eu queria entender se, se você acha, você achou que as coisas estavam mais conectadas, assim.
+Moderador: É, tem algo que facilitou ou dificultou ali você usar, né, durante esse seu pequeno, pequena simulação aí de, de interação? Ou algum momento que você ficou em dúvida em relação ao que você tinha, o que você tinha que fazer talvez seja muito mais a culpa da minha falta de, de orientação, né?
+Moderador: Porque tem que ser subjetivo. Mas, assim, o que, é, em dúvida em relação ao, ao, na, na hora de você dar a informação que você gostaria de achar, né?
+Moderador: Isso se você achou essa informação no geral, se você achou que, que existe aí, existe uma dificuldade e o que dificultou.
+P08: Não, achei que não. Achei que estava tudo bem, fácil assim de encontrar. Eu fiquei com, eu cliquei aqui agora no, no negócio.
+P08: O que que é esse negócio aqui de reconhecido? É tipo, eu peguei esse problema para mim e aí eu vou trabalhando ele?
+P08: Ah.
+Moderador: Isso.
+P08: Pô, muito maneiro.
+Moderador: A ideia é porque aqui ainda não vai ter mais de um operador, né? Então, é, você já tem, apesar da gente não estar trabalhando muito isso, né? É, essa ideia de que você, alguém reconheceu esse problema, viu e começou a, a investigar.
+Moderador: Então, começa já a ter essa, esse início, né, de, de uma interface com múltiplos, múltiplos usuários utilizando.
+P08: Entendi. Bom, muito legal.
+Moderador: E, e você acha que então as informações elas parecem conectadas o suficiente, né? Que, assim, é, te ajuda a, a, a investigar e a tomar uma decisão ou não? Ou você sente que está um pouco espalhado?
+P08: Não, eu acho que está, eu acho que ele está bem objetivo, assim, no sentido de o que eu posso, o que eu estou vendo, quais ações eu posso tomar e quais, quais são os problemas, né? Então, acho que está bem, assim, uma coisa vai, como se fosse uma cadeia, sabe? E isso ajuda a resolver o problema, até de forma mais rápida, né?
+Moderador: Sim.
+P08: Mais objetivo. Então, eu, eu achei que está muito bom.
+Moderador: Que bom, que bom. É, eu lembro que na, na nossa conversa, né, você, você até citou e a gente realmente conversou sobre, é, a ideia de ter uma sessão de problemas informados pelos usuários. E eu queria perguntar, né, o que você achou agora que tem?
+Moderador: Se você acha que foi uma aplicação que, é, não só incrementou, mas que parece estar no lugar correto? Ou você acha que deveria ter algum outro tipo de destaque?
+Moderador: É, o que você pensou sobre?
+P08: Não, eu acho que da forma que foi separada ficou bom. É, está separando aqui por, por tópicos, né? Então, aqui eu consigo ver, é, os, os meus, é, os meus ativos, né, como estão ali.
+P08: Depois, os problemas que são relacionados a, a cada um deles. E aqui mais de forma mais geral, né, a gestão e tudo mais.
+P08: E, cara, isso aqui é muito bom, porque você consegue até, por exemplo, você sabe quanto que você vai gastar com problemas de manutenção sobre um equipamento, considerando, né, a média ali de problemas que ele está dando. Então, eu acho que isso aqui foi, ficou muito legal.
+Moderador: Ah, muito maneiro. Muito legal. Também não tinha dito isso.
+Moderador: E por último, é, se você pudesse priorizar até três mudanças, né, nessa interface, é, quais seriam e por quê?
+P08: Cara, do que a gente conversou, eu acho que só a parte da estação mesmo, ela ficar mais clara aqui, que a estação está com problema, porque quando a gente entra, né, não, não é, não dá para ver rápido. Ah, a não ser, né, que o operador entre. Mas, de resto, aquela parte da comunicação, né, que não estava aparecendo aqui.
+P08: Acho que foi só isso que a gente viu que realmente eu acho que não estava batendo.
+Moderador: Está ótimo. É, bem, agora, para terminar, já acabou a parte mesmo de interface. Então, você pode parar de compartilhar a tela se você quiser.
+Moderador: É, a gente tem uma última etapa, que é um, um questionário rápido, que são tipo dez perguntas que você marca de uma, uma bolinha de um a cinco. Então, dá para fazer muito rápido, porque às vezes as pessoas falam para questionário, falam: "Meu Deus do céu".
+Moderador: Não, mas é tipo, as pessoas estão completando em média em um minuto e meio. Então, você não, não vai demorar um super tempo.
+Moderador: E assim, é super importante. Aí você pode responder, mas tem que parar de compartilhar a tela, porque eu não, não posso saber o que você respondeu.
+P08: Ah, não é anônimo?
+Moderador: É, anônimo mais ou menos, porque você precisa colocar seu pseudônimo, porque quando eu escrevo relato, eu preciso relacionar de antes e depois. Mas eu não vou dar seu e-mail, meio que assim, daqui a uns cinco anos eu vou olhar para aquilo ali e vou falar: "Gente, eu não sei quem são esses números, mas foi alguém". É, aí ele só vai pedir uma informação, que é o código, aí você vai colocar P08, que é o seu pseudônimo, é, nessa, nessa pesquisa.
+Moderador: E aí você não pode falar nada. Então, você pode até pontuar alguma coisa se você estiver respondendo, mas você não pode falar o que você está respondendo.
+Moderador: Está bom?
+P08: Está bom. Muito bem.
+P08: Pronto.
+Moderador: Legal. É, bem, então, é isso. Você tem, tem alguma coisa que você queria falar e eu acabei não perguntando e aí você não conseguiu pontuar?
+P08: Não, acho que não.
+Moderador: Então, está ótimo. É, muito obrigado por participar. Vai me ajudar muito, me salvou, porque eu precisava de ter, tipo, quase as mesmas, a mesma quantidade de pessoas.
+Moderador: Então, faltava, tipo assim, você. Então, eu fiquei muito feliz que você conseguiu participar, senão eu ia ficar com uma amostra pequena, né, pós-uso.
+Moderador: E aí depois iriam passar meu trabalho. Mas não, eu estou, estou brincando, né?
+Moderador: Assim, me ajudou muito você ter participado, mas não tem problema nenhum com atraso. O importante é que você está aqui agora, então o meu trabalho vai ficar bem legal.
+Moderador: E realmente, é, o, assim, a interface desde o início das entrevistas, né, da primeira sessão, meio que eu fui levantando todos os requisitos. Então, tipo, até os desenhos dos botões, do switch, eles todos foram feitos à mão no Figma antes e depois foram passados para ele.
+Moderador: Então, na verdade, quase tudo que você está vendo é quase um grande desenho, assim, vetorial. É, então, uma coisa completa.
+P08: Uma coisa que deu muito trabalho.
+Moderador: Deu muito trabalho, mas foi por isso que, assim, é, teve, né, essa, essa complexidade toda. É, e, e realmente, né, acredito que, assim, as pessoas têm falado que a mudança foi bem, bem brusca, né, no, no visual. Tem muita coisa de acessibilidade que tem, então, se você ver, assim, dá para você usar leitor de tela todo e aí não vai ser aquele leitor de tela que vai ler, tipo assim, cada letra, tipo, ou qualquer coisa.
+Moderador: Dá para você usar a interface toda pelo teclado. Todos os gráficos têm modo de você visualizar em tabela também, que é um requisito de acessibilidade.
+Moderador: Tem modo de alto contraste, tem modo escuro, tem muita coisa também que você não viu, mas está ali. Tem som, não sei se você viu, mas tem som na interface.
+Moderador: Quando você mexe no botão, recebe uma notificação, você manda um alerta a faz som. Então, tem muitas coisas aí, várias camadas aí por baixo de uso.
+P08: Nossa, muito legal.
+Moderador: Talvez possa ser do seu interesse, mas se você, por um acaso, no futuro, você quiser mexer nessa interface ou mostrar para alguém, ainda mais por você ter relação com o, o projeto, é só você usar esse link, que aí não tem o, o parâmetro no final da URL, que é aquele parâmetro meio que é o parâmetro que eu uso para guiar as entrevistas. Aí esse daqui ele é sem nenhum tipo de, não faz nenhum tipo de coleta de telemetria, então você pode usar e, enfim, eu coloquei
+Moderador: porque algumas pessoas falaram se tinha como acessar separado depois. Aí eu trouxe para você. É.
+P08: Pode me mandar por e-mail? Desculpa, desculpa ser abusada. Porque no e-mail fica salvo.
+Moderador: Não, não, com certeza, né? Porque também salvar agora é, é complicado. Mas eu vou mandar sim, vou mandar.
+Moderador: E eu vou mandar, não, vou deixar aqui o e-mail criado, é para eu mandar sem assunto. Aí depois realmente o objetivo de achar não acontece.
+P08: É.
+Moderador: Mas, é, é isso. Aí acabou. Muito obrigado por ter passado um pouco do tempo, é, em relação ao tamanho da entrevista, mas espero que não tenha sido um problema para você.
+P08: Não, está tudo bem. Desculpa mais uma vez. E me chama para, me chama para eu te assistir a sua apresentação.
+P08: Ou você é daquelas pessoas que não quer que ninguém veja sua apresentação.
+Moderador: Então, eu fico com medo, porque eu, eu estou com medo de tomar chá bisco. Está muito legal a pesquisa, tem tipo umas 130 páginas só de análise de tudo que as pessoas estão falando. Então, é, acho que para quem está fazendo pesquisa em interface ou qualquer coisa, acho que é bem, é, eu, eu vejo como algo que se eu estivesse fazendo essa interface, se eu estivesse, ou qualquer outra interface, se eu estivesse lendo um relato de alguém que montou uma interface de projeto, interface de operação, é,
+Moderador: eu iria conseguir absorver algum ponto. Claro que nessa interface específico seria muito bom, né, porque o relato são sobre essa interface, mas, é, para outras também. Enfim, tem vários métodos também de interface humano-computador.
+Moderador: Então, existe uma base teórica muito grande na forma que a entrevista foi feita, na forma que eu capturei informações de telemetria. Então, é, bem legal.
+Moderador: Eu posso mandar o link, vai ser híbrido. Então, vai ser lá no Instituto de Computação e também vai ser online.
+Moderador: Então, vai ser divertido.
+P08: Você faz qual curso mesmo?
+Moderador: Eu faço Ciência da Computação. É, me formo agora.
+P08: Ai, uma, uma leveza, né, quando se forma.
+Moderador: É, eu, eu vou para o mestrado, mas eu estou, estou animado, estou animado. E você faz o quê?
+P08: Eu faço elétrica.
+Moderador: Aí, na graduação ou está no mestrado também?
+P08: Não, estou na graduação. Não aguento mais. Vejo a hora de me formar.
+P08: Mas eu vou começar meu TCC agora, assim que acabar esse período.
+Moderador: A partir do próximo. Ai, nossa. É, parece ser puxado também, né?
+Moderador: Eu acho que elétrica com certeza é mais complicado que computação, então.
+P08: Ah, eu acho que é relativo, porque eu não entendo nada do que você faz e você não entende nada do que eu faço. É assim.
+Moderador: É assim, eu acho que é assim. Eu acho que é muito bonito também, mas é, puxado. Mas assim, a interface, acho que foi um, foi um trabalhão, mas eu gostei também de como.
+Moderador: Eu fiquei viciado fazer entrevista depois, né? Porque realmente as pessoas trazem pontos que você não pensa.
+Moderador: E a gente pensa que a gente pensa em tudo, né? É, mas realmente não.
+Moderador: E muito bom. Mas é isso.
+P08: Espero que eu consegui te ajudar em alguma coisa.
+Moderador: Ajudou, não, com certeza. Muito bom. Eu lembro que na primeira entrevista você falou que não era muito uma pessoa, talvez, técnica, assim, é, para uso, né?
+Moderador: É, mas acho que você falou isso. Mas eu acho que.
+P08: Falei, falei.
+Moderador: Mas não, acho que na verdade você realmente tem ali algo muito próximo do operador desse sistema. Então, é, até os pontos que você trouxe da, da primeira, da primeira entrevista foram muito considerados. Então, eu acho que isso é, é legal, é interessante.
+Moderador: Então, realmente eu acho que ajudou bastante, ajudou bastante.
+P08: Que bom.
+Moderador: Mas é isso, tá? Muito obrigado. É, boa noite aí para você, por fazer.
+Moderador: É.
+P08: Boa noite. Bom descanso aí para você, tá? Tchau.
+Moderador: Tá bom. Muito obrigado. Tchau, tchau.
+Moderador: Até depois.
+P08: Até.

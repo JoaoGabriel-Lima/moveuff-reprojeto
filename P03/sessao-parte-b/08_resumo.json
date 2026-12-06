@@ -1,0 +1,64 @@
+{
+  "exported_at": "2026-11-24T21:01:01.223Z",
+  "source": "Supabase (leitura somente)",
+  "participant_code": "P03",
+  "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+  "session_status": "ended",
+  "started_at": "2026-11-24T19:18:27.495+00:00",
+  "ended_at": "2026-11-24T19:34:49.278+00:00",
+  "scenario_version": "fleet-demo",
+  "app_build": "round-two-eval",
+  "totals": {
+    "task_runs": 1,
+    "interaction_events": 113,
+    "pointer_chunks": 86,
+    "pointer_samples": 1612,
+    "participant_presence_records": 1,
+    "researcher_annotations": 3
+  },
+  "events_by_kind": {
+    "action_attempted": 1,
+    "bike_opened": 1,
+    "log_event_opened": 1,
+    "map_marker_selected": 3,
+    "map_pan_completed": 4,
+    "map_zoom_changed": 19,
+    "route_left": 19,
+    "route_viewed": 20,
+    "semantic_click": 18,
+    "unclassified_click": 24,
+    "visibility_changed": 1,
+    "window_focus_changed": 2
+  },
+  "events_by_route": {
+    "/bicicleta/PWX2390": 5,
+    "/entrar": 7,
+    "/mensagens": 12,
+    "/operacao": 57,
+    "/preferencias": 11,
+    "/registro": 4,
+    "/regras": 13,
+    "/relatos": 4
+  },
+  "events_by_task": {
+    "sem_tarefa": 13,
+    "T3": 100
+  },
+  "pointer_samples_by_task": {
+    "sem_tarefa": 160,
+    "T3": 1452
+  },
+  "task_runs": [
+    {
+      "id": "04f2547d-380b-4771-8450-c60af11d465a",
+      "task_id": "T3",
+      "attempt": 1,
+      "status": "completed",
+      "started_at": "2026-11-24T19:20:42.908+00:00",
+      "paused_at": null,
+      "accumulated_pause_ms": 0,
+      "ended_at": "2026-11-24T19:34:09.133+00:00",
+      "cancel_reason": null
+    }
+  ]
+}

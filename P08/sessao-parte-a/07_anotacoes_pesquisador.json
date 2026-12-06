@@ -1,0 +1,18 @@
+[
+  {
+    "id": "44256e46-cd27-4351-8cc7-c249eeb95370",
+    "session_id": "9a1669ce-bd53-4a66-805a-07893d32a321",
+    "task_run_id": "b825b765-e5ae-4548-89f4-cf738575c00b",
+    "kind": "observer_note",
+    "note": "Causas possívieis é expansível mas ela não expandiu a info de cada hipótese",
+    "created_at": "2026-11-25T23:03:49.180319+00:00"
+  },
+  {
+    "id": "017be8ae-57d3-40bf-a2b1-22947b08d2dd",
+    "session_id": "9a1669ce-bd53-4a66-805a-07893d32a321",
+    "task_run_id": "b825b765-e5ae-4548-89f4-cf738575c00b",
+    "kind": "observer_note",
+    "note": "Deixou o mouse por cima de cada hipótese mas não abriu, não percebeu que podia abrir",
+    "created_at": "2026-11-25T23:11:59.790833+00:00"
+  }
+]

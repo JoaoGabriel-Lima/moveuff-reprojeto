@@ -1,0 +1,1875 @@
+[
+  {
+    "id": "8615c8e7-c069-4563-a261-88f2ac5dcaf5",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 1,
+    "schema_version": 1,
+    "kind": "visibility_changed",
+    "client_monotonic_ms": 393.5,
+    "client_wall_time": "2026-11-24T19:19:48.895+00:00",
+    "server_received_at": "2026-11-24T19:19:50.758183+00:00",
+    "route": "/entrar",
+    "target_id": null,
+    "payload": {
+      "visibility": "visible"
+    }
+  },
+  {
+    "id": "d21d2e8f-48f2-4b75-ab70-17128eeacf40",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 2,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 393.699999999953,
+    "client_wall_time": "2026-11-24T19:19:48.896+00:00",
+    "server_received_at": "2026-11-24T19:19:51.071008+00:00",
+    "route": "/entrar",
+    "target_id": null,
+    "payload": {}
+  },
+  {
+    "id": "d8c05b75-980e-416f-9614-fa3d305c797e",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 3,
+    "schema_version": 1,
+    "kind": "window_focus_changed",
+    "client_monotonic_ms": 3725.40000000014,
+    "client_wall_time": "2026-11-24T19:19:52.227+00:00",
+    "server_received_at": "2026-11-24T19:19:53.86661+00:00",
+    "route": "/entrar",
+    "target_id": null,
+    "payload": {
+      "focused": false
+    }
+  },
+  {
+    "id": "774761cc-c6bc-4349-b0c3-e481ab583270",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 4,
+    "schema_version": 1,
+    "kind": "window_focus_changed",
+    "client_monotonic_ms": 10749.4000000001,
+    "client_wall_time": "2026-11-24T19:19:59.251+00:00",
+    "server_received_at": "2026-11-24T19:20:00.871704+00:00",
+    "route": "/entrar",
+    "target_id": null,
+    "payload": {
+      "focused": true
+    }
+  },
+  {
+    "id": "e1d2df90-baea-4ade-a720-c611dc3427a3",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 5,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 11466.2,
+    "client_wall_time": "2026-11-24T19:19:59.968+00:00",
+    "server_received_at": "2026-11-24T19:20:01.868022+00:00",
+    "route": "/entrar",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "5ce3ad6b-f730-4ce9-8d34-e9265055b534",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 6,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 13485.7,
+    "client_wall_time": "2026-11-24T19:20:01.987+00:00",
+    "server_received_at": "2026-11-24T19:20:02.979052+00:00",
+    "route": "/entrar",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "ab613db2-b1b3-4258-a3b1-14877f890670",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 7,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 13554.5,
+    "client_wall_time": "2026-11-24T19:20:02.056+00:00",
+    "server_received_at": "2026-11-24T19:20:03.268118+00:00",
+    "route": "/entrar",
+    "target_id": null,
+    "payload": {
+      "route": "/entrar"
+    }
+  },
+  {
+    "id": "ffcf8112-2ce2-4db1-8019-38316f9f10ed",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 8,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 13555.2,
+    "client_wall_time": "2026-11-24T19:20:02.057+00:00",
+    "server_received_at": "2026-11-24T19:20:03.598914+00:00",
+    "route": "/operacao",
+    "target_id": "route-operation",
+    "payload": {}
+  },
+  {
+    "id": "66c1d60a-b322-42f3-9404-2634630f91f3",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 9,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 13676.3,
+    "client_wall_time": "2026-11-24T19:20:02.178+00:00",
+    "server_received_at": "2026-11-24T19:20:05.785348+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 14
+    }
+  },
+  {
+    "id": "00d1ceb1-a59c-419e-9630-2da5d71406cf",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 10,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 24559.9000000001,
+    "client_wall_time": "2026-11-24T19:20:13.061+00:00",
+    "server_received_at": "2026-11-24T19:20:14.839379+00:00",
+    "route": "/operacao",
+    "target_id": "panel-bike-WRT1J76",
+    "payload": {
+      "source": "panel"
+    }
+  },
+  {
+    "id": "2b64c723-85b8-4444-9f4d-d7cf67d3f618",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 13,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 24571.7,
+    "client_wall_time": "2026-11-24T19:20:13.073+00:00",
+    "server_received_at": "2026-11-24T19:20:15.175772+00:00",
+    "route": "/operacao",
+    "target_id": "detail-communication",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "c9539c2e-6ead-4887-b9c2-c8584fe698cb",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 12,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 24571.6000000001,
+    "client_wall_time": "2026-11-24T19:20:13.073+00:00",
+    "server_received_at": "2026-11-24T19:20:15.480715+00:00",
+    "route": "/operacao",
+    "target_id": "detail-battery",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "9c5552ce-d75a-4b8a-b5e8-7ba98a84767a",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": null,
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 14,
+    "schema_version": 1,
+    "kind": "map_marker_selected",
+    "client_monotonic_ms": 29460.6000000001,
+    "client_wall_time": "2026-11-24T19:20:17.962+00:00",
+    "server_received_at": "2026-11-24T19:20:20.81527+00:00",
+    "route": "/operacao",
+    "target_id": "map-marker-WRT1J76",
+    "payload": {
+      "source": "map"
+    }
+  },
+  {
+    "id": "832df12d-626c-4eaf-bf90-4e3f79d3831b",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 16,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 60364.5,
+    "client_wall_time": "2026-11-24T19:20:48.865+00:00",
+    "server_received_at": "2026-11-24T19:20:51.042002+00:00",
+    "route": "/mensagens",
+    "target_id": "route-messages",
+    "payload": {}
+  },
+  {
+    "id": "9b745f87-b010-4081-8918-f2d0e43a4485",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 15,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 60363.9000000001,
+    "client_wall_time": "2026-11-24T19:20:48.864+00:00",
+    "server_received_at": "2026-11-24T19:20:51.343192+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "route": "/operacao"
+    }
+  },
+  {
+    "id": "831dd6e5-9ba3-431c-9d7f-e36bc0d1ee2f",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 17,
+    "schema_version": 1,
+    "kind": "action_attempted",
+    "client_monotonic_ms": 114066.3,
+    "client_wall_time": "2026-11-24T19:21:42.566+00:00",
+    "server_received_at": "2026-11-24T19:21:43.924073+00:00",
+    "route": "/mensagens",
+    "target_id": "user-message-send",
+    "payload": {
+      "action": "user_message"
+    }
+  },
+  {
+    "id": "09cec18a-eaf0-4ec5-918d-bd0481fc98d2",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 24,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 124588.5,
+    "client_wall_time": "2026-11-24T19:21:53.088+00:00",
+    "server_received_at": "2026-11-24T19:21:54.052707+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 14
+    }
+  },
+  {
+    "id": "612d6dbe-b636-4482-ba12-ba5c58cf70cf",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 23,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 124572.9,
+    "client_wall_time": "2026-11-24T19:21:53.072+00:00",
+    "server_received_at": "2026-11-24T19:21:54.366905+00:00",
+    "route": "/operacao",
+    "target_id": "route-operation",
+    "payload": {}
+  },
+  {
+    "id": "86068b03-37ae-4912-b123-029eef7f7795",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 19,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 124572.1,
+    "client_wall_time": "2026-11-24T19:21:53.071+00:00",
+    "server_received_at": "2026-11-24T19:21:54.669898+00:00",
+    "route": "/mensagens",
+    "target_id": null,
+    "payload": {
+      "route": "/mensagens"
+    }
+  },
+  {
+    "id": "96a82815-803f-46cf-b967-f1a26d46fc0c",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 18,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 124547.6,
+    "client_wall_time": "2026-11-24T19:21:53.047+00:00",
+    "server_received_at": "2026-11-24T19:21:55.006265+00:00",
+    "route": "/mensagens",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "9d50cfe1-38ee-453b-883a-b359f86055ec",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 21,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 124572.4,
+    "client_wall_time": "2026-11-24T19:21:53.071+00:00",
+    "server_received_at": "2026-11-24T19:21:55.388308+00:00",
+    "route": "/operacao",
+    "target_id": "detail-battery",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "e9c2f8b3-a13d-430c-8d64-13a5bbb85049",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 22,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 124572.4,
+    "client_wall_time": "2026-11-24T19:21:53.071+00:00",
+    "server_received_at": "2026-11-24T19:21:55.688111+00:00",
+    "route": "/operacao",
+    "target_id": "detail-communication",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "033b7b0d-552e-4268-95aa-bfdfc6aec25b",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 25,
+    "schema_version": 1,
+    "kind": "map_marker_selected",
+    "client_monotonic_ms": 126577.7,
+    "client_wall_time": "2026-11-24T19:21:55.077+00:00",
+    "server_received_at": "2026-11-24T19:21:57.806148+00:00",
+    "route": "/operacao",
+    "target_id": "map-marker-PWX2390",
+    "payload": {
+      "source": "map"
+    }
+  },
+  {
+    "id": "71dea5d8-f567-4d32-a87b-dafae5b7913c",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 26,
+    "schema_version": 1,
+    "kind": "map_marker_selected",
+    "client_monotonic_ms": 128412.1,
+    "client_wall_time": "2026-11-24T19:21:56.911+00:00",
+    "server_received_at": "2026-11-24T19:21:58.77087+00:00",
+    "route": "/operacao",
+    "target_id": "map-marker-PWX2390",
+    "payload": {
+      "source": "map"
+    }
+  },
+  {
+    "id": "165d1b82-0b55-4ab3-88d6-b1a2c2a5f6b5",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 27,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 132525.6,
+    "client_wall_time": "2026-11-24T19:22:01.025+00:00",
+    "server_received_at": "2026-11-24T19:22:02.784858+00:00",
+    "route": "/operacao",
+    "target_id": "panel-bike-PWX2390",
+    "payload": {
+      "source": "panel"
+    }
+  },
+  {
+    "id": "83105ee6-677a-426a-9105-2f8a66c90c71",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 29,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 132531.8,
+    "client_wall_time": "2026-11-24T19:22:01.031+00:00",
+    "server_received_at": "2026-11-24T19:22:03.12376+00:00",
+    "route": "/operacao",
+    "target_id": "detail-battery",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "c6e7bb90-f316-4491-bf23-deb75b8dd3d2",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 30,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 132531.8,
+    "client_wall_time": "2026-11-24T19:22:01.031+00:00",
+    "server_received_at": "2026-11-24T19:22:03.46876+00:00",
+    "route": "/operacao",
+    "target_id": "detail-communication",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "ff81443b-106d-40a7-9a1a-320bfd79db4d",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 31,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 142234.1,
+    "client_wall_time": "2026-11-24T19:22:10.733+00:00",
+    "server_received_at": "2026-11-24T19:22:11.962891+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 15
+    }
+  },
+  {
+    "id": "34c58e7f-b85d-4b20-a9b0-af725ac407f6",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 32,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 142959,
+    "client_wall_time": "2026-11-24T19:22:11.458+00:00",
+    "server_received_at": "2026-11-24T19:22:12.853304+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 16
+    }
+  },
+  {
+    "id": "6ab94780-ca7a-4307-a010-1b78d03c3ed5",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 33,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 144504.1,
+    "client_wall_time": "2026-11-24T19:22:13.003+00:00",
+    "server_received_at": "2026-11-24T19:22:15.072521+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 15
+    }
+  },
+  {
+    "id": "d1c70b99-df96-4e96-8983-7ae268c4253c",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 34,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 144666.6,
+    "client_wall_time": "2026-11-24T19:22:13.165+00:00",
+    "server_received_at": "2026-11-24T19:22:15.364175+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 14
+    }
+  },
+  {
+    "id": "8998d9e0-1298-40e1-afbe-f010a99bae9a",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 35,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 148763,
+    "client_wall_time": "2026-11-24T19:22:17.262+00:00",
+    "server_received_at": "2026-11-24T19:22:18.821337+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 15
+    }
+  },
+  {
+    "id": "09a0a61b-8fdd-4105-ab15-9137174c88ea",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 37,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 164036.6,
+    "client_wall_time": "2026-11-24T19:22:32.535+00:00",
+    "server_received_at": "2026-11-24T19:22:33.506622+00:00",
+    "route": "/regras",
+    "target_id": "route-rules",
+    "payload": {}
+  },
+  {
+    "id": "37274fd4-a205-4fca-a07f-bf06e5adc0d5",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 36,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 164036.1,
+    "client_wall_time": "2026-11-24T19:22:32.534+00:00",
+    "server_received_at": "2026-11-24T19:22:33.812144+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "route": "/operacao"
+    }
+  },
+  {
+    "id": "5ea725d3-ad78-4b7e-8e1c-6ed28278fedc",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 38,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 170751.1,
+    "client_wall_time": "2026-11-24T19:22:39.249+00:00",
+    "server_received_at": "2026-11-24T19:22:40.793378+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "27b1bd31-4a53-4af8-b3bb-01faa5bc89fb",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 39,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 172072.1,
+    "client_wall_time": "2026-11-24T19:22:40.57+00:00",
+    "server_received_at": "2026-11-24T19:22:41.786001+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "eb35d42f-f536-4cfb-9bd6-8c8a33fc0767",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 40,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 173305.2,
+    "client_wall_time": "2026-11-24T19:22:41.803+00:00",
+    "server_received_at": "2026-11-24T19:22:42.804703+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "6d54d8be-a850-490c-8e53-d93e36a4f079",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 41,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 196597.1,
+    "client_wall_time": "2026-11-24T19:23:05.095+00:00",
+    "server_received_at": "2026-11-24T19:23:06.771034+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "6a4fd68a-6351-4b0b-aafe-c6cc27f02627",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 42,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 200852.8,
+    "client_wall_time": "2026-11-24T19:23:09.35+00:00",
+    "server_received_at": "2026-11-24T19:23:10.773815+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "f30af69b-932f-40e7-a81b-a86ca32c6337",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 43,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 201422,
+    "client_wall_time": "2026-11-24T19:23:09.919+00:00",
+    "server_received_at": "2026-11-24T19:23:11.83627+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "a0b37d62-20db-4e14-838e-b33b4989ca10",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 44,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 205055.8,
+    "client_wall_time": "2026-11-24T19:23:13.553+00:00",
+    "server_received_at": "2026-11-24T19:23:14.822771+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "a9a65ec8-6133-44b8-84e5-b4306a581035",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 46,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 218647.4,
+    "client_wall_time": "2026-11-24T19:23:27.144+00:00",
+    "server_received_at": "2026-11-24T19:23:28.03491+00:00",
+    "route": "/mensagens",
+    "target_id": "route-messages",
+    "payload": {}
+  },
+  {
+    "id": "ccbbea84-6440-43c7-be73-d13bc2f2ee20",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 45,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 218647,
+    "client_wall_time": "2026-11-24T19:23:27.144+00:00",
+    "server_received_at": "2026-11-24T19:23:28.364778+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "route": "/regras"
+    }
+  },
+  {
+    "id": "5ebc71b5-3539-4597-9332-54a63f9e78cf",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 47,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 221328,
+    "client_wall_time": "2026-11-24T19:23:29.825+00:00",
+    "server_received_at": "2026-11-24T19:23:30.74396+00:00",
+    "route": "/mensagens",
+    "target_id": null,
+    "payload": {
+      "route": "/mensagens"
+    }
+  },
+  {
+    "id": "cf5f4b16-2fbc-40db-b907-3fea0b3144ef",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 48,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 221328.1,
+    "client_wall_time": "2026-11-24T19:23:29.825+00:00",
+    "server_received_at": "2026-11-24T19:23:31.063467+00:00",
+    "route": "/relatos",
+    "target_id": "route-reports",
+    "payload": {}
+  },
+  {
+    "id": "1b2b83a6-41d4-43d5-87d3-7ebfc7219ff9",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 53,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 228804.3,
+    "client_wall_time": "2026-11-24T19:23:37.301+00:00",
+    "server_received_at": "2026-11-24T19:23:38.303008+00:00",
+    "route": "/operacao",
+    "target_id": "route-operation",
+    "payload": {}
+  },
+  {
+    "id": "4a2b717d-6ea6-4737-bad0-cbddac40f763",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 52,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 228803.7,
+    "client_wall_time": "2026-11-24T19:23:37.301+00:00",
+    "server_received_at": "2026-11-24T19:23:38.624911+00:00",
+    "route": "/operacao",
+    "target_id": "detail-communication",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "7e20cea6-7d6e-4529-9e84-7427b9c20715",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 51,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 228803.7,
+    "client_wall_time": "2026-11-24T19:23:37.301+00:00",
+    "server_received_at": "2026-11-24T19:23:38.947964+00:00",
+    "route": "/operacao",
+    "target_id": "detail-battery",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "ae2feee3-29f0-4b8e-b9d4-ee8fae57f7a3",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 54,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 228817.3,
+    "client_wall_time": "2026-11-24T19:23:37.314+00:00",
+    "server_received_at": "2026-11-24T19:23:39.265341+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 14
+    }
+  },
+  {
+    "id": "db9c5196-7be3-481e-a041-293113f2ea53",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 49,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 228803.4,
+    "client_wall_time": "2026-11-24T19:23:37.3+00:00",
+    "server_received_at": "2026-11-24T19:23:39.662646+00:00",
+    "route": "/relatos",
+    "target_id": null,
+    "payload": {
+      "route": "/relatos"
+    }
+  },
+  {
+    "id": "39309dcb-a97c-4e18-95ad-65eeae0b014f",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 57,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 231496.5,
+    "client_wall_time": "2026-11-24T19:23:39.993+00:00",
+    "server_received_at": "2026-11-24T19:23:41.81045+00:00",
+    "route": "/bicicleta/PWX2390",
+    "target_id": "detail-battery",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "3a0eb9bb-7463-4b6b-987a-bda42a57c00f",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 59,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 231496.7,
+    "client_wall_time": "2026-11-24T19:23:39.993+00:00",
+    "server_received_at": "2026-11-24T19:23:42.114517+00:00",
+    "route": "/bicicleta/PWX2390",
+    "target_id": "route-bike-PWX2390",
+    "payload": {}
+  },
+  {
+    "id": "c7111b54-46d7-4348-a64b-ee3f16825f61",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 55,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 231496.3,
+    "client_wall_time": "2026-11-24T19:23:39.993+00:00",
+    "server_received_at": "2026-11-24T19:23:42.408124+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "route": "/operacao"
+    }
+  },
+  {
+    "id": "c8552687-7f40-48e9-9e6d-81dea4ed8ac5",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 58,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 231496.5,
+    "client_wall_time": "2026-11-24T19:23:39.993+00:00",
+    "server_received_at": "2026-11-24T19:23:42.691993+00:00",
+    "route": "/bicicleta/PWX2390",
+    "target_id": "detail-communication",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "ec735aef-ed2d-4b43-8e27-75d1bc65cb25",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 56,
+    "schema_version": 1,
+    "kind": "bike_opened",
+    "client_monotonic_ms": 231496.5,
+    "client_wall_time": "2026-11-24T19:23:39.993+00:00",
+    "server_received_at": "2026-11-24T19:23:42.971429+00:00",
+    "route": "/bicicleta/PWX2390",
+    "target_id": "bike-card-PWX2390",
+    "payload": {
+      "source": "detail"
+    }
+  },
+  {
+    "id": "52507980-c69a-4981-afea-3bb720373283",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 60,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 233199.6,
+    "client_wall_time": "2026-11-24T19:23:41.696+00:00",
+    "server_received_at": "2026-11-24T19:23:44.786018+00:00",
+    "route": "/bicicleta/PWX2390",
+    "target_id": null,
+    "payload": {
+      "route": "/bicicleta/PWX2390"
+    }
+  },
+  {
+    "id": "54060c68-f0df-434c-b0cb-2121f9b04fef",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 64,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 233200.2,
+    "client_wall_time": "2026-11-24T19:23:41.697+00:00",
+    "server_received_at": "2026-11-24T19:23:45.084883+00:00",
+    "route": "/operacao",
+    "target_id": "route-operation",
+    "payload": {}
+  },
+  {
+    "id": "74659398-9b61-4c08-b6b7-0a4c979880af",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 62,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 233199.9,
+    "client_wall_time": "2026-11-24T19:23:41.697+00:00",
+    "server_received_at": "2026-11-24T19:23:45.385003+00:00",
+    "route": "/operacao",
+    "target_id": "detail-battery",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "87c2adbc-0f3d-45c7-ba0b-be1d84dacdf7",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 63,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 233199.9,
+    "client_wall_time": "2026-11-24T19:23:41.697+00:00",
+    "server_received_at": "2026-11-24T19:23:45.675876+00:00",
+    "route": "/operacao",
+    "target_id": "detail-communication",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "e5accb61-69b4-413b-a8be-185798b38beb",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 65,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 233212.4,
+    "client_wall_time": "2026-11-24T19:23:41.709+00:00",
+    "server_received_at": "2026-11-24T19:23:45.957251+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 14
+    }
+  },
+  {
+    "id": "106adca7-61e6-4c4d-84c3-462342197c76",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 66,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 243324.9,
+    "client_wall_time": "2026-11-24T19:23:51.821+00:00",
+    "server_received_at": "2026-11-24T19:23:52.751846+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 15
+    }
+  },
+  {
+    "id": "7e7b1494-dded-4c06-97ef-8c5a32d453f1",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 67,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 244467.2,
+    "client_wall_time": "2026-11-24T19:23:52.964+00:00",
+    "server_received_at": "2026-11-24T19:23:54.739683+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 16
+    }
+  },
+  {
+    "id": "185b90f9-b797-44be-999c-adf0ab130f81",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 69,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 245678.2,
+    "client_wall_time": "2026-11-24T19:23:54.175+00:00",
+    "server_received_at": "2026-11-24T19:23:55.765764+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "e2dce06a-3d6c-409a-8fb9-1bf4bc7930a4",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 68,
+    "schema_version": 1,
+    "kind": "map_pan_completed",
+    "client_monotonic_ms": 245677.8,
+    "client_wall_time": "2026-11-24T19:23:54.174+00:00",
+    "server_received_at": "2026-11-24T19:23:56.050638+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {}
+  },
+  {
+    "id": "b0e777d8-610f-40d6-b3c7-a68c9102a630",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 70,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 252197.1,
+    "client_wall_time": "2026-11-24T19:24:00.693+00:00",
+    "server_received_at": "2026-11-24T19:24:01.788676+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 17
+    }
+  },
+  {
+    "id": "79c225ee-4b22-4116-96d6-48115a13fad6",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 71,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 254162.8,
+    "client_wall_time": "2026-11-24T19:24:02.659+00:00",
+    "server_received_at": "2026-11-24T19:24:03.777712+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 16
+    }
+  },
+  {
+    "id": "e1c2b440-51e6-466f-bc85-27a2a620403f",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 72,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 254889.8,
+    "client_wall_time": "2026-11-24T19:24:03.386+00:00",
+    "server_received_at": "2026-11-24T19:24:04.753503+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 15
+    }
+  },
+  {
+    "id": "9c1922a7-c7be-4ede-b9d4-93c027f47cf8",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 74,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 256264.5,
+    "client_wall_time": "2026-11-24T19:24:04.761+00:00",
+    "server_received_at": "2026-11-24T19:24:05.7565+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "cfe86394-f937-4849-afc2-ada3a3f372b0",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 73,
+    "schema_version": 1,
+    "kind": "map_pan_completed",
+    "client_monotonic_ms": 256264.1,
+    "client_wall_time": "2026-11-24T19:24:04.76+00:00",
+    "server_received_at": "2026-11-24T19:24:06.053044+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {}
+  },
+  {
+    "id": "02968eb8-18b4-4d29-8a74-5cea387f52be",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 77,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 257775.7,
+    "client_wall_time": "2026-11-24T19:24:06.272+00:00",
+    "server_received_at": "2026-11-24T19:24:07.764448+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 16
+    }
+  },
+  {
+    "id": "98ecef82-9ff4-48bf-8c66-11780c9f5a09",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 75,
+    "schema_version": 1,
+    "kind": "map_pan_completed",
+    "client_monotonic_ms": 257275.6,
+    "client_wall_time": "2026-11-24T19:24:05.772+00:00",
+    "server_received_at": "2026-11-24T19:24:08.072789+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {}
+  },
+  {
+    "id": "a40741ab-41b2-44de-8597-aee66414b64b",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 76,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 257275.9,
+    "client_wall_time": "2026-11-24T19:24:05.772+00:00",
+    "server_received_at": "2026-11-24T19:24:08.420736+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "bc81401c-1505-4edd-99a6-c91026735d2e",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 78,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 257992.2,
+    "client_wall_time": "2026-11-24T19:24:06.488+00:00",
+    "server_received_at": "2026-11-24T19:24:08.722801+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 17
+    }
+  },
+  {
+    "id": "779f1ff0-6925-4e65-8b7e-8b38f03a428f",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 80,
+    "schema_version": 1,
+    "kind": "map_pan_completed",
+    "client_monotonic_ms": 260031.2,
+    "client_wall_time": "2026-11-24T19:24:08.527+00:00",
+    "server_received_at": "2026-11-24T19:24:10.78268+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {}
+  },
+  {
+    "id": "ca6c34e3-6664-4535-aee1-630f9773c31c",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 79,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 258858.7,
+    "client_wall_time": "2026-11-24T19:24:07.355+00:00",
+    "server_received_at": "2026-11-24T19:24:11.092575+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 16
+    }
+  },
+  {
+    "id": "cf05af83-a6e3-4546-919a-deb0af447ced",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 81,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 260031.5,
+    "client_wall_time": "2026-11-24T19:24:08.528+00:00",
+    "server_received_at": "2026-11-24T19:24:11.411705+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "33a9e8ab-7690-4678-9174-becc20034af5",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 83,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 277365.7,
+    "client_wall_time": "2026-11-24T19:24:25.862+00:00",
+    "server_received_at": "2026-11-24T19:24:26.816401+00:00",
+    "route": "/preferencias",
+    "target_id": "route-preferences",
+    "payload": {}
+  },
+  {
+    "id": "ad1f9943-6fd5-4496-acd9-541c8358c7cb",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 82,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 277365.5,
+    "client_wall_time": "2026-11-24T19:24:25.861+00:00",
+    "server_received_at": "2026-11-24T19:24:27.119782+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "route": "/operacao"
+    }
+  },
+  {
+    "id": "ca0b1ea0-8e25-46dd-96fd-95856637bf16",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 84,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 280067.7,
+    "client_wall_time": "2026-11-24T19:24:28.563+00:00",
+    "server_received_at": "2026-11-24T19:24:29.78496+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "cb729ce4-bd51-40ea-a9f1-0154f5dbcb18",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 85,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 281106.2,
+    "client_wall_time": "2026-11-24T19:24:29.602+00:00",
+    "server_received_at": "2026-11-24T19:24:30.817095+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "3c0796d6-78c7-4e20-8b21-62c1a04dfa16",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 86,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 281996.5,
+    "client_wall_time": "2026-11-24T19:24:30.492+00:00",
+    "server_received_at": "2026-11-24T19:24:31.809352+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "1d4fd003-3e4e-4871-9f4e-8b8aee43f0a9",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 87,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 282845.6,
+    "client_wall_time": "2026-11-24T19:24:31.341+00:00",
+    "server_received_at": "2026-11-24T19:24:33.801352+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "7311142e-a748-406c-93f2-11af7c4b3cd2",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 88,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 287197.2,
+    "client_wall_time": "2026-11-24T19:24:35.693+00:00",
+    "server_received_at": "2026-11-24T19:24:36.78626+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "4c1d859e-e1d1-4edb-bb16-33f6773ecc3e",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 89,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 288114.2,
+    "client_wall_time": "2026-11-24T19:24:36.61+00:00",
+    "server_received_at": "2026-11-24T19:24:38.854004+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "e4f5a0d9-77ff-46f9-b29c-86a0d3192cc1",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 90,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 289370.7,
+    "client_wall_time": "2026-11-24T19:24:37.866+00:00",
+    "server_received_at": "2026-11-24T19:24:39.173843+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "975ab895-986a-4419-80ff-71d79a856810",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 91,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 290505.3,
+    "client_wall_time": "2026-11-24T19:24:39.001+00:00",
+    "server_received_at": "2026-11-24T19:24:40.804868+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "c06cfcc7-5735-4130-a449-de1f0c4cf2dd",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 92,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 292642.5,
+    "client_wall_time": "2026-11-24T19:24:41.138+00:00",
+    "server_received_at": "2026-11-24T19:24:42.822086+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "2d45a5c1-a745-4bf0-8b54-0d31d5ccd148",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 93,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 315805.4,
+    "client_wall_time": "2026-11-24T19:25:04.3+00:00",
+    "server_received_at": "2026-11-24T19:25:05.244681+00:00",
+    "route": "/preferencias",
+    "target_id": null,
+    "payload": {
+      "route": "/preferencias"
+    }
+  },
+  {
+    "id": "63a67643-c752-447d-a5cf-1ad790deb62c",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 97,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 315806.3,
+    "client_wall_time": "2026-11-24T19:25:04.301+00:00",
+    "server_received_at": "2026-11-24T19:25:05.568685+00:00",
+    "route": "/operacao",
+    "target_id": "route-operation",
+    "payload": {}
+  },
+  {
+    "id": "8b07c8cc-5a8f-4266-9a3f-c99156584787",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 95,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 315805.7,
+    "client_wall_time": "2026-11-24T19:25:04.301+00:00",
+    "server_received_at": "2026-11-24T19:25:05.866385+00:00",
+    "route": "/operacao",
+    "target_id": "detail-battery",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "e30ee1c8-5de2-4873-80e6-feb184129bd9",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 98,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 315819.9,
+    "client_wall_time": "2026-11-24T19:25:04.315+00:00",
+    "server_received_at": "2026-11-24T19:25:06.178401+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 14
+    }
+  },
+  {
+    "id": "fe78f073-4d19-4569-88a4-47f4687c4916",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 96,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 315805.7,
+    "client_wall_time": "2026-11-24T19:25:04.301+00:00",
+    "server_received_at": "2026-11-24T19:25:06.493844+00:00",
+    "route": "/operacao",
+    "target_id": "detail-communication",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "1e11162b-491d-4609-9cfd-88dca0b43f53",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 100,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 326160.8,
+    "client_wall_time": "2026-11-24T19:25:14.655+00:00",
+    "server_received_at": "2026-11-24T19:25:15.578934+00:00",
+    "route": "/mensagens",
+    "target_id": "route-messages",
+    "payload": {}
+  },
+  {
+    "id": "92fa1798-e4c3-4f87-a7f4-897f69053eeb",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 99,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 326160.4,
+    "client_wall_time": "2026-11-24T19:25:14.655+00:00",
+    "server_received_at": "2026-11-24T19:25:15.886121+00:00",
+    "route": "/operacao",
+    "target_id": null,
+    "payload": {
+      "route": "/operacao"
+    }
+  },
+  {
+    "id": "1ac1b43e-c1be-45c0-815c-e980bb5bbde4",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 102,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 332773.3,
+    "client_wall_time": "2026-11-24T19:25:21.268+00:00",
+    "server_received_at": "2026-11-24T19:25:22.234328+00:00",
+    "route": "/relatos",
+    "target_id": "route-reports",
+    "payload": {}
+  },
+  {
+    "id": "2f0875ed-4ebb-4976-b8b7-33d8f2f895d1",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 101,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 332773,
+    "client_wall_time": "2026-11-24T19:25:21.268+00:00",
+    "server_received_at": "2026-11-24T19:25:22.546203+00:00",
+    "route": "/mensagens",
+    "target_id": null,
+    "payload": {
+      "route": "/mensagens"
+    }
+  },
+  {
+    "id": "2cbe9c2d-8afe-456a-983a-026322685ad0",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 103,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 333842.4,
+    "client_wall_time": "2026-11-24T19:25:22.337+00:00",
+    "server_received_at": "2026-11-24T19:25:24.818118+00:00",
+    "route": "/relatos",
+    "target_id": null,
+    "payload": {
+      "route": "/relatos"
+    }
+  },
+  {
+    "id": "c0478aac-faa5-4c3b-a162-d65206a0b453",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 104,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 333842.8,
+    "client_wall_time": "2026-11-24T19:25:22.337+00:00",
+    "server_received_at": "2026-11-24T19:25:25.118271+00:00",
+    "route": "/mensagens",
+    "target_id": "route-messages",
+    "payload": {}
+  },
+  {
+    "id": "29252ffd-cbb4-4dbd-9bf3-4360d4229e6b",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 105,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 336521.4,
+    "client_wall_time": "2026-11-24T19:25:25.016+00:00",
+    "server_received_at": "2026-11-24T19:25:26.778285+00:00",
+    "route": "/mensagens",
+    "target_id": null,
+    "payload": {
+      "route": "/mensagens"
+    }
+  },
+  {
+    "id": "a1981724-7876-4b41-babd-68c3c5a97f03",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 106,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 336521.7,
+    "client_wall_time": "2026-11-24T19:25:25.016+00:00",
+    "server_received_at": "2026-11-24T19:25:27.17153+00:00",
+    "route": "/regras",
+    "target_id": "route-rules",
+    "payload": {}
+  },
+  {
+    "id": "0e8bc7ea-d267-4517-aa74-a27786b1dd94",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 107,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 348709.9,
+    "client_wall_time": "2026-11-24T19:25:37.204+00:00",
+    "server_received_at": "2026-11-24T19:25:38.165688+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "route": "/regras"
+    }
+  },
+  {
+    "id": "ed4f2e66-0da1-4a21-92dc-cac7cb5a9602",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 108,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 348710.4,
+    "client_wall_time": "2026-11-24T19:25:37.205+00:00",
+    "server_received_at": "2026-11-24T19:25:38.493787+00:00",
+    "route": "/registro",
+    "target_id": "route-logs",
+    "payload": {}
+  },
+  {
+    "id": "bfd47934-97b9-449a-a70e-653a73f7797b",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 109,
+    "schema_version": 1,
+    "kind": "log_event_opened",
+    "client_monotonic_ms": 357676.5,
+    "client_wall_time": "2026-11-24T19:25:46.171+00:00",
+    "server_received_at": "2026-11-24T19:25:47.74206+00:00",
+    "route": "/registro",
+    "target_id": "logs-event-log-1",
+    "payload": {
+      "bikeId": "WRT1J76"
+    }
+  },
+  {
+    "id": "26ce6d81-b2d0-4c94-aea2-6b6caf842005",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 110,
+    "schema_version": 1,
+    "kind": "unclassified_click",
+    "client_monotonic_ms": 361238.2,
+    "client_wall_time": "2026-11-24T19:25:49.732+00:00",
+    "server_received_at": "2026-11-24T19:25:50.794434+00:00",
+    "route": "/registro",
+    "target_id": null,
+    "payload": {
+      "source": "document"
+    }
+  },
+  {
+    "id": "b2e2e4b2-51c6-43ce-985b-ced2ff898e10",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 111,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 385396.7,
+    "client_wall_time": "2026-11-24T19:26:13.89+00:00",
+    "server_received_at": "2026-11-24T19:26:14.796625+00:00",
+    "route": "/registro",
+    "target_id": null,
+    "payload": {
+      "route": "/registro"
+    }
+  },
+  {
+    "id": "f866fcae-6873-468d-985b-5c15fcfe7212",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 112,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 385397.2,
+    "client_wall_time": "2026-11-24T19:26:13.891+00:00",
+    "server_received_at": "2026-11-24T19:26:15.117073+00:00",
+    "route": "/regras",
+    "target_id": "route-rules",
+    "payload": {}
+  },
+  {
+    "id": "3df6eccb-e8e9-4138-aefc-39ecb55001a9",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 113,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 403270.2,
+    "client_wall_time": "2026-11-24T19:26:31.763+00:00",
+    "server_received_at": "2026-11-24T19:26:32.711329+00:00",
+    "route": "/regras",
+    "target_id": null,
+    "payload": {
+      "route": "/regras"
+    }
+  },
+  {
+    "id": "7c6c54b4-dbd3-48e2-b35d-ea5ea22483e3",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 114,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 403270.8,
+    "client_wall_time": "2026-11-24T19:26:31.764+00:00",
+    "server_received_at": "2026-11-24T19:26:33.011169+00:00",
+    "route": "/mensagens",
+    "target_id": "route-messages",
+    "payload": {}
+  },
+  {
+    "id": "4e8e270e-7265-4dcd-ae88-4f42cec8e300",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 119,
+    "schema_version": 1,
+    "kind": "route_viewed",
+    "client_monotonic_ms": 436798,
+    "client_wall_time": "2026-11-24T19:27:05.29+00:00",
+    "server_received_at": "2026-11-24T19:27:06.314473+00:00",
+    "route": "/operacao",
+    "target_id": "route-operation",
+    "payload": {}
+  },
+  {
+    "id": "50c9e47d-e4ae-47fe-b06b-170ed368ae04",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 118,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 436797.7,
+    "client_wall_time": "2026-11-24T19:27:05.29+00:00",
+    "server_received_at": "2026-11-24T19:27:06.624753+00:00",
+    "route": "/operacao",
+    "target_id": "detail-communication",
+    "payload": {
+      "interaction": "displayed"
+    }
+  },
+  {
+    "id": "7a4a02e6-d1ba-4115-8eb4-ed4e2bbcebe8",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 120,
+    "schema_version": 1,
+    "kind": "map_zoom_changed",
+    "client_monotonic_ms": 436811.5,
+    "client_wall_time": "2026-11-24T19:27:05.304+00:00",
+    "server_received_at": "2026-11-24T19:27:06.969267+00:00",
+    "route": "/operacao",
+    "target_id": "fleet-map",
+    "payload": {
+      "zoom": 14
+    }
+  },
+  {
+    "id": "a3316e7f-e4bd-43aa-b16c-5fc4e91abac9",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 115,
+    "schema_version": 1,
+    "kind": "route_left",
+    "client_monotonic_ms": 436797.6,
+    "client_wall_time": "2026-11-24T19:27:05.29+00:00",
+    "server_received_at": "2026-11-24T19:27:07.35131+00:00",
+    "route": "/mensagens",
+    "target_id": null,
+    "payload": {
+      "route": "/mensagens"
+    }
+  },
+  {
+    "id": "ea43cb27-787c-4d21-b0d4-0028be07aeed",
+    "session_id": "68660295-9ad9-41f5-a3f8-1b31330e691b",
+    "task_run_id": "04f2547d-380b-4771-8450-c60af11d465a",
+    "client_instance_id": "93c1981b-2328-4d98-9308-1bfe06b39117",
+    "sequence_no": 117,
+    "schema_version": 1,
+    "kind": "semantic_click",
+    "client_monotonic_ms": 436797.7,
+    "client_wall_time": "2026-11-24T19:27:05.29+00:00",
+    "server_received_at": "2026-11-24T19:27:07.667379+00:00",
+    "route": "/operacao",
+    "target_id": "detail-battery",
+    "payload": {
+      "interaction": "displayed"
+    }
+  }
+]
